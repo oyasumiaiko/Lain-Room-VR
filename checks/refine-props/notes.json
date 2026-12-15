@@ -1,0 +1,64 @@
+[
+  {
+    "zone": "props",
+    "issue": "Corrugated cartons / face overlap along separate bottom, front and ends",
+    "before": {
+      "pairs_observed": 12,
+      "overlap_mm2_range": [
+        1656,
+        3300
+      ]
+    },
+    "after": {
+      "one_manifold_folded_shell_per_carton": 3,
+      "door_side_upper_carton_recess_mm": 16
+    }
+  },
+  {
+    "zone": "props",
+    "issue": "Satchel intersected lower carton lid; strap now has physical width, grounded loop and open buckle hardware",
+    "before": {
+      "coincident_top_lid_overlap_mm2": [
+        2315,
+        1990
+      ]
+    },
+    "after": {
+      "basket_center_m": [
+        -0.8289999961853027,
+        -2.1760001182556152,
+        0.00279999990016222
+      ],
+      "floor_feet_m": 0.0
+    }
+  },
+  {
+    "zone": "props",
+    "issue": "Wardrobe rail ends made as tenoned stile/rail butts with relieved surface edges",
+    "before": {
+      "front_fit_overhang_mm_range": [
+        7.0,
+        7.0
+      ]
+    },
+    "after": {
+      "joints": 24,
+      "gap_mm_range": [
+        0.27,
+        0.27
+      ]
+    }
+  },
+  {
+    "zone": "props",
+    "issue": "Floor prop separation / conservative bounds",
+    "before": {
+      "previous_lid_intersection": true
+    },
+    "after": {
+      "x_clearance_mm": 46.83,
+      "satchel_base_mm": -0.0,
+      "satchel_to_hall_wall_mm": 33.03
+    }
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "N1": {
+    "width": 1920,
+    "height": 1440,
+    "depth": 16,
+    "mean_luminance": 28.49,
+    "sha256": "B5334B7DAD7513B413AB00190646F7B254E407AB8EC30795A27AF70EDC3593A8"
+  },
+  "N2": {
+    "width": 1920,
+    "height": 1440,
+    "depth": 16,
+    "mean_luminance": 33.92,
+    "sha256": "32400E4D7B910C44EA8C98F5FC2E50FF0D533E7D5CDA129890B6A8965E02F6A0"
+  },
+  "N3": {
+    "width": 1920,
+    "height": 1440,
+    "depth": 16,
+    "mean_luminance": 32.89,
+    "sha256": "76F7111023530B14E691DCF63915697BD6AE08489FDA1081F3615DDE12A51E73"
+  },
+  "W1": {
+    "width": 1920,
+    "height": 1440,
+    "depth": 16,
+    "mean_luminance": 61.23,
+    "sha256": "4F27E6CAC15345BA94BBA3848C0E534BF7D91CBC103B8FD4DFFB38DB556D32D9"
+  },
+  "W2": {
+    "width": 1920,
+    "height": 1440,
+    "depth": 16,
+    "mean_luminance": 50.89,
+    "sha256": "6EB012EA51F4A74D2097E62A5071D1DEFF0B768B8DAA08129520E17825D99371"
+  },
+  "M0": {
+    "width": 1920,
+    "height": 1440,
+    "depth": 16,
+    "mean_luminance": 40.05,
+    "sha256": "A9FC8496DEAAE360799717F50606DB65D8258B4CA7424ED73DD6511D209D2A86"
+  },
+  "M1": {
+    "width": 1920,
+    "height": 1440,
+    "depth": 16,
+    "mean_luminance": 28.73,
+    "sha256": "FD79E36AC63BCC78B2DC4796AB867E079E13BE251B528DB1747DF307A7419065"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "views-refined": {
+    "01": {
+      "width": 2688,
+      "height": 1792,
+      "bits": 16,
+      "luminance_mean_8bit": 39.06,
+      "sha256": "5FC893B2AE00C24160D458CBD4D79CB41B81B8C0CA3F4E2156B9D49EB29D0B07"
+    },
+    "02": {
+      "width": 2040,
+      "height": 1360,
+      "bits": 16,
+      "luminance_mean_8bit": 31.47,
+      "sha256": "D1BD62C11B465CDEA51F1063EF40C7DFB54F41EC2A149AD8A03C6C0A980A81D4"
+    },
+    "03": {
+      "width": 2040,
+      "height": 1360,
+      "bits": 16,
+      "luminance_mean_8bit": 53.52,
+      "sha256": "E759441A78EC1501DD5AA24A6647F9A399BE9D72FD40060486332DC9B3FA8594"
+    },
+    "04": {
+      "width": 2040,
+      "height": 1360,
+      "bits": 16,
+      "luminance_mean_8bit": 60.14,
+      "sha256": "A080A46B7427211B5323DF5C63D381C84445A3073A9155A61075AB07998203A1"
+    },
+    "05": {
+      "width": 2040,
+      "height": 1360,
+      "bits": 16,
+      "luminance_mean_8bit": 33.44,
+      "sha256": "65C56D68DD48D4D27E368C25935CC0AC7D975EF3FE4E35E66DD879BA9AC51DBB"
+    },
+    "06": {
+      "width": 2040,
+      "height": 1360,
+      "bits": 16,
+      "luminance_mean_8bit": 44.77,
+      "sha256": "FCA11EC403FACFC1F6E17C3297C3F7F1FD6B1EA11DCE12058BA9A8128473186E"
+    },
+    "07": {
+      "width": 2040,
+      "height": 1360,
+      "bits": 16,
+      "luminance_mean_8bit": 33.64,
+      "sha256": "40F06748CB65EEF30C3B5EB9A157AAF8E9FB4FDA9BD225FB19AC021A8E4BDA36"
+    },
+    "08": {
+      "width": 2040,
+      "height": 1360,
+      "bits": 16,
+      "luminance_mean_8bit": 36.58,
+      "sha256": "CE3BEC6F8E0D737A6ABE685EE64738565ED8F12E1EA6A8B1E81C30C9CB89A6E1"
+    },
+    "09": {
+      "width": 2304,
+      "height": 1536,
+      "bits": 16,
+      "luminance_mean_8bit": 84.24,
+      "sha256": "C2FDD505667FB7FFC818FAB635C1847DC8B1F22BD9EC1EF1484D3BCAFCA713F2"
+    },
+    "10": {
+      "width": 2304,
+      "height": 1536,
+      "bits": 16,
+      "luminance_mean_8bit": 46.82,
+      "sha256": "35C1126A639BE39732DEF8841A9DC916291450F14AB5FBAE99BCFF777A5748CC"
+    },
+    "11": {
+      "width": 2304,
+      "height": 1536,
+      "bits": 16,
+      "luminance_mean_8bit": 30.23,
+      "sha256": "54F67CC5C8D366A0F2465270DFFD17160AA8CF34F5BE37173660B9A47B1CFCE0"
+    },
+    "12": {
+      "width": 2304,
+      "height": 1536,
+      "bits": 16,
+      "luminance_mean_8bit": 11.73,
+      "sha256": "10FD39BDDD8709E4CBC60E2001511E207F60888C464D0C0D1CDDD715B42E15FD"
+    },
+    "13": {
+      "width": 2304,
+      "height": 1536,
+      "bits": 16,
+      "luminance_mean_8bit": 62.23,
+      "sha256": "CA7044EA659E0F273BFA79CD115DAA52A96225C64CC8BC554A3A33C305BB5281"
+    }
+  },
+  "before": {
+    "01": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 39.62,
+      "sha256": "B596752E522AD3805C9965D2D6D127C47DE2F0581D4279C4378608C79AA396FA"
+    },
+    "02": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 32.96,
+      "sha256": "FF0F34EE3B5F4148BCE5A4474E1A6D6553EF0123B4715C00AA75D20E7F5A2B48"
+    },
+    "03": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 58.55,
+      "sha256": "039F40E72D13A617B5E1969D94CE45F2100922C2DF727F4048B30A656BD96E97"
+    },
+    "04": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 60.59,
+      "sha256": "A8294565A91CD058A242EC6FF603E8C257EF13EA0FE75AF0A05E2831F8FFDD61"
+    },
+    "05": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 34.53,
+      "sha256": "285A351D32A89FD10C5AC62273F1BEA3F7059E9C935951BADE4AF999E04047DD"
+    },
+    "06": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 46.66,
+      "sha256": "F4F7DF934956BBBB4BD5BAC7BF1D5039D9EA5521F5610AB348C2BE5D8349104B"
+    },
+    "07": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 32.54,
+      "sha256": "F9F51F8743DFD9FFD72830E84A5697918E144A5F020A417BF93160E9A250C119"
+    },
+    "08": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 38.6,
+      "sha256": "4B5AD4E9A67B9C62810C5FCDBA07D4DE1B4F22FF420334C57EE49CFB5C602D96"
+    },
+    "09": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 91.44,
+      "sha256": "A9756D7194F5DE114699E067569E79B72F9F4FB5DFCF829F6674359590BAE6C5"
+    },
+    "10": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 44.78,
+      "sha256": "D9DF24D684350CD6F5954D28F91B74A8D9E9278BF95A9FD1C3C585FBEEE836CB"
+    },
+    "11": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 31.72,
+      "sha256": "B02F1BEB000426597769F0640FA65F51ED30BDBC0322963128BED93C1BC56C4C"
+    },
+    "12": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 12.63,
+      "sha256": "F377F1C869B7A23BF4F6DC459EB91EA2AC9CAD06D3EF646D3BAF634345A324BB"
+    },
+    "13": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 61.54,
+      "sha256": "186B2CB6705AF62FA918A3FA92A50FE1D72F7FFEDA880B26023129ADF706C2C8"
+    }
+  },
+  "after": {
+    "01": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 39.68,
+      "sha256": "8203C2E66A12214F6AA1A569C11670268CF7F24BE899CAA7B073A39940D09884"
+    },
+    "02": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 31.96,
+      "sha256": "B8D908B5DBF6F2AFD6FAAAF492F32A66FA38EFD0221BF7B41411B570FEAD2F35"
+    },
+    "03": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 54.03,
+      "sha256": "7CBBA5237D89BDAAC5AF7D6298A89B787A6383430B52522D29A213EA1E206A63"
+    },
+    "04": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 60.48,
+      "sha256": "79884973844010FEF9D3B34CFE82EE6959930F110C94C1D8B194C42683F35134"
+    },
+    "05": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 33.85,
+      "sha256": "B5232438476627C853027E86A07A9077251C6F6BCF62576ABE2429C954CD78C6"
+    },
+    "06": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 45.03,
+      "sha256": "6F7264F9BDE6F73789AD82869207FED7F2C8C516BA800127F6EF2CC0D8A1E6AE"
+    },
+    "07": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 34.13,
+      "sha256": "E17B1FA0D98C28D372276C79CCE8C4815235AE0B85B20E50F424155E420AF244"
+    },
+    "08": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 37.01,
+      "sha256": "72961C0483882DADFD504433E8146434D6F1279801594959A911FD7CEBFF4FD8"
+    },
+    "09": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 84.66,
+      "sha256": "F906EC9DDC6189F49728B1A7FD49C0F563D59A2E5F5D0F827471F0037E0489C5"
+    },
+    "10": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 47.21,
+      "sha256": "74C4665982CF68C47BFA18385F11498479AA044B21B9062F57767C5686DA7137"
+    },
+    "11": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 30.69,
+      "sha256": "0D8DA4D647A0DA7D6F5CDA34D7D1813DC0C810BEFA3800A8B897091B0E28CBA0"
+    },
+    "12": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 12.18,
+      "sha256": "B39C53505032DCA5F675B2BC948A40499443E4BD058E65547C83CB174106A0C7"
+    },
+    "13": {
+      "width": 1248,
+      "height": 832,
+      "bits": 8,
+      "luminance_mean_8bit": 62.61,
+      "sha256": "280187B68DB3101858EA3B73E923535EEF4C01AAF60C3B70A3B5090BACB11059"
+    }
+  }
+}

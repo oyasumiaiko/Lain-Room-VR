@@ -1,0 +1,251 @@
+[
+  {
+    "zone": "coolant",
+    "issue": "CH-04 sight glass wall / free liquid head space",
+    "before": "Two intersecting full solids; liquid height 368 mm",
+    "after": "3.35 mm true annular glass wall; 0.27 mm air gap to glycol; distinct liquid surfaces at 827/861 mm; positive captured rim and 54–89 mm headspace"
+  },
+  {
+    "zone": "coolant",
+    "issue": "Duct envelope pair: Exhaust  /  processor feed & Exhaust  /  west riser",
+    "before": 18.39,
+    "after": 61.85,
+    "units": "mm nominal surface clearance (negative = overlap)"
+  },
+  {
+    "zone": "coolant",
+    "issue": "Duct envelope pair: Exhaust  /  window return & Exhaust  /  processor feed",
+    "before": 50.14,
+    "after": 63.64,
+    "units": "mm nominal surface clearance (negative = overlap)"
+  },
+  {
+    "zone": "coolant",
+    "issue": "Duct envelope pair: Air  /  compressor & Exhaust  /  window return",
+    "before": 59.63,
+    "after": 28.2,
+    "units": "mm nominal surface clearance (negative = overlap)"
+  },
+  {
+    "zone": "coolant",
+    "issue": "All six main duct envelopes and inside bend radii",
+    "before": "Original interpolating splines included tighter local turns and loose seats",
+    "after": {
+      "minimum nominal pairwise surface clearance (mm)": 28.2,
+      "verified inner clearance of circular fillets (name; bend radius, max outer radius; mm)": [
+        [
+          "Exhaust  /  west riser",
+          100.14,
+          71.68
+        ],
+        [
+          "Exhaust  /  processor feed",
+          82.66,
+          56.47
+        ],
+        [
+          "Exhaust  /  window return",
+          87.55,
+          69.89
+        ],
+        [
+          "Air  /  compressor",
+          74.57,
+          57.61
+        ],
+        [
+          "Return  /  main condenser",
+          122.2,
+          51.09
+        ],
+        [
+          "Heated line",
+          49.65,
+          28.98
+        ]
+      ]
+    }
+  },
+  {
+    "zone": "coolant",
+    "issue": "Hose terminations, measured from actual mesh end rings",
+    "before": {
+      "base distance from case seats (m)": [
+        [
+          0.056647137589154656,
+          0.07885230817879854
+        ],
+        [
+          0.0554724683919337,
+          0.03215968435615612
+        ],
+        [
+          0.05608575461222508,
+          0.17233528298674045
+        ],
+        [
+          0.05539417202813167,
+          0.013448181428826953
+        ],
+        [
+          0.4372814756426638,
+          0.03563907398682357
+        ],
+        [
+          0.024727896970113718,
+          0.4428555655149197
+        ]
+      ]
+    },
+    "after": {
+      "normal offsets from seat (m)": [
+        [
+          0.097,
+          0.097
+        ],
+        [
+          0.097,
+          0.097
+        ],
+        [
+          0.097,
+          0.097
+        ],
+        [
+          0.097,
+          0.097
+        ],
+        [
+          0.097,
+          0.097
+        ],
+        [
+          0.067,
+          0.067
+        ]
+      ],
+      "actual engagement": [
+        {
+          "name": "Exhaust  /  west riser",
+          "center_deviation_mm": 0.000492,
+          "gland_engagement_mm": 8.3,
+          "axis_alignment_degrees": 0.0
+        },
+        {
+          "name": "Exhaust  /  processor feed",
+          "center_deviation_mm": 0.000608,
+          "gland_engagement_mm": 8.3,
+          "axis_alignment_degrees": 0.0
+        },
+        {
+          "name": "Exhaust  /  window return",
+          "center_deviation_mm": 0.000492,
+          "gland_engagement_mm": 8.3,
+          "axis_alignment_degrees": 0.0
+        },
+        {
+          "name": "Air  /  compressor",
+          "center_deviation_mm": 0.000533,
+          "gland_engagement_mm": 8.3,
+          "axis_alignment_degrees": 0.0
+        },
+        {
+          "name": "Return  /  main condenser",
+          "center_deviation_mm": 0.000267,
+          "gland_engagement_mm": 8.3,
+          "axis_alignment_degrees": 0.0
+        },
+        {
+          "name": "Heated line",
+          "center_deviation_mm": 0.000431,
+          "gland_engagement_mm": 8.3,
+          "axis_alignment_degrees": 0.0198
+        }
+      ]
+    }
+  },
+  {
+    "zone": "coolant",
+    "issue": "Ceiling/hose support",
+    "before": "4 centered drops with fixed X-facing rim, one-end cuts through the duct wall",
+    "after": {
+      "7 closed assemblies with path-normal saddles": [
+        [
+          "Exhaust  /  west riser",
+          [
+            -1.7721,
+            1.071,
+            2.3433
+          ],
+          122.36
+        ],
+        [
+          "Exhaust  /  processor feed",
+          [
+            -1.4254,
+            1.452,
+            2.3282
+          ],
+          152.94
+        ],
+        [
+          "Exhaust  /  window return",
+          [
+            -0.7383,
+            1.8638,
+            2.4103
+          ],
+          54.22
+        ],
+        [
+          "Exhaust  /  window return",
+          [
+            0.596,
+            1.6963,
+            2.2527
+          ],
+          211.73
+        ],
+        [
+          "Exhaust  /  window return",
+          [
+            1.4293,
+            2.0716,
+            2.223
+          ],
+          244.19
+        ],
+        [
+          "Return  /  main condenser",
+          [
+            -1.8536,
+            -0.4806,
+            2.2689
+          ],
+          214.02
+        ],
+        [
+          "Return  /  main condenser",
+          [
+            -1.8407,
+            -0.9075,
+            2.2356
+          ],
+          247.35
+        ]
+      ]
+    }
+  },
+  {
+    "zone": "coolant",
+    "issue": "Bridge ledge clamp vs bridge upright",
+    "before": "3 detected coplanar face pairs at x=1.1215 m",
+    "after": "1.7 mm positive x offset on right clamps; each original elongated bridge screw still seats on clamp face; elastomer underlay"
+  },
+  {
+    "zone": "coolant",
+    "issue": "08 Service-side diagonal hot return",
+    "before": "Swept across open chassis, detached lid and fan view",
+    "after": "Vertical service-side descent; case-side bulkhead seals into short straight sleeve; old front port capped"
+  }
+]

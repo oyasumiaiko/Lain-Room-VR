@@ -1,0 +1,8 @@
+00:00.641  blend            | Read blend: "C:\Users\wintermute\Documents\Codex\Lain-Room-VR\Layer 09 - Lain.blend"
+00:01.625  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+RENDERING 01  /  At the door GPU 2688 96
+00:47.704  render           | Saved: 'C:\Users\wintermute\Documents\Codex\Lain-Room-VR\views\01.png'
+SAVED C:\Users\wintermute\Documents\Codex\Lain-Room-VR\views\01.png 46.08
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

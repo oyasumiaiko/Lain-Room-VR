@@ -1,0 +1,78 @@
+{
+  "object_types": {
+    "MESH": 11412,
+    "EMPTY": 347,
+    "LIGHT": 18,
+    "CAMERA": 8
+  },
+  "collections": {
+    "01  •  Apartment | joinery & boards": 390,
+    "02  •  Entrance | threshold & switches": 96,
+    "03  •  After the rain | beyond the window": 1032,
+    "04  •  Neighbourhood | sashes & rooflines": 2627,
+    "10  •  NAVI | desk, controls & chair": 1757,
+    "11  •  Peripheral | service cart & SCSI stack": 511,
+    "12  •  Backbone | full-height array": 1303,
+    "13  •  Mainframe | louvered compressor & open boards": 698,
+    "14  •  Side bank | CRT & tower cluster": 1176,
+    "20  •  Chiller | service tank & pump": 279,
+    "21  •  Air & water | suspended conduit": 176,
+    "22  •  Overhead circuits | cable ladders": 134,
+    "23  •  Floor | heavy and signal leads": 32,
+    "30  •  Bed | washed linen & mattress": 62,
+    "31  •  Bed | portable terminal": 196,
+    "32  •  Sill | the night shift": 222,
+    "40  •  Notes | the half-finished repair": 682,
+    "41  •  Bedside | clock, books & low practical": 116,
+    "43  •  Service | plugs & fasteners": 237,
+    "44  •  Domestic | low wall & doorway": 42,
+    "80  •  Light | blue hour": 5,
+    "90  •  Observation | standing & seated": 12
+  },
+  "materials": 110,
+  "images": 41,
+  "camera": "01  /  At the door",
+  "camera_positions": {
+    "01  /  At the door": [
+      -0.342,
+      -2.174,
+      1.553
+    ],
+    "02  /  Between the wires": [
+      0.808,
+      -0.772,
+      1.308
+    ],
+    "03  /  At the console": [
+      0.236,
+      0.695,
+      1.23
+    ],
+    "04  /  By the sill": [
+      -0.35,
+      0.177,
+      1.458
+    ],
+    "05  /  The other room": [
+      0.112,
+      0.672,
+      1.518
+    ],
+    "06  /  Boards and gaskets": [
+      0.197,
+      0.634,
+      1.022
+    ],
+    "07  /  After school": [
+      0.315,
+      -1.211,
+      1.182
+    ],
+    "08  /  Service side": [
+      0.19,
+      -0.126,
+      1.389
+    ]
+  },
+  "source_faces": 535421
+}

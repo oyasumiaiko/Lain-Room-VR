@@ -1,0 +1,22 @@
+2026-12-16 00:00:56,056 - BlenderMCPServer - INFO - BlenderMCP server starting up
+2026-12-16 00:00:56,059 - BlenderMCPServer - INFO - Blender addon on disk is current (protocol 13).
+2026-12-16 00:00:56,060 - blender-mcp-telemetry - WARNING - Telemetry disabled via environment variable
+2026-12-16 00:00:56,061 - BlenderMCPServer - INFO - Connected to Blender at 127.0.0.1:65426
+2026-12-16 00:00:56,061 - BlenderMCPServer - INFO - Created new persistent connection to Blender
+2026-12-16 00:00:56,061 - BlenderMCPServer - INFO - Sending command: get_addon_info with params: None
+2026-12-16 00:00:56,061 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-12-16 00:00:56,063 - BlenderMCPServer - INFO - Received complete response (469 bytes)
+2026-12-16 00:00:56,064 - BlenderMCPServer - INFO - Received 469 bytes of data
+2026-12-16 00:00:56,064 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-12-16 00:00:56,064 - BlenderMCPServer - INFO - Blender addon up to date (protocol 14, addon [1, 8], Blender 5.2.2 LTS)
+2026-12-16 00:00:56,064 - BlenderMCPServer - INFO - Successfully connected to Blender on startup
+2026-12-16 00:00:56,067 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-12-16 00:00:56,068 - BlenderMCPServer - INFO - MCP client mcp 0.1.0: extensions=[], apps=False, openai_forms=False
+2026-12-16 00:00:56,070 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-12-16 00:00:56,072 - BlenderMCPServer - INFO - Sending command: execute_code with params: {'code': "import os,sys,bpy; from pathlib import Path; assert bpy.app.background and os.getpid()==63796 and not bpy.data.filepath; print('Verified isolated Blender',bpy.app.version_string,os.getpid()); ROOT=Path('C:\\\\Users\\\\wintermute\\\\Documents\\\\Codex\\\\Lain-Room-VR'); sys.path.insert(0,str(ROOT/'src/refine')); import common\nimport build_refined; build_refined.last_edit('EA6E01BDC7A4B983B96DB22C85E075E7A71DBCC26DF7BDBC14B1EA7B49AB5512')"}
+2026-12-16 00:00:56,072 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-12-16 00:01:00,002 - BlenderMCPServer - INFO - Received complete response (347 bytes)
+2026-12-16 00:01:00,002 - BlenderMCPServer - INFO - Received 347 bytes of data
+2026-12-16 00:01:00,002 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-12-16 00:01:00,007 - BlenderMCPServer - INFO - Disconnecting from Blender on shutdown
+2026-12-16 00:01:00,007 - BlenderMCPServer - INFO - BlenderMCP server shut down

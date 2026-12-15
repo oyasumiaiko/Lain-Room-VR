@@ -1,0 +1,60 @@
+{
+  "filename": "Lain Room - Animation Art Direction.blend",
+  "protected_original_hashes": {
+    "Layer 09 - Lain.blend": "BA052735332F2C9C319BBAA74F80A9486F8106D861E241BC463936943192BD23",
+    "Layer 09 - Lain - Refined.blend": "12BC9F8FB4A1C7F59B270FA24F958E55A8AB67BB216FC74317ADD8527BF10308",
+    "Lain Room - Scene Studies.blend": "A5CE0C648874D6DB551E135634E8432B80721DE56589FB8663C69AB836273B8E"
+  },
+  "reference_camera": "01  /  At the door",
+  "packed_images": {
+    "Original phosphor drawing 1": 1592881,
+    "Original phosphor drawing 2": 1592881,
+    "Original phosphor drawing 3": 1592881
+  },
+  "scenes": {
+    "01  /  PROTOCOL · phosphor and ink": {
+      "MESH": 1486,
+      "EMPTY": 42,
+      "CAMERA": 4,
+      "LIGHT": 15
+    },
+    "02  /  PROTOCOL · ochre window": {
+      "MESH": 1483,
+      "EMPTY": 42,
+      "CAMERA": 2,
+      "LIGHT": 6
+    }
+  },
+  "notes": [
+    {
+      "evidence": "A8/A9 & Layer 09 no.28",
+      "art direction": "Seven low-key ash shutters, two ceiling rectangles, unobstructed sash, low dark cloth, six hand-shaped plush silhouettes and individually seated window infrastructure."
+    },
+    {
+      "evidence": "https://lainru.org/storage/gallery/Screenshots/layer_09_00013.jpg",
+      "art direction": "Added an irregular charcoal inspection bank between the low bedding and the side-facing tube. Five partially obscured green inspection slits, a dark ring fan and staggered lid echo the localized green machinery on the original dark frame."
+    },
+    {
+      "evidence": "https://lainarchive.com/books/inside-restore/pages/0165.jpg",
+      "art direction": "Modeled a full-height slab with a truly open circular inlet and projecting pressed crescent, separate dark baffles, and an offset oscilloscope. Rear stacks and desk are intentionally uneven, with a low sideways tube by the bed."
+    },
+    {
+      "evidence": "https://lainru.org/storage/gallery/Screenshots/layer_09_00013.jpg",
+      "art direction": "Four patterned CRT faces and one hard icy highlight are placed as separated light sources. Large cream, slate, and deep-blue shape families replace realistic fine-grain machine detail. All drawn screen graphics are original mesh strips."
+    },
+    {
+      "evidence": "https://lainarchive.com/books/inside-restore/pages/0165.jpg and original TV Layer 09 frame 00013",
+      "art direction": "用四条不同轮廓的显眼弯管组织视线；分线盒落地，和墙及机壳上的可见接口对接。保留 44 厘米过道，地面由几笔断开的反射提示涂层，不铺满高光。",
+      "interpretation": "接口和尺寸是实物化解释，非原稿标注。"
+    },
+    {
+      "evidence": "A8/A9 shutter construction, lit interpretation from L09",
+      "art direction": "Louver relief stays in geometry, but near-colour slots cluster behind the rear terminal to stop a full-wall line pattern consuming the composition."
+    },
+    {
+      "evidence": "Layer 09 frame 00013 and licensed Layer09-C101",
+      "art direction": "Original layered spectral drawings use skew planes and uneasy blue-green shapes over the far wall; kept as a local projection effect and omitted in the direct backlight variant.",
+      "interpretation": "These are procedural abstract graphics, not captured episode frames. Their suspended display is intentional."
+    }
+  ]
+}

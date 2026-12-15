@@ -1,0 +1,11 @@
+{
+  "walk_samples": 549,
+  "lowest_headroom_m": 2.495500087738037,
+  "floor_bounds_m": [
+    0.0009996332228183746,
+    0.0010002292692661285
+  ],
+  "path_obstructions": [],
+  "window_ray_occlusions": [],
+  "meshes": 457
+}

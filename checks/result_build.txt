@@ -1,0 +1,20 @@
+Code executed successfully: Verified isolated Blender 5.2.2 LTS 88044
+   0.00s       0 objects     Built: workshop
+   0.29s       0 objects     Materials  /  scanned surfaces & CRT prints
+   0.30s       0 objects     Built: materials
+   0.37s     486 objects     Built: apartment
+   0.66s    1518 objects     Built: exterior
+   0.96s    4145 objects     Built: neighborhood
+   0.97s    4145 objects     Built: hardware
+   1.95s    9590 objects     Hardware  /  assembled
+   1.95s    9590 objects     Built: studio
+   2.61s   10211 objects     Built: cooling
+   3.05s   10469 objects     Built: sleep
+   3.59s   10691 objects     Built: friends
+   3.82s   11489 objects     Built: details
+   3.91s   11768 objects     Built: finishing_pass
+   3.92s   11785 objects     Built: lighting
+   4.78s   11785 objects     Pack / save: {'MESH': 11412, 'EMPTY': 347, 'LIGHT': 18, 'CAMERA': 8}
+Info: Saved as "Layer 09 - Lain.blend"
+   5.02s   11785 objects     Built: finish
+BUILD COMPLETE / 5.0s

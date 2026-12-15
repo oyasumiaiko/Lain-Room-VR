@@ -1,0 +1,33 @@
+00:00.813  blend            | Read blend: "C:\Users\wintermute\Documents\Codex\Lain-Room-VR\Layer 09 - Lain.blend"
+REFINING coolant
+NOTE coolant CH-04 sight glass wall / free liquid head space
+FILLET Exhaust  /  west riser [(0.1001, 8), (0.1076, 1), (0.1716, 2), (0.1716, 3), (0.1716, 4)]
+FILLET Exhaust  /  processor feed [(0.0827, 9), (0.1245, 1), (0.1306, 10), (0.1352, 2), (0.1352, 3)]
+FILLET Exhaust  /  window return [(0.0876, 1), (0.1051, 14), (0.1664, 2), (0.1664, 3), (0.1664, 4)]
+FILLET Air  /  compressor [(0.0746, 1), (0.1169, 2), (0.1378, 3), (0.1378, 4), (0.1378, 5)]
+FILLET Return  /  main condenser [(0.1222, 1), (0.1222, 2), (0.1222, 3), (0.1222, 4), (0.1222, 5)]
+FILLET Heated line [(0.0496, 1), (0.0521, 7), (0.0728, 2), (0.0728, 3), (0.0728, 4)]
+NOTE coolant Duct envelope pair: Exhaust  /  processor feed & Exhaust  /  west riser
+NOTE coolant Duct envelope pair: Exhaust  /  window return & Exhaust  /  processor feed
+NOTE coolant Duct envelope pair: Air  /  compressor & Exhaust  /  window return
+NOTE coolant All six main duct envelopes and inside bend radii
+NOTE coolant Hose terminations, measured from actual mesh end rings
+NOTE coolant Ceiling/hose support
+NOTE coolant Bridge ledge clamp vs bridge upright
+NOTE coolant 08 Service-side diagonal hot return
+FINISHED coolant 10.35 seconds 9 checks
+Info: Saved as "proof.blend"
+LOCAL REFINEMENT PASS ['coolant'] 9
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit
+00:01.203  blend            | Read blend: "C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\refine-coolant\proof.blend"
+Exhaust  /  west riser 0 []
+Exhaust  /  processor feed 0 []
+Exhaust  /  window return 0 []
+Air  /  compressor 0 []
+Return  /  main condenser 0 []
+Heated line 0 []
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

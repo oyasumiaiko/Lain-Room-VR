@@ -1,0 +1,124 @@
+[
+  {
+    "zone": "room",
+    "issue": "Floor harness · curved and graded individual leads with seated terminals",
+    "before": {
+      "signal_and_heavy_meshes": 32,
+      "overlapping_pairs": 171,
+      "triangle_overlap_hits": 24892,
+      "worst": [
+        [
+          512,
+          "Signal  /  SCSI return.001",
+          "Signal  /  SCSI return.006"
+        ],
+        [
+          460,
+          "Signal  /  console tail.001",
+          "Signal  /  console tail.002"
+        ],
+        [
+          444,
+          "Signal  /  console tail.001",
+          "Signal  /  console tail.005"
+        ],
+        [
+          442,
+          "Signal  /  SCSI return.005",
+          "Signal  /  SCSI return.006"
+        ],
+        [
+          442,
+          "Signal  /  SCSI return",
+          "Signal  /  SCSI return.005"
+        ],
+        [
+          424,
+          "Signal  /  SCSI return.002",
+          "Signal  /  SCSI return.003"
+        ],
+        [
+          416,
+          "Signal  /  SCSI return.001",
+          "Signal  /  SCSI return.007"
+        ],
+        [
+          412,
+          "Signal  /  SCSI return",
+          "Signal  /  SCSI return.001"
+        ]
+      ]
+    },
+    "after": {
+      "signal_and_heavy_meshes": 18,
+      "overlapping_pairs": 11,
+      "triangle_overlap_hits": 2256,
+      "worst": [
+        [
+          340,
+          "Signal / west bus coax 13",
+          "Signal / west bus coax 14"
+        ],
+        [
+          326,
+          "Signal / west bus coax 10",
+          "Signal / west bus coax 11"
+        ],
+        [
+          290,
+          "Signal / west bus coax 11",
+          "Signal / west bus coax 12"
+        ],
+        [
+          270,
+          "Signal / west bus coax 12",
+          "Signal / west bus coax 13"
+        ],
+        [
+          206,
+          "Signal / west bus coax 12",
+          "Signal / west bus coax 14"
+        ],
+        [
+          198,
+          "Signal / west bus coax 11",
+          "Signal / west bus coax 14"
+        ],
+        [
+          196,
+          "Signal / west bus coax 11",
+          "Signal / west bus coax 13"
+        ],
+        [
+          164,
+          "Signal / west bus coax 10",
+          "Signal / west bus coax 13"
+        ]
+      ],
+      "maximum_local_crossing_lift_mm": 135.36,
+      "supported_routes": 22,
+      "largest_lifts_mm": [
+        [
+          135.36,
+          "H-02 / console trunk"
+        ],
+        [
+          91.48,
+          "West / cloth covered telemetry"
+        ],
+        [
+          90.79,
+          "SCSI / seated peripheral lead 01"
+        ],
+        [
+          81.09,
+          "SCSI / seated peripheral lead 02"
+        ],
+        [
+          78.66,
+          "Signal / west bus coax 13"
+        ]
+      ]
+    }
+  }
+]

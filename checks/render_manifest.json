@@ -1,0 +1,98 @@
+{
+  "01": {
+    "title": "At the door",
+    "size": [
+      2688,
+      1792
+    ],
+    "bit": 16,
+    "average_luma": 39.01,
+    "std": 36.53,
+    "bytes": 25919688,
+    "sha256": "8f3c527ff2836f4b6cab8a76a85c241810f2fbd37ccefcf63b23a50439429adc"
+  },
+  "02": {
+    "title": "Between the wires",
+    "size": [
+      2040,
+      1360
+    ],
+    "bit": 16,
+    "average_luma": 32.47,
+    "std": 38.92,
+    "bytes": 14602747,
+    "sha256": "e6a8cf8004cb91ce63567548946ed71540634e2a4adcc82362dedd4ac491e363"
+  },
+  "03": {
+    "title": "At the console",
+    "size": [
+      2040,
+      1360
+    ],
+    "bit": 16,
+    "average_luma": 58.07,
+    "std": 58.48,
+    "bytes": 14236821,
+    "sha256": "ba48a6f8ac32c4155fb5105939668c564d991fc45637e9ecb5e94ad7adf83d88"
+  },
+  "04": {
+    "title": "By the sill",
+    "size": [
+      2040,
+      1360
+    ],
+    "bit": 16,
+    "average_luma": 60.29,
+    "std": 43.11,
+    "bytes": 14345949,
+    "sha256": "7ac1f8032314027dd76a0ffb4dc24a833219978c532b5261122ac0f2bdc1056b"
+  },
+  "05": {
+    "title": "The other room",
+    "size": [
+      2040,
+      1360
+    ],
+    "bit": 16,
+    "average_luma": 34.13,
+    "std": 20.31,
+    "bytes": 14719345,
+    "sha256": "26b8ed80821b782cb13737c5240a86793689f050762802c674b57d180aa013a8"
+  },
+  "06": {
+    "title": "Boards and gaskets",
+    "size": [
+      1920,
+      1280
+    ],
+    "bit": 16,
+    "average_luma": 46.39,
+    "std": 44.5,
+    "bytes": 11390226,
+    "sha256": "12320af89b7d3bfc7dc646d5f89d25263a163c2e13d5291938990ffe146a549a"
+  },
+  "07": {
+    "title": "After school",
+    "size": [
+      1920,
+      1280
+    ],
+    "bit": 16,
+    "average_luma": 32.07,
+    "std": 30.35,
+    "bytes": 13097897,
+    "sha256": "614908cea2f3cb09ce046bb7b965c8871f1c91a94207c1d15fbdcbc1c7168425"
+  },
+  "08": {
+    "title": "Service side",
+    "size": [
+      1920,
+      1280
+    ],
+    "bit": 16,
+    "average_luma": 38.2,
+    "std": 30.3,
+    "bytes": 13169816,
+    "sha256": "ade70d3b29bcfcfea207b28a38e5aa46f8f0f88dc8f37b9b5ac62b7978784635"
+  }
+}

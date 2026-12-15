@@ -1,0 +1,236 @@
+{
+  "result": {
+    "scumble_material_families": {
+      "ivory": 7,
+      "resin": 9,
+      "cloth": 14,
+      "rust": 5,
+      "machine": 7,
+      "wall": 3,
+      "wood": 9
+    },
+    "count": 54,
+    "retained": "Original texture nodes, map links, atlas lettering, display emission, reflection, roughness and normals; base color is passed through an additional adjustable pigment layer."
+  },
+  "objects": 13140,
+  "meshes": 3331,
+  "images": 45,
+  "affected": [
+    [
+      "ABS  /  old ivory",
+      "ivory"
+    ],
+    [
+      "ABS  /  oxidized bone",
+      "ivory"
+    ],
+    [
+      "ABS  /  smoke",
+      "ivory"
+    ],
+    [
+      "ABS  /  warm gray",
+      "ivory"
+    ],
+    [
+      "Bakelite",
+      "resin"
+    ],
+    [
+      "Bed  /  laundered moss / yarn relief",
+      "cloth"
+    ],
+    [
+      "Bed  /  underside / yarn relief",
+      "cloth"
+    ],
+    [
+      "Bed  /  woven piping",
+      "cloth"
+    ],
+    [
+      "Board  /  kraft",
+      "rust"
+    ],
+    [
+      "Brass ferrules",
+      "rust"
+    ],
+    [
+      "Cable  /  black PVC",
+      "resin"
+    ],
+    [
+      "Cable  /  charcoal",
+      "resin"
+    ],
+    [
+      "Cable  /  unbleached",
+      "resin"
+    ],
+    [
+      "Ceiling  /  mineral",
+      "wall"
+    ],
+    [
+      "Chair  /  cocoa edge",
+      "cloth"
+    ],
+    [
+      "Chair  /  oxblood leatherette",
+      "cloth"
+    ],
+    [
+      "Copper  /  heat bloom",
+      "rust"
+    ],
+    [
+      "Cotton  /  oyster",
+      "cloth"
+    ],
+    [
+      "Cotton  /  salt",
+      "cloth"
+    ],
+    [
+      "CRT  /  aperture mask",
+      "machine"
+    ],
+    [
+      "Desk  /  oiled walnut",
+      "wood"
+    ],
+    [
+      "Enamel  /  anthracite",
+      "machine"
+    ],
+    [
+      "Epoxy  /  petrol blue",
+      "machine"
+    ],
+    [
+      "Epoxy case  /  oyster",
+      "ivory"
+    ],
+    [
+      "Flex  /  black PVC",
+      "resin"
+    ],
+    [
+      "Flex  /  canvas spiral",
+      "cloth"
+    ],
+    [
+      "Flex  /  foil",
+      "machine"
+    ],
+    [
+      "Floor  /  smoked oak 1",
+      "wood"
+    ],
+    [
+      "Floor  /  smoked oak 2",
+      "wood"
+    ],
+    [
+      "Floor  /  smoked oak 3",
+      "wood"
+    ],
+    [
+      "Floor  /  smoked oak 4",
+      "wood"
+    ],
+    [
+      "Floor  /  smoked oak 5",
+      "wood"
+    ],
+    [
+      "Floor  /  smoked oak 6",
+      "wood"
+    ],
+    [
+      "Gunmetal  /  rack",
+      "machine"
+    ],
+    [
+      "Maple veneer",
+      "wood"
+    ],
+    [
+      "Nickel",
+      "machine"
+    ],
+    [
+      "Paint  /  vermilion",
+      "rust"
+    ],
+    [
+      "Painted wood  /  grayed celadon",
+      "ivory"
+    ],
+    [
+      "PCB  /  aged fibre",
+      "resin"
+    ],
+    [
+      "PCB  /  solder mask",
+      "resin"
+    ],
+    [
+      "Rubber  /  feet",
+      "resin"
+    ],
+    [
+      "Satin aluminum",
+      "machine"
+    ],
+    [
+      "Terry  /  cinnamon",
+      "cloth"
+    ],
+    [
+      "Terry  /  cream",
+      "cloth"
+    ],
+    [
+      "Terry  /  panda",
+      "cloth"
+    ],
+    [
+      "Terry  /  soft pink",
+      "cloth"
+    ],
+    [
+      "Terry  /  walnut",
+      "cloth"
+    ],
+    [
+      "Terry  /  wheat",
+      "cloth"
+    ],
+    [
+      "Trim  /  stained birch",
+      "wood"
+    ],
+    [
+      "Vinyl  /  dark teal",
+      "resin"
+    ],
+    [
+      "Vulcanized rubber  /  cinnabar",
+      "rust"
+    ],
+    [
+      "Wall liner  /  salt blue",
+      "wall"
+    ],
+    [
+      "Walls  /  mineral plaster",
+      "wall"
+    ],
+    [
+      "White enamel trim",
+      "ivory"
+    ]
+  ]
+}

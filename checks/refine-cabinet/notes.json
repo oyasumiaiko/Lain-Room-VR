@@ -1,0 +1,142 @@
+[
+  {
+    "zone": "cabinet",
+    "issue": "Four West intake doors and castings had overlapping/coplanar back faces. Stamped intake holes through fascia / gasket / cabinet; pierced castings and fitted removable 4-point guard posts over recessed rotors.",
+    "before": {
+      "full_face_pair_count": 4,
+      "face_separation_mm": [
+        6e-05,
+        4.5e-05,
+        6e-05,
+        4.4e-05
+      ],
+      "center_ray_blocked_fascias": 4
+    },
+    "after": {
+      "face_separation_mm": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "clear_component_ray_tests": 16,
+      "intake_paths": 4,
+      "minimum_blade_to_perimeter_guard_mm": 13.48
+    }
+  },
+  {
+    "zone": "cabinet",
+    "issue": "Copper drains penetrated H-02 guide and ended without fittings. Replaced with permanently supported returns ending 6 mm inside seated compression fittings above/below rails.",
+    "before": {
+      "mesh_overlap_candidate_pairs_per_old_drain": [
+        21,
+        35
+      ],
+      "properly_seated_drains": 0
+    },
+    "after": {
+      "mesh_overlap_candidate_pairs_per_new_drain": [
+        0,
+        0
+      ],
+      "seated_ends": 4,
+      "supported_tube_locations": 4
+    }
+  },
+  {
+    "zone": "cabinet",
+    "issue": "H-02 diagnostic leads were free ends; each now connects keyed bulkhead-to-board with flexible boots.",
+    "before": 0,
+    "after": 8,
+    "units": "seated connector ends"
+  },
+  {
+    "zone": "cabinet",
+    "issue": "H-02 board service work: true recess, card standoffs, non-layered joined copper, populated component variants, extraction pivots.",
+    "before": {
+      "serviceable_cards": 0
+    },
+    "after": {
+      "serviceable_cards": 4,
+      "joined_traces": 28,
+      "new_vias": 56
+    }
+  },
+  {
+    "zone": "cabinet",
+    "issue": "Open PC tray: seated expansion PCBs, punched I/O openings, retaining rail, actual matched PSU cable sockets.",
+    "before": {
+      "blocked_slot_axes": 3,
+      "card_bracket_air_gap_mm": [
+        2.5001,
+        2.4999,
+        2.4999
+      ],
+      "connected_psu_ends": 0
+    },
+    "after": {
+      "open_slot_axes": 3,
+      "expansion_cards_supported": 3,
+      "connected_psu_ends": 14
+    }
+  },
+  {
+    "zone": "cabinet",
+    "issue": "Narrow west host tower now has two seated louver cartridges with genuinely recessed airflow paths.",
+    "before": {
+      "open_component_rays": 0
+    },
+    "after": {
+      "open_component_rays": 6,
+      "seated_cartridges": 2
+    }
+  },
+  {
+    "zone": "cabinet",
+    "issue": "Eliminated five coplanar shelf-face/extrusion-lip overlaps by leaving real reveal at each end.",
+    "before": [
+      [
+        -23.0,
+        1.0
+      ],
+      [
+        -23.0,
+        1.0
+      ],
+      [
+        -23.0,
+        1.0
+      ],
+      [
+        -23.0,
+        1.0
+      ],
+      [
+        -23.0,
+        1.0
+      ]
+    ],
+    "after": [
+      [
+        11.0,
+        35.0
+      ],
+      [
+        11.0,
+        35.0
+      ],
+      [
+        11.0,
+        35.0
+      ],
+      [
+        11.0,
+        35.0
+      ],
+      [
+        11.0,
+        35.0
+      ]
+    ]
+  }
+]

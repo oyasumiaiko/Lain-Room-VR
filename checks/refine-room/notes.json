@@ -1,0 +1,230 @@
+[
+  {
+    "zone": "room",
+    "issue": "Corner joinery · profiled mitered returns and separate doorway butt joints",
+    "before": {
+      "original_overlapping_pieces": 15,
+      "case_return_trim_axial_candidates": 18
+    },
+    "after": {
+      "new_profiled_runs": 13,
+      "finished_miter_reveal_mm": 0.74,
+      "doorway_butt_gaps_mm": 0.4
+    }
+  },
+  {
+    "zone": "room",
+    "issue": "Entry · toe-safe sloped threshold, real stops, lamp moved outside leaf",
+    "before": {
+      "emissive_leak_surface": true,
+      "light_y_before": -2.428,
+      "hinge_was_at_casing_edge": true
+    },
+    "after": {
+      "ceiling_indirect_light_inside_closed_leaf": false,
+      "opening_at_bottom_mm": 13.3,
+      "under_door_light_y": -2.643,
+      "liner_is_scuffed_brass_not_emission": true
+    }
+  },
+  {
+    "zone": "room",
+    "issue": "Windows across the street · continuous cloth replaces intersecting placeholder solids",
+    "before": {
+      "drapery": 152,
+      "overlaid_pleat_boxes": 456
+    },
+    "after": {
+      "individual_continuous_panels": 152,
+      "separate_pleat_intersection": 0
+    }
+  },
+  {
+    "zone": "room",
+    "issue": "Rooftop condenser units and support feet",
+    "before": {
+      "shared_end_or_base_faces": true
+    },
+    "after": {
+      "relocated_complete_sets": 3,
+      "minimum_side_spacing_for_conflicts_mm": 890
+    }
+  },
+  {
+    "zone": "room",
+    "issue": "Floor harness · curved and graded individual leads with seated terminals",
+    "before": {
+      "signal_and_heavy_meshes": 32,
+      "overlapping_pairs": 171,
+      "triangle_overlap_hits": 24892,
+      "worst": [
+        [
+          512,
+          "Signal  /  SCSI return.001",
+          "Signal  /  SCSI return.006"
+        ],
+        [
+          460,
+          "Signal  /  console tail.001",
+          "Signal  /  console tail.002"
+        ],
+        [
+          444,
+          "Signal  /  console tail.001",
+          "Signal  /  console tail.005"
+        ],
+        [
+          442,
+          "Signal  /  SCSI return.005",
+          "Signal  /  SCSI return.006"
+        ],
+        [
+          442,
+          "Signal  /  SCSI return",
+          "Signal  /  SCSI return.005"
+        ],
+        [
+          424,
+          "Signal  /  SCSI return.002",
+          "Signal  /  SCSI return.003"
+        ],
+        [
+          416,
+          "Signal  /  SCSI return.001",
+          "Signal  /  SCSI return.007"
+        ],
+        [
+          412,
+          "Signal  /  SCSI return",
+          "Signal  /  SCSI return.001"
+        ]
+      ]
+    },
+    "after": {
+      "signal_and_heavy_meshes": 11,
+      "overlapping_pairs": 0,
+      "triangle_overlap_hits": 0,
+      "worst": [],
+      "maximum_local_crossing_lift_mm": 134.48,
+      "supported_routes": 15,
+      "largest_lifts_mm": [
+        [
+          134.48,
+          "H-02 / console trunk"
+        ],
+        [
+          110.74,
+          "SCSI / seated peripheral lead 04"
+        ],
+        [
+          110.74,
+          "SCSI / seated peripheral lead 03"
+        ],
+        [
+          110.74,
+          "SCSI / seated peripheral lead 02"
+        ],
+        [
+          110.74,
+          "SCSI / seated peripheral lead 01"
+        ]
+      ]
+    }
+  },
+  {
+    "zone": "room",
+    "issue": "Service folio · bound signatures, individually formed printed sheets and eased cloth binding",
+    "before": {
+      "legacy_components": 16,
+      "sheet_thickness_mm": "only final leaf had thickness"
+    },
+    "after": {
+      "separate_leaves": 14,
+      "caliper_mm": 0.14,
+      "nominal_interleaf_relief_mm": 0.305,
+      "cover_profile_and_edges": true
+    }
+  },
+  {
+    "zone": "room",
+    "issue": "Floor tools and two 72-pin period memory cards · support and gull-wing leads",
+    "before": {
+      "lowest_source_mesh_z_mm": [
+        [
+          "Memory  /  SIMM",
+          1.6
+        ],
+        [
+          "Memory  /  SIMM.001",
+          1.6
+        ],
+        [
+          "Cedar  /  pencil",
+          0.16
+        ],
+        [
+          "Bench screwdriver",
+          0.4
+        ]
+      ]
+    },
+    "after": {
+      "lowest_source_mesh_z_mm": [
+        [
+          "Memory  /  SIMM",
+          0.23
+        ],
+        [
+          "Memory  /  SIMM.001",
+          0.23
+        ],
+        [
+          "Cedar  /  pencil",
+          0.23
+        ],
+        [
+          "Bench screwdriver",
+          0.23
+        ]
+      ]
+    }
+  },
+  {
+    "zone": "room",
+    "issue": "Spare reel · one wound cable with a terminated free end",
+    "before": {
+      "unconnected_ring_and_tail_meshes": 14
+    },
+    "after": {
+      "continuous_turns": 10.9,
+      "free_end": "strain relief into bayonet body",
+      "winding_phase_separation_mm": 8.67
+    }
+  },
+  {
+    "zone": "room",
+    "issue": "Floor prop placement · spool and detached lid cleared from the two heavy hose jackets",
+    "before": {
+      "test_against_previous_position_triangle_overlaps": {
+        "one_long_hose_and_reel": 1193,
+        "armored_bypass_and_cover": 204
+      },
+      "cover_y_m": -0.808,
+      "chair_location_m": [
+        0.432,
+        0.879,
+        0.0
+      ]
+    },
+    "after": {
+      "targeted_cover_hose_triangle_overlaps": 0,
+      "targeted_spool_hose_triangle_overlaps": 0,
+      "cover_y_m": -0.893,
+      "chair_location_m": [
+        0.492,
+        0.934,
+        0.0
+      ]
+    }
+  }
+]

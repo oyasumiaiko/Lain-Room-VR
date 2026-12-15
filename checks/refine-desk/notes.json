@@ -1,0 +1,111 @@
+[
+  {
+    "zone": "desk",
+    "issue": "Keyboard: integrated ink, no parallel floating layer",
+    "before": 104,
+    "after": 0,
+    "units": "floating legend objects"
+  },
+  {
+    "zone": "desk",
+    "issue": "Keyboard: separated neighboring switch caps",
+    "before": "original planar top",
+    "after": 1.52,
+    "units": "mm minimum horizontal gap"
+  },
+  {
+    "zone": "desk",
+    "issue": "NAVI  /  19-inch main glass/painted bezel overlap",
+    "before": 28,
+    "after": 0,
+    "units": "evaluated face-pair candidates"
+  },
+  {
+    "zone": "desk",
+    "issue": "Sub monitor  /  terminal glass/painted bezel overlap",
+    "before": 28,
+    "after": 0,
+    "units": "evaluated face-pair candidates"
+  },
+  {
+    "zone": "desk",
+    "issue": "Security CRT  /  waiting glass/painted bezel overlap",
+    "before": 28,
+    "after": 0,
+    "units": "evaluated face-pair candidates"
+  },
+  {
+    "zone": "desk",
+    "issue": "Desk optical-mechanical mouse",
+    "before": "three intersecting ellipsoid buttons and a fake paper label",
+    "after": "individual molded click caps, seam and glide shoes; genuine gaps 0.8–1.0mm"
+  },
+  {
+    "zone": "desk",
+    "issue": "Tachibana tower fan recess through front fascia",
+    "before": "front panel blocked shaft center",
+    "after": 0,
+    "units": "front panel hits on central axis; guard still modeled"
+  },
+  {
+    "zone": "desk",
+    "issue": "Desk cable tray outer side coplanarity",
+    "before": "shared X planes on end caps",
+    "after": "rail shortened 2.4mm, 1.2mm inset at each end"
+  },
+  {
+    "zone": "desk",
+    "issue": "Desktop through holes",
+    "before": "solid slab under 2 dummy grommets",
+    "after": 2,
+    "units": "bore-center clearance rays"
+  },
+  {
+    "zone": "desk",
+    "issue": "Keyboard tail clipped CRT foot",
+    "before": 14,
+    "after": 0,
+    "units": "evaluated face-pair candidates"
+  },
+  {
+    "zone": "desk",
+    "issue": "CRT monitor leads",
+    "before": "6 short tails terminate into dummy discs",
+    "after": 6,
+    "units": "seated boots to bores or tower service ports"
+  },
+  {
+    "zone": "desk",
+    "issue": "Mouse input endpoint",
+    "before": "unattached",
+    "after": 0,
+    "units": "exposed connector gap / mm (lead enters overmold)"
+  },
+  {
+    "zone": "desk",
+    "issue": "Patch bare wires crossed false jack faces",
+    "before": 10,
+    "after": 0,
+    "units": "evaluated face-pair candidates; socket rings and inserted collars instead"
+  },
+  {
+    "zone": "desk",
+    "issue": "Headphone cups visibly embedded in desktop",
+    "before": -8.0,
+    "after": -0.08,
+    "units": "mm bottom relative to worktop"
+  },
+  {
+    "zone": "desk",
+    "issue": "Desk memos",
+    "before": "parallel print overlays on loose flat blocks",
+    "after": 3,
+    "units": "printed sheet meshes, directly shaded"
+  },
+  {
+    "zone": "desk",
+    "issue": "Dressed wire interference check",
+    "before": "14 chosen joins touch their cable overmolds",
+    "after": "0 unintended surface contacts across all 12 modeled routed leads"
+  }
+]

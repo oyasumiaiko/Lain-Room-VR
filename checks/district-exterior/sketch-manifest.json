@@ -1,0 +1,15 @@
+{
+  "objects": 820,
+  "mesh modules": 568,
+  "instances": 191,
+  "polygons": 550914,
+  "vertices": 802993,
+  "lights": 61,
+  "collections": 21,
+  "image_sources": {
+    "EXT | Original enamel lettering \u00b7 Shizukawa": true,
+    "qwantani_dusk_2_puresky_2k.hdr": true
+  },
+  "file_size_MB": 20.78,
+  "elapsed": 2.298398017883301
+}

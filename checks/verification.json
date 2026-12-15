@@ -1,0 +1,207 @@
+{
+  "file": "Layer 09 - Lain.blend",
+  "bytes": 63285005,
+  "version": "5.2.2 LTS",
+  "engine": "CYCLES",
+  "scale_m": 1.0,
+  "authoring_meshes": 2442,
+  "mesh_objects": 11412,
+  "lights": 18,
+  "materials": 110,
+  "image_maps": {
+    "brown_leather_Diffuse.jpg": 503348,
+    "brown_leather_nor_gl.jpg": 863280,
+    "brown_leather_Rough.jpg": 686142,
+    "calendar.png": 45119,
+    "cotton_jersey_Diffuse.jpg": 581360,
+    "cotton_jersey_nor_gl.jpg": 678670,
+    "cotton_jersey_Rough.jpg": 865264,
+    "grey_oak_veneer_01_Diffuse.jpg": 2433467,
+    "grey_oak_veneer_01_nor_gl.jpg": 1383902,
+    "grey_oak_veneer_01_Rough.jpg": 3242528,
+    "grime.png": 644098,
+    "keys.png": 53603,
+    "labels.png": 148640,
+    "note.png": 14454,
+    "oak_veneer_01_Diffuse.jpg": 2831117,
+    "oak_veneer_01_nor_gl.jpg": 2429019,
+    "oak_veneer_01_Rough.jpg": 3968436,
+    "paper0.png": 20236,
+    "paper1.png": 20410,
+    "paper2.png": 26624,
+    "paper3.png": 27913,
+    "paper4.png": 25991,
+    "paper5.png": 25609,
+    "qwantani_dusk_2_puresky_2k.hdr": 4612798,
+    "rough_linen_Diffuse.jpg": 835801,
+    "rough_linen_nor_gl.jpg": 916843,
+    "rough_linen_Rough.jpg": 1083725,
+    "screen0.png": 1063170,
+    "screen1.png": 1131072,
+    "screen2.png": 1095530,
+    "screen3.png": 1277522,
+    "screen4.png": 1077109,
+    "terry_cloth_Diffuse.jpg": 933725,
+    "terry_cloth_nor_gl.jpg": 1094798,
+    "terry_cloth_Rough.jpg": 907821,
+    "white_plaster_02_Diffuse.jpg": 2568315,
+    "white_plaster_02_nor_gl.jpg": 3379814,
+    "white_plaster_02_Rough.jpg": 1604444,
+    "wood_table_worn_Diffuse.jpg": 3108339,
+    "wood_table_worn_nor_gl.jpg": 3142587,
+    "wood_table_worn_Rough.jpg": 2890891
+  },
+  "missing": [],
+  "foreign_libraries": [],
+  "no_material": [],
+  "no_faces": [],
+  "triangle_count_modifiers_applied": 1741040,
+  "by_collection": {
+    "01  •  Apartment | joinery & boards": 390,
+    "02  •  Entrance | threshold & switches": 91,
+    "03  •  After the rain | beyond the window": 1032,
+    "04  •  Neighbourhood | sashes & rooflines": 2627,
+    "10  •  NAVI | desk, controls & chair": 1666,
+    "11  •  Peripheral | service cart & SCSI stack": 484,
+    "12  •  Backbone | full-height array": 1235,
+    "13  •  Mainframe | louvered compressor & open boards": 683,
+    "14  •  Side bank | CRT & tower cluster": 1108,
+    "20  •  Chiller | service tank & pump": 273,
+    "21  •  Air & water | suspended conduit": 176,
+    "22  •  Overhead circuits | cable ladders": 134,
+    "23  •  Floor | heavy and signal leads": 32,
+    "30  •  Bed | washed linen & mattress": 60,
+    "31  •  Bed | portable terminal": 193,
+    "32  •  Sill | the night shift": 209,
+    "40  •  Notes | the half-finished repair": 644,
+    "41  •  Bedside | clock, books & low practical": 107,
+    "43  •  Service | plugs & fasteners": 232,
+    "44  •  Domestic | low wall & doorway": 36,
+    "80  •  Light | blue hour": 0,
+    "90  •  Observation | standing & seated": 0
+  },
+  "first_person": {
+    "01  /  At the door": {
+      "eye_height_m": 1.553,
+      "near_clip_m": 0.025,
+      "closest_of_9_rays": [
+        2.8631,
+        "Duvet  /  drape"
+      ],
+      "centre_ray": [
+        3.7474,
+        "Keywell"
+      ]
+    },
+    "02  /  Between the wires": {
+      "eye_height_m": 1.308,
+      "near_clip_m": 0.025,
+      "closest_of_9_rays": [
+        2.3594,
+        "Semicircular intake hood"
+      ],
+      "centre_ray": [
+        3.7916,
+        "North  /  recessed wall"
+      ]
+    },
+    "03  /  At the console": {
+      "eye_height_m": 1.23,
+      "near_clip_m": 0.025,
+      "closest_of_9_rays": [
+        1.0329,
+        "Convex phosphor glass"
+      ],
+      "centre_ray": [
+        1.0329,
+        "Convex phosphor glass"
+      ]
+    },
+    "04  /  By the sill": {
+      "eye_height_m": 1.458,
+      "near_clip_m": 0.025,
+      "closest_of_9_rays": [
+        2.4641,
+        "Quiet glass"
+      ],
+      "centre_ray": [
+        2.6009,
+        "Quiet glass"
+      ]
+    },
+    "05  /  The other room": {
+      "eye_height_m": 1.518,
+      "near_clip_m": 0.025,
+      "closest_of_9_rays": [
+        2.4951,
+        "Duvet  /  drape"
+      ],
+      "centre_ray": [
+        3.2686,
+        "West hall return.001"
+      ]
+    },
+    "06  /  Boards and gaskets": {
+      "eye_height_m": 1.022,
+      "near_clip_m": 0.025,
+      "closest_of_9_rays": [
+        0.831,
+        "Upper lip"
+      ],
+      "centre_ray": [
+        0.831,
+        "Upper lip"
+      ]
+    },
+    "07  /  After school": {
+      "eye_height_m": 1.182,
+      "near_clip_m": 0.025,
+      "closest_of_9_rays": [
+        1.5818,
+        "Reel  /  cheek.001"
+      ],
+      "centre_ray": [
+        2.2545,
+        "Signal  /  console tail.003"
+      ]
+    },
+    "08  /  Service side": {
+      "eye_height_m": 1.389,
+      "near_clip_m": 0.025,
+      "closest_of_9_rays": [
+        1.6877,
+        "Convex phosphor glass.005"
+      ],
+      "centre_ray": [
+        2.2695,
+        "Sight  /  reservoir.001"
+      ]
+    }
+  },
+  "aisle": {
+    "sample_points": 561,
+    "span_across_path_m": 0.44,
+    "floor_min_m": -0.0145,
+    "highest_feature_m": 0.0038,
+    "feature": "Card.001",
+    "overhead_m": 2.433,
+    "obstacles_over_90mm": []
+  },
+  "viewport": [
+    {
+      "perspective": "PERSP",
+      "overlays": false,
+      "type": "SOLID",
+      "color": "TEXTURE",
+      "eye_position_m": [
+        -0.342,
+        -2.174,
+        1.553
+      ],
+      "scene_camera": "01  /  At the door",
+      "lens": 40.70000076293945
+    }
+  ],
+  "duplicate_names": 0,
+  "scene_surface_maps": 24
+}

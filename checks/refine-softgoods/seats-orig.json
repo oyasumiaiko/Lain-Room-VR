@@ -1,0 +1,45 @@
+{
+  "01  •  Taro": [
+    [
+      "Terry  /  torso",
+      "Track",
+      16
+    ]
+  ],
+  "02  •  Little bear": [],
+  "03  •  Mugi": [
+    [
+      "Terry  /  torso  /  nap.002",
+      "Track",
+      14
+    ],
+    [
+      "Terry  /  torso  /  nap.002",
+      "Track  /  lip",
+      5
+    ],
+    [
+      "Terry  /  torso.002",
+      "Track",
+      22
+    ],
+    [
+      "Terry  /  torso.002",
+      "Track  /  lip",
+      12
+    ]
+  ],
+  "04  •  Panda": [],
+  "05  •  Cinnamon": [
+    [
+      "Terry  /  torso  /  nap.004",
+      "Track",
+      7
+    ],
+    [
+      "Terry  /  torso.004",
+      "Track",
+      16
+    ]
+  ]
+}

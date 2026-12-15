@@ -1,0 +1,146 @@
+{
+  "scope": "district interior, reference room external to this module",
+  "sha": "B109A84C299C5926260474A925ACCF716F6060599BDF689E7C9D39A3030110D0",
+  "old": {
+    "Layer 09 - Lain.blend": "BA052735332F2C9C319BBAA74F80A9486F8106D861E241BC463936943192BD23",
+    "Layer 09 - Lain - Refined.blend": "12BC9F8FB4A1C7F59B270FA24F958E55A8AB67BB216FC74317ADD8527BF10308",
+    "Lain Room - Scene Studies.blend": "A5CE0C648874D6DB551E135634E8432B80721DE56589FB8663C69AB836273B8E",
+    "Lain Room - Animation Art Direction.blend": "6E58095E3F43272219AD8E792DACEBF88EF17FAD8E0F24A5CA414CD3F870F06D",
+    "Lain Room - Painted Background.blend": "BFCA9C18E65E57EA570BE8785BEFFA04C335A19FB38F369505D6979404EF9615"
+  },
+  "objects": {
+    "MESH": 2380,
+    "CURVE": 120,
+    "LIGHT": 21,
+    "FONT": 46,
+    "EMPTY": 10,
+    "CAMERA": 7
+  },
+  "route": [
+    [
+      -0.29,
+      -2.483,
+      0
+    ],
+    [
+      -0.29,
+      -3.86,
+      0
+    ],
+    [
+      -0.31,
+      -6.72,
+      0
+    ],
+    [
+      0.415,
+      -6.7,
+      0
+    ],
+    [
+      0.415,
+      -6.174,
+      0
+    ],
+    [
+      0.415,
+      -3.838,
+      -1.55
+    ],
+    [
+      1.565,
+      -3.786,
+      -1.55
+    ],
+    [
+      1.565,
+      -6.22,
+      -3.1
+    ],
+    [
+      1.565,
+      -7.151,
+      -3.1
+    ],
+    [
+      2.216,
+      -7.151,
+      -3.1
+    ]
+  ],
+  "status": {
+    "shell": {
+      "main_entry": [
+        -7.73,
+        -6.57
+      ],
+      "height": 2.14,
+      "exterior_wall_x": 2.216
+    },
+    "stairs": {
+      "rise": 0.17222222222222222,
+      "go": 0.272,
+      "flight_rises": 9,
+      "turn_height": -1.55
+    },
+    "hall": {
+      "status": "unit plaques, notices, warm practicals, utility closet and floor dressing, door swing clear"
+    },
+    "rooms": {
+      "program": "Kitchenette and dining, laundry with private bath and entry storage",
+      "east_clear": [
+        "-4.75\u2026-3.80",
+        "-7.90\u2026-6.90"
+      ],
+      "entry_routes": [
+        [
+          [
+            -1.28,
+            -4.275
+          ],
+          [
+            -2.28,
+            -4.275
+          ],
+          [
+            -3.57,
+            -4.289
+          ]
+        ],
+        [
+          [
+            -1.28,
+            -7.4
+          ],
+          [
+            -2.13,
+            -7.44
+          ],
+          [
+            -2.76,
+            -7.66
+          ],
+          [
+            -3.32,
+            -7.72
+          ],
+          [
+            -3.9,
+            -7.73
+          ]
+        ]
+      ],
+      "no_external_textures": true
+    },
+    "lobby": {
+      "lobby": "mailboxes, notice press, parcel bench, umbrella stand, meter conduits, emergency bottle, drainage and open threshold",
+      "entry_lane_y": -7.15,
+      "floor_z": -3.1,
+      "exit_jamb_min_max_y": [
+        -7.733,
+        -6.568
+      ],
+      "fixture_approach_clear": true
+    }
+  }
+}

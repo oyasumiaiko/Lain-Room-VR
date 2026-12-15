@@ -1,0 +1,22 @@
+00:00.688  blend            | Read blend: "C:\Users\wintermute\Documents\Codex\Lain-Room-VR\Layer 09 - Lain.blend"
+00:01.688  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+BlenderMCP addon registered
+RENDERING 01  /  At the door GPU 1320 18
+00:12.156  render           | Saved: 'C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\01.png'
+SAVED C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\01.png 10.46
+RENDERING 03  /  At the console GPU 1320 18
+00:20.266  render           | Saved: 'C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\03.png'
+SAVED C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\03.png 8.1
+RENDERING 04  /  By the sill GPU 1320 18
+00:28.406  render           | Saved: 'C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\04.png'
+SAVED C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\04.png 8.14
+RENDERING 05  /  The other room GPU 1320 18
+00:36.766  render           | Saved: 'C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\05.png'
+SAVED C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\05.png 8.36
+RENDERING 08  /  Service side GPU 1320 18
+00:45.141  render           | Saved: 'C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\08.png'
+SAVED C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\08.png 8.37
+BlenderMCP addon unregistered
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

@@ -1,0 +1,14 @@
+Code executed successfully: Verified isolated Blender 5.2.2 LTS 70504
+ART Seven low-key ash shutters, two ceiling rectangles, unobstructed sash, low dark cloth, six hand-shaped plush silhouettes and individually seated window infrastructure.
+ASSET GROUP room 471
+ART Added an irregular charcoal inspection bank between the low bedding and the side-facing tube. Five partially obscured green inspection slits, a dark ring fan and staggered lid echo the localized green machinery on the original dark frame.
+ART Modeled a full-height slab with a truly open circular inlet and projecting pressed crescent, separate dark baffles, and an offset oscilloscope. Rear stacks and desk are intentionally uneven, with a low sideways tube by the bed.
+ART Four patterned CRT faces and one hard icy highlight are placed as separated light sources. Large cream, slate, and deep-blue shape families replace realistic fine-grain machine detail. All drawn screen graphics are original mesh strips.
+ASSET GROUP machines 1280
+ART 用四条不同轮廓的显眼弯管组织视线；分线盒落地，和墙及机壳上的可见接口对接。保留 44 厘米过道，地面由几笔断开的反射提示涂层，不铺满高光。
+Animation loom: 12 continuous routes, minimum head/side separation 0.3557
+ASSET GROUP loom 1514
+ART Louver relief stays in geometry, but near-colour slots cluster behind the rear terminal to stop a full-wall line pattern consuming the composition.
+ART Original layered spectral drawings use skew planes and uneasy blue-green shapes over the far wall; kept as a local projection effect and omitted in the direct backlight variant.
+Info: Saved as "candidate.blend"
+ANIMATION BUILD COMPLETE candidate.blend 5678571 {'01  /  PROTOCOL · phosphor and ink': {'MESH': 1490, 'EMPTY': 42, 'CAMERA': 4, 'LIGHT': 15}, '02  /  PROTOCOL · ochre window': {'MESH': 1487, 'EMPTY': 42, 'CAMERA': 2, 'LIGHT': 6}}

@@ -1,0 +1,37 @@
+{
+  "filename": "value-sketch.blend",
+  "protected_original_hashes": {
+    "Layer 09 - Lain.blend": "BA052735332F2C9C319BBAA74F80A9486F8106D861E241BC463936943192BD23",
+    "Layer 09 - Lain - Refined.blend": "12BC9F8FB4A1C7F59B270FA24F958E55A8AB67BB216FC74317ADD8527BF10308",
+    "Lain Room - Scene Studies.blend": "A5CE0C648874D6DB551E135634E8432B80721DE56589FB8663C69AB836273B8E"
+  },
+  "reference_camera": "01  /  At the door",
+  "packed_images": {},
+  "scenes": {
+    "01  /  PROTOCOL · phosphor and ink": {
+      "MESH": 1419,
+      "EMPTY": 41,
+      "CAMERA": 4,
+      "LIGHT": 12
+    }
+  },
+  "notes": [
+    {
+      "evidence": "A8/A9 & Layer 09 no.28",
+      "art direction": "Seven low-key ash shutters, two ceiling rectangles, unobstructed sash, low dark cloth, six hand-shaped plush silhouettes and individually seated window infrastructure."
+    },
+    {
+      "evidence": "https://lainarchive.com/books/inside-restore/pages/0165.jpg",
+      "art direction": "Modeled a full-height slab with a truly open circular inlet and projecting pressed crescent, separate dark baffles, and an offset oscilloscope. Rear stacks and desk are intentionally uneven, with a low sideways tube by the bed."
+    },
+    {
+      "evidence": "https://lainru.org/storage/gallery/Screenshots/layer_09_00013.jpg",
+      "art direction": "Four patterned CRT faces and one hard icy highlight are placed as separated light sources. Large cream, slate, and deep-blue shape families replace realistic fine-grain machine detail. All drawn screen graphics are original mesh strips."
+    },
+    {
+      "evidence": "https://lainarchive.com/books/inside-restore/pages/0165.jpg and original TV Layer 09 frame 00013",
+      "art direction": "用四条不同轮廓的显眼弯管组织视线；分线盒落地，和墙及机壳上的可见接口对接。保留 44 厘米过道，地面由几笔断开的反射提示涂层，不铺满高光。",
+      "interpretation": "接口和尺寸是实物化解释，非原稿标注。"
+    }
+  ]
+}

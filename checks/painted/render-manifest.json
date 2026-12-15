@@ -1,0 +1,26 @@
+{
+  "Original doorway": {
+    "w": 1920,
+    "h": 1440,
+    "depth": 16,
+    "sha256": "a9fc8496deaae360799717f50606db65d8258b4ca7424ed73dd6511d209d2a86"
+  },
+  "Painted doorway": {
+    "w": 1920,
+    "h": 1440,
+    "depth": 16,
+    "sha256": "0a4bb55e4e2c8ffd045bb38efc2c9bc127c236dd60b81b1a17ae97cad28805e8"
+  },
+  "Cooler detail": {
+    "w": 1920,
+    "h": 1440,
+    "depth": 16,
+    "sha256": "82401c78457db328356246df860a460c34f306cf757b0c6f2b55712342eb38b0"
+  },
+  "Console detail": {
+    "w": 1920,
+    "h": 1440,
+    "depth": 16,
+    "sha256": "af6e83e1367343cdc523774195364317a7776950494c68f0689ef3b3b00b974f"
+  }
+}

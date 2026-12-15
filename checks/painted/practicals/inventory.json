@@ -1,0 +1,77 @@
+{
+  "principle": "Selectable additive brushed-emission glaze, world-bounded and surface-facing; source mesh data, textures and physical legends remain in place.",
+  "affected": {
+    "01 | cooler cut, against quarter-blue": [
+      "Pale presswork",
+      "Enclosure  /  face",
+      "Semicircular intake hood",
+      "Compressor  /  adjustable baffle",
+      "Compressor  /  adjustable baffle.001",
+      "Compressor  /  adjustable baffle.002",
+      "Compressor  /  adjustable baffle.003",
+      "Compressor  /  adjustable baffle.004",
+      "Compressor  /  adjustable baffle.005",
+      "Compressor  /  adjustable baffle.006",
+      "Compressor  /  adjustable baffle.007",
+      "Compressor  /  adjustable baffle.008",
+      "Compressor  /  adjustable baffle.009",
+      "Compressor  /  adjustable baffle.010"
+    ],
+    "02 | Copland screen return": [
+      "Bezel  /  cast frame",
+      "Junction / end cap",
+      "Junction / aluminum belly",
+      "Worktop",
+      "Cable tray  /  rail",
+      "Knee rail"
+    ],
+    "03 | side display in green-blue": [
+      "Bezel  /  cast frame.003",
+      "Rear casing.003"
+    ],
+    "04 | hints caught by the far bank": [
+      "Shield.002",
+      "Face plate.002",
+      "Front molding",
+      "Drive face",
+      "Drive face.001",
+      "Drive face.002",
+      "Drive face.003",
+      "Shield.003",
+      "Face plate.003",
+      "Shield.004",
+      "Face plate.004",
+      "Shield.005",
+      "Face plate.005",
+      "Shield.006",
+      "Face plate.006",
+      "Front molding.001",
+      "Drive face.005",
+      "Drive face.006",
+      "Front molding.002",
+      "Drive face.007",
+      "Drive face.008",
+      "Drive face.009",
+      "Shield.007",
+      "Face plate.007"
+    ],
+    "05 | cool edge lost on the floor": [
+      "CH-04 / primary insulated return",
+      "West / armored bypass",
+      "West / cloth covered telemetry",
+      "Signal / west bus coax 01",
+      "Signal / west bus coax 03",
+      "Signal / west bus coax 05",
+      "Signal / west bus coax 07",
+      "Signal / west bus coax 09",
+      "Signal / west bus coax 11",
+      "Signal / west bus coax 14"
+    ],
+    "06 | dim shaft along the return": [
+      "Exhaust  /  west riser",
+      "Exhaust  /  processor feed",
+      "Exhaust  /  window return",
+      "Air  /  compressor"
+    ]
+  }
+}

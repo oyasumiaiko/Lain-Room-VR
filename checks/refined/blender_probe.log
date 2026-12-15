@@ -1,0 +1,20 @@
+BlenderMCP addon registered
+Server thread started
+HEADLESS MCP READY 5.2.2 LTS 60686
+Connected to client: ('127.0.0.1', 60699)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Client disconnected
+Client handler stopped
+Error accepting connection: [WinError 10038] 在一个非套接字上尝试了一个操作。
+Server thread stopped
+BlenderMCP server stopped
+HEADLESS MCP FINISHED
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

@@ -1,0 +1,136 @@
+{
+  "file": "Lain Room - Animation Art Direction.blend",
+  "sha256": "6E58095E3F43272219AD8E792DACEBF88EF17FAD8E0F24A5CA414CD3F870F06D",
+  "previous_files": {
+    "Layer 09 - Lain.blend": "BA052735332F2C9C319BBAA74F80A9486F8106D861E241BC463936943192BD23",
+    "Layer 09 - Lain - Refined.blend": "12BC9F8FB4A1C7F59B270FA24F958E55A8AB67BB216FC74317ADD8527BF10308",
+    "Lain Room - Scene Studies.blend": "A5CE0C648874D6DB551E135634E8432B80721DE56589FB8663C69AB836273B8E"
+  },
+  "shared_mesh_objects": 1482,
+  "blender": "5.2.2 LTS",
+  "packed_images": {
+    "Original phosphor drawing 1": 1592881,
+    "Original phosphor drawing 2": 1592881,
+    "Original phosphor drawing 3": 1592881
+  },
+  "scene_selection": "01  /  PROTOCOL · phosphor and ink",
+  "scenes": {
+    "01  /  PROTOCOL · phosphor and ink": {
+      "count_by_type": {
+        "MESH": 1486,
+        "EMPTY": 42,
+        "CAMERA": 4,
+        "LIGHT": 15
+      },
+      "cameras": {
+        "M1 / Exact previous doorway composition": {
+          "z_eye": 1.553,
+          "first_center_hit": [
+            3.857788597734334,
+            "Desk | near edge value stripe"
+          ],
+          "closest_hit": [
+            2.965727798682049,
+            "Chiller | sheet shell with circular punched face"
+          ],
+          "lens_mm": 20.350000381469727
+        },
+        "N1 / At the room threshold": {
+          "z_eye": 1.553,
+          "first_center_hit": [
+            3.8008912728235056,
+            "Keyboard | painted key mass.012"
+          ],
+          "closest_hit": [
+            2.9960991363278033,
+            "Chiller | sheet shell with circular punched face"
+          ],
+          "lens_mm": 23.700000762939453
+        },
+        "N2 / At the backbone": {
+          "z_eye": 1.47,
+          "first_center_hit": [
+            3.425185387703542,
+            "Shutter blade / broad sloped face.067"
+          ],
+          "closest_hit": [
+            2.0315231928142254,
+            "CRT | stepped front moulding"
+          ],
+          "lens_mm": 25.899999618530273
+        },
+        "N3 / Kneeling by the loom": {
+          "z_eye": 0.922,
+          "first_center_hit": [
+            3.0777566248833517,
+            "CRT | independently curved drawn screen.002"
+          ],
+          "closest_hit": [
+            2.1700437084094224,
+            "Intake | folded black baffle 04"
+          ],
+          "lens_mm": 24.799999237060547
+        }
+      },
+      "aisle": {
+        "geometric_samples": 671,
+        "width_m": 0.44,
+        "highest_point_m": 0.0026099681854248047,
+        "clear_height_m": 2.495500087738037,
+        "issues": []
+      }
+    },
+    "02  /  PROTOCOL · ochre window": {
+      "count_by_type": {
+        "MESH": 1483,
+        "EMPTY": 42,
+        "CAMERA": 2,
+        "LIGHT": 6
+      },
+      "cameras": {
+        "W1 / Sill in the ochre cut": {
+          "z_eye": 1.553,
+          "first_center_hit": [
+            2.31319974448442,
+            "Felt belly.002"
+          ],
+          "closest_hit": [
+            1.5744374989340018,
+            "D • foreground east / swollen sleeve"
+          ],
+          "lens_mm": 27.5
+        },
+        "W2 / From the clear aisle": {
+          "z_eye": 1.553,
+          "first_center_hit": [
+            2.214655503173344,
+            "Inspection | upper bay shade"
+          ],
+          "closest_hit": [
+            1.4535599859921806,
+            "D • foreground east / swollen sleeve | join 03"
+          ],
+          "lens_mm": 24.799999237060547
+        }
+      },
+      "aisle": {
+        "geometric_samples": 671,
+        "width_m": 0.44,
+        "highest_point_m": 0.0026099681854248047,
+        "clear_height_m": 2.495500087738037,
+        "issues": []
+      }
+    }
+  },
+  "free_viewports": [
+    {
+      "perspective": "PERSP",
+      "preview": "MATERIAL",
+      "eye_m": [
+        -0.318,
+        -2.186,
+        1.553
+      ]
+    }
+  ]
+}

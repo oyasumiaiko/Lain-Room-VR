@@ -1,0 +1,11 @@
+00:00.797  blend            | Read blend: "C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\refine-coolant\proof.blend"
+00:02.078  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+RENDERING 08  /  Service side GPU 900 16
+00:10.578  render           | Saved: 'C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\refine-coolant\08.png'
+SAVED C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\refine-coolant\08.png 8.5
+RENDERING 02  /  Between the wires GPU 900 16
+00:17.750  render           | Saved: 'C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\refine-coolant\02.png'
+SAVED C:\Users\wintermute\Documents\Codex\Lain-Room-VR\checks\refine-coolant\02.png 7.16
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

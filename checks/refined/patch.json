@@ -1,0 +1,948 @@
+{
+  "base_sha256": "BA052735332F2C9C319BBAA74F80A9486F8106D861E241BC463936943192BD23",
+  "output": "Layer 09 - Lain - Refined.blend",
+  "counts_before": {
+    "MESH": 11412,
+    "EMPTY": 347,
+    "LIGHT": 18,
+    "CAMERA": 8
+  },
+  "counts_after": {
+    "MESH": 12751,
+    "EMPTY": 358,
+    "LIGHT": 18,
+    "CAMERA": 13
+  },
+  "packed_images": 43,
+  "measurements": [
+    {
+      "zone": "coolant",
+      "issue": "CH-04 sight glass wall / free liquid head space",
+      "before": "Two intersecting full solids; liquid height 368 mm",
+      "after": "3.35 mm true annular glass wall; 0.27 mm air gap to glycol; distinct liquid surfaces at 827/861 mm; positive captured rim and 54–89 mm headspace"
+    },
+    {
+      "zone": "coolant",
+      "issue": "Duct envelope pair: Exhaust  /  processor feed & Exhaust  /  west riser",
+      "before": 18.39,
+      "after": 61.85,
+      "units": "mm nominal surface clearance (negative = overlap)"
+    },
+    {
+      "zone": "coolant",
+      "issue": "Duct envelope pair: Exhaust  /  window return & Exhaust  /  processor feed",
+      "before": 50.14,
+      "after": 63.64,
+      "units": "mm nominal surface clearance (negative = overlap)"
+    },
+    {
+      "zone": "coolant",
+      "issue": "Duct envelope pair: Air  /  compressor & Exhaust  /  window return",
+      "before": 59.63,
+      "after": 28.2,
+      "units": "mm nominal surface clearance (negative = overlap)"
+    },
+    {
+      "zone": "coolant",
+      "issue": "All six main duct envelopes and inside bend radii",
+      "before": "Original interpolating splines included tighter local turns and loose seats",
+      "after": {
+        "minimum nominal pairwise surface clearance (mm)": 28.2,
+        "verified inner clearance of circular fillets (name; bend radius, max outer radius; mm)": [
+          [
+            "Exhaust  /  west riser",
+            100.14,
+            71.68
+          ],
+          [
+            "Exhaust  /  processor feed",
+            82.66,
+            56.47
+          ],
+          [
+            "Exhaust  /  window return",
+            87.55,
+            69.89
+          ],
+          [
+            "Air  /  compressor",
+            74.57,
+            57.61
+          ],
+          [
+            "Return  /  main condenser",
+            122.2,
+            51.09
+          ],
+          [
+            "Heated line",
+            49.65,
+            28.98
+          ]
+        ]
+      }
+    },
+    {
+      "zone": "coolant",
+      "issue": "Hose terminations, measured from actual mesh end rings",
+      "before": {
+        "base distance from case seats (m)": [
+          [
+            0.056647137589154656,
+            0.07885230817879854
+          ],
+          [
+            0.0554724683919337,
+            0.03215968435615612
+          ],
+          [
+            0.05608575461222508,
+            0.17233528298674045
+          ],
+          [
+            0.05539417202813167,
+            0.013448181428826953
+          ],
+          [
+            0.4372814756426638,
+            0.03563907398682357
+          ],
+          [
+            0.024727896970113718,
+            0.4428555655149197
+          ]
+        ]
+      },
+      "after": {
+        "normal offsets from seat (m)": [
+          [
+            0.097,
+            0.097
+          ],
+          [
+            0.097,
+            0.097
+          ],
+          [
+            0.097,
+            0.097
+          ],
+          [
+            0.097,
+            0.097
+          ],
+          [
+            0.097,
+            0.097
+          ],
+          [
+            0.067,
+            0.067
+          ]
+        ],
+        "actual engagement": [
+          {
+            "name": "Exhaust  /  west riser",
+            "center_deviation_mm": 0.000492,
+            "gland_engagement_mm": 8.3,
+            "axis_alignment_degrees": 0.0
+          },
+          {
+            "name": "Exhaust  /  processor feed",
+            "center_deviation_mm": 0.000608,
+            "gland_engagement_mm": 8.3,
+            "axis_alignment_degrees": 0.0
+          },
+          {
+            "name": "Exhaust  /  window return",
+            "center_deviation_mm": 0.000492,
+            "gland_engagement_mm": 8.3,
+            "axis_alignment_degrees": 0.0
+          },
+          {
+            "name": "Air  /  compressor",
+            "center_deviation_mm": 0.000533,
+            "gland_engagement_mm": 8.3,
+            "axis_alignment_degrees": 0.0
+          },
+          {
+            "name": "Return  /  main condenser",
+            "center_deviation_mm": 0.000267,
+            "gland_engagement_mm": 8.3,
+            "axis_alignment_degrees": 0.0
+          },
+          {
+            "name": "Heated line",
+            "center_deviation_mm": 0.000431,
+            "gland_engagement_mm": 8.3,
+            "axis_alignment_degrees": 0.0198
+          }
+        ]
+      }
+    },
+    {
+      "zone": "coolant",
+      "issue": "Ceiling/hose support",
+      "before": "4 centered drops with fixed X-facing rim, one-end cuts through the duct wall",
+      "after": {
+        "7 closed assemblies with path-normal saddles": [
+          [
+            "Exhaust  /  west riser",
+            [
+              -1.7721,
+              1.071,
+              2.3433
+            ],
+            122.36
+          ],
+          [
+            "Exhaust  /  processor feed",
+            [
+              -1.4254,
+              1.452,
+              2.3282
+            ],
+            152.94
+          ],
+          [
+            "Exhaust  /  window return",
+            [
+              -0.7383,
+              1.8638,
+              2.4103
+            ],
+            54.22
+          ],
+          [
+            "Exhaust  /  window return",
+            [
+              0.596,
+              1.6963,
+              2.2527
+            ],
+            211.73
+          ],
+          [
+            "Exhaust  /  window return",
+            [
+              1.4293,
+              2.0716,
+              2.223
+            ],
+            244.19
+          ],
+          [
+            "Return  /  main condenser",
+            [
+              -1.8536,
+              -0.4806,
+              2.2689
+            ],
+            214.02
+          ],
+          [
+            "Return  /  main condenser",
+            [
+              -1.8407,
+              -0.9075,
+              2.2356
+            ],
+            247.35
+          ]
+        ]
+      }
+    },
+    {
+      "zone": "coolant",
+      "issue": "Bridge ledge clamp vs bridge upright",
+      "before": "3 detected coplanar face pairs at x=1.1215 m",
+      "after": "1.7 mm positive x offset on right clamps; each original elongated bridge screw still seats on clamp face; elastomer underlay"
+    },
+    {
+      "zone": "coolant",
+      "issue": "08 Service-side diagonal hot return",
+      "before": "Swept across open chassis, detached lid and fan view",
+      "after": "Vertical service-side descent; case-side bulkhead seals into short straight sleeve; old front port capped"
+    },
+    {
+      "zone": "cabinet",
+      "issue": "Four West intake doors and castings had overlapping/coplanar back faces. Stamped intake holes through fascia / gasket / cabinet; pierced castings and fitted removable 4-point guard posts over recessed rotors.",
+      "before": {
+        "full_face_pair_count": 4,
+        "face_separation_mm": [
+          6e-05,
+          4.5e-05,
+          6e-05,
+          4.4e-05
+        ],
+        "center_ray_blocked_fascias": 4
+      },
+      "after": {
+        "face_separation_mm": [
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        "clear_component_ray_tests": 16,
+        "intake_paths": 4,
+        "minimum_blade_to_perimeter_guard_mm": 13.48
+      }
+    },
+    {
+      "zone": "cabinet",
+      "issue": "Copper drains penetrated H-02 guide and ended without fittings. Replaced with permanently supported returns ending 6 mm inside seated compression fittings above/below rails.",
+      "before": {
+        "mesh_overlap_candidate_pairs_per_old_drain": [
+          21,
+          35
+        ],
+        "properly_seated_drains": 0
+      },
+      "after": {
+        "mesh_overlap_candidate_pairs_per_new_drain": [
+          0,
+          0
+        ],
+        "seated_ends": 4,
+        "supported_tube_locations": 4
+      }
+    },
+    {
+      "zone": "cabinet",
+      "issue": "H-02 diagnostic leads were free ends; each now connects keyed bulkhead-to-board with flexible boots.",
+      "before": 0,
+      "after": 8,
+      "units": "seated connector ends"
+    },
+    {
+      "zone": "cabinet",
+      "issue": "H-02 board service work: true recess, card standoffs, non-layered joined copper, populated component variants, extraction pivots.",
+      "before": {
+        "serviceable_cards": 0
+      },
+      "after": {
+        "serviceable_cards": 4,
+        "joined_traces": 28,
+        "new_vias": 56
+      }
+    },
+    {
+      "zone": "cabinet",
+      "issue": "Open PC tray: seated expansion PCBs, punched I/O openings, retaining rail, actual matched PSU cable sockets.",
+      "before": {
+        "blocked_slot_axes": 3,
+        "card_bracket_air_gap_mm": [
+          2.5001,
+          2.4999,
+          2.4999
+        ],
+        "connected_psu_ends": 0
+      },
+      "after": {
+        "open_slot_axes": 3,
+        "expansion_cards_supported": 3,
+        "connected_psu_ends": 14
+      }
+    },
+    {
+      "zone": "cabinet",
+      "issue": "Narrow west host tower now has two seated louver cartridges with genuinely recessed airflow paths.",
+      "before": {
+        "open_component_rays": 0
+      },
+      "after": {
+        "open_component_rays": 6,
+        "seated_cartridges": 2
+      }
+    },
+    {
+      "zone": "cabinet",
+      "issue": "Eliminated five coplanar shelf-face/extrusion-lip overlaps by leaving real reveal at each end.",
+      "before": [
+        [
+          -23.0,
+          1.0
+        ],
+        [
+          -23.0,
+          1.0
+        ],
+        [
+          -23.0,
+          1.0
+        ],
+        [
+          -23.0,
+          1.0
+        ],
+        [
+          -23.0,
+          1.0
+        ]
+      ],
+      "after": [
+        [
+          11.0,
+          35.0
+        ],
+        [
+          11.0,
+          35.0
+        ],
+        [
+          11.0,
+          35.0
+        ],
+        [
+          11.0,
+          35.0
+        ],
+        [
+          11.0,
+          35.0
+        ]
+      ]
+    },
+    {
+      "zone": "desk",
+      "issue": "Keyboard: integrated ink, no parallel floating layer",
+      "before": 104,
+      "after": 0,
+      "units": "floating legend objects"
+    },
+    {
+      "zone": "desk",
+      "issue": "Keyboard: separated neighboring switch caps",
+      "before": "original planar top",
+      "after": 1.52,
+      "units": "mm minimum horizontal gap"
+    },
+    {
+      "zone": "desk",
+      "issue": "NAVI  /  19-inch main glass/painted bezel overlap",
+      "before": 28,
+      "after": 0,
+      "units": "evaluated face-pair candidates"
+    },
+    {
+      "zone": "desk",
+      "issue": "Sub monitor  /  terminal glass/painted bezel overlap",
+      "before": 28,
+      "after": 0,
+      "units": "evaluated face-pair candidates"
+    },
+    {
+      "zone": "desk",
+      "issue": "Security CRT  /  waiting glass/painted bezel overlap",
+      "before": 28,
+      "after": 0,
+      "units": "evaluated face-pair candidates"
+    },
+    {
+      "zone": "desk",
+      "issue": "Desk optical-mechanical mouse",
+      "before": "three intersecting ellipsoid buttons and a fake paper label",
+      "after": "individual molded click caps, seam and glide shoes; genuine gaps 0.8–1.0mm"
+    },
+    {
+      "zone": "desk",
+      "issue": "Tachibana tower fan recess through front fascia",
+      "before": "front panel blocked shaft center",
+      "after": 0,
+      "units": "front panel hits on central axis; guard still modeled"
+    },
+    {
+      "zone": "desk",
+      "issue": "Desk cable tray outer side coplanarity",
+      "before": "shared X planes on end caps",
+      "after": "rail shortened 2.4mm, 1.2mm inset at each end"
+    },
+    {
+      "zone": "desk",
+      "issue": "Desktop through holes",
+      "before": "solid slab under 2 dummy grommets",
+      "after": 2,
+      "units": "bore-center clearance rays"
+    },
+    {
+      "zone": "desk",
+      "issue": "Keyboard tail clipped CRT foot",
+      "before": 14,
+      "after": 0,
+      "units": "evaluated face-pair candidates"
+    },
+    {
+      "zone": "desk",
+      "issue": "CRT monitor leads",
+      "before": "6 short tails terminate into dummy discs",
+      "after": 6,
+      "units": "seated boots to bores or tower service ports"
+    },
+    {
+      "zone": "desk",
+      "issue": "Mouse input endpoint",
+      "before": "unattached",
+      "after": 0,
+      "units": "exposed connector gap / mm (lead enters overmold)"
+    },
+    {
+      "zone": "desk",
+      "issue": "Patch bare wires crossed false jack faces",
+      "before": 10,
+      "after": 0,
+      "units": "evaluated face-pair candidates; socket rings and inserted collars instead"
+    },
+    {
+      "zone": "desk",
+      "issue": "Headphone cups visibly embedded in desktop",
+      "before": -8.0,
+      "after": -0.08,
+      "units": "mm bottom relative to worktop"
+    },
+    {
+      "zone": "desk",
+      "issue": "Desk memos",
+      "before": "parallel print overlays on loose flat blocks",
+      "after": 3,
+      "units": "printed sheet meshes, directly shaded"
+    },
+    {
+      "zone": "desk",
+      "issue": "Dressed wire interference check",
+      "before": "14 chosen joins touch their cable overmolds",
+      "after": "0 unintended surface contacts across all 12 modeled routed leads"
+    },
+    {
+      "zone": "softgoods",
+      "issue": "两扇窗框横轨与竖框的可见平面相叠",
+      "before": "直切互压",
+      "after": "8 个角的斜接端分离；两层原片保留，新增横向胶条"
+    },
+    {
+      "zone": "softgoods",
+      "issue": "窗轨与滑道唇边共面的外露端面",
+      "before": 10,
+      "after": 0,
+      "units": "个；两个完整挤压截面，端止另装"
+    },
+    {
+      "zone": "softgoods",
+      "issue": "窗框内滴水位置与玻璃表面的间隔",
+      "before": 0.05,
+      "after": 0.0,
+      "units": "毫米；另移除越过胶条的滴珠 22 个，新增重力水痕 62 条"
+    },
+    {
+      "zone": "softgoods",
+      "issue": "五只玩偶最低接触点相对窗台高度",
+      "before": [
+        1.256,
+        0.963,
+        1.699,
+        1.226,
+        1.816
+      ],
+      "after": [
+        -0.35,
+        -0.35,
+        -0.35,
+        -0.35,
+        -0.35
+      ],
+      "units": "毫米；压缩形成有限面积、轻埋毛圈，不靠单点贴合"
+    },
+    {
+      "zone": "softgoods",
+      "issue": "不贴曲面的毛绒缝线、假高光球",
+      "before": "10 条旧缝线、10 个白球",
+      "after": "10 条贴合布体缝线；移除十个高光球，让眼珠由场景光真实反射"
+    },
+    {
+      "zone": "softgoods",
+      "issue": "五只玩偶压脚的支撑顶点",
+      "before": "未约束",
+      "after": [
+        131,
+        112,
+        96,
+        59,
+        89
+      ],
+      "units": "顶点；五组均落在窗台可承托面内"
+    },
+    {
+      "zone": "softgoods",
+      "issue": "羽绒被衬里及被面穿过床垫",
+      "before": 50,
+      "after": 0,
+      "units": "求值后顶点；沿真实倒圆床垫表面让位，并按同一位移修缝边"
+    },
+    {
+      "zone": "softgoods",
+      "issue": "被面到床垫的最小带符号距离",
+      "before": -5.0688,
+      "after": 2.7016,
+      "units": "毫米；下层厚度 8.1mm"
+    },
+    {
+      "zone": "softgoods",
+      "issue": "被面布料二次细化",
+      "before": "扫描层大皱折",
+      "after": "保留扫描并融合独立纬经线、小幅压力褶皱与主缝走向"
+    },
+    {
+      "zone": "softgoods",
+      "issue": "便携机日文键位印字",
+      "before": "米白标签盖在黑色键帽",
+      "after": "71 个键位改为深色键帽上的浅色印字；保留图谱、无新增纹理依赖"
+    },
+    {
+      "zone": "softgoods",
+      "issue": "便携机各脚垫到羽绒被面的接触距",
+      "before": [
+        -0.6518,
+        0.0,
+        0.0,
+        -0.1335
+      ],
+      "after": [
+        -0.35,
+        -0.35,
+        -0.35,
+        -0.35
+      ],
+      "units": "毫米；优先与被面接触，轻埋软橡胶脚垫"
+    },
+    {
+      "zone": "props",
+      "issue": "Corrugated cartons / face overlap along separate bottom, front and ends",
+      "before": {
+        "pairs_observed": 12,
+        "overlap_mm2_range": [
+          1656,
+          3300
+        ]
+      },
+      "after": {
+        "one_manifold_folded_shell_per_carton": 3,
+        "door_side_upper_carton_recess_mm": 16
+      }
+    },
+    {
+      "zone": "props",
+      "issue": "Satchel intersected lower carton lid; strap now has physical width, grounded loop and open buckle hardware",
+      "before": {
+        "coincident_top_lid_overlap_mm2": [
+          2315,
+          1990
+        ]
+      },
+      "after": {
+        "basket_center_m": [
+          -0.8289999961853027,
+          -2.1760001182556152,
+          0.00279999990016222
+        ],
+        "floor_feet_m": 0.0
+      }
+    },
+    {
+      "zone": "props",
+      "issue": "Wardrobe rail ends made as tenoned stile/rail butts with relieved surface edges",
+      "before": {
+        "front_fit_overhang_mm_range": [
+          7.0,
+          7.0
+        ]
+      },
+      "after": {
+        "joints": 24,
+        "gap_mm_range": [
+          0.27,
+          0.27
+        ]
+      }
+    },
+    {
+      "zone": "props",
+      "issue": "Floor prop separation / conservative bounds",
+      "before": {
+        "previous_lid_intersection": true
+      },
+      "after": {
+        "x_clearance_mm": 46.83,
+        "satchel_base_mm": -0.0,
+        "satchel_to_hall_wall_mm": 33.03
+      }
+    },
+    {
+      "zone": "room",
+      "issue": "Corner joinery · profiled mitered returns and separate doorway butt joints",
+      "before": {
+        "original_overlapping_pieces": 15,
+        "case_return_trim_axial_candidates": 18
+      },
+      "after": {
+        "new_profiled_runs": 13,
+        "finished_miter_reveal_mm": 0.74,
+        "doorway_butt_gaps_mm": 0.4
+      }
+    },
+    {
+      "zone": "room",
+      "issue": "Entry · toe-safe sloped threshold, real stops, lamp moved outside leaf",
+      "before": {
+        "emissive_leak_surface": true,
+        "light_y_before": -2.428,
+        "hinge_was_at_casing_edge": true
+      },
+      "after": {
+        "ceiling_indirect_light_inside_closed_leaf": false,
+        "opening_at_bottom_mm": 13.3,
+        "under_door_light_y": -2.643,
+        "liner_is_scuffed_brass_not_emission": true
+      }
+    },
+    {
+      "zone": "room",
+      "issue": "Windows across the street · continuous cloth replaces intersecting placeholder solids",
+      "before": {
+        "drapery": 152,
+        "overlaid_pleat_boxes": 456
+      },
+      "after": {
+        "individual_continuous_panels": 152,
+        "separate_pleat_intersection": 0
+      }
+    },
+    {
+      "zone": "room",
+      "issue": "Rooftop condenser units and support feet",
+      "before": {
+        "shared_end_or_base_faces": true
+      },
+      "after": {
+        "relocated_complete_sets": 3,
+        "minimum_side_spacing_for_conflicts_mm": 890
+      }
+    },
+    {
+      "zone": "room",
+      "issue": "Floor harness · curved and graded individual leads with seated terminals",
+      "before": {
+        "signal_and_heavy_meshes": 32,
+        "overlapping_pairs": 171,
+        "triangle_overlap_hits": 24892,
+        "worst": [
+          [
+            512,
+            "Signal  /  SCSI return.001",
+            "Signal  /  SCSI return.006"
+          ],
+          [
+            460,
+            "Signal  /  console tail.001",
+            "Signal  /  console tail.002"
+          ],
+          [
+            444,
+            "Signal  /  console tail.001",
+            "Signal  /  console tail.005"
+          ],
+          [
+            442,
+            "Signal  /  SCSI return.005",
+            "Signal  /  SCSI return.006"
+          ],
+          [
+            442,
+            "Signal  /  SCSI return",
+            "Signal  /  SCSI return.005"
+          ],
+          [
+            424,
+            "Signal  /  SCSI return.002",
+            "Signal  /  SCSI return.003"
+          ],
+          [
+            416,
+            "Signal  /  SCSI return.001",
+            "Signal  /  SCSI return.007"
+          ],
+          [
+            412,
+            "Signal  /  SCSI return",
+            "Signal  /  SCSI return.001"
+          ]
+        ]
+      },
+      "after": {
+        "signal_and_heavy_meshes": 11,
+        "overlapping_pairs": 0,
+        "triangle_overlap_hits": 0,
+        "worst": [],
+        "maximum_local_crossing_lift_mm": 134.48,
+        "supported_routes": 15,
+        "largest_lifts_mm": [
+          [
+            134.48,
+            "H-02 / console trunk"
+          ],
+          [
+            110.74,
+            "SCSI / seated peripheral lead 04"
+          ],
+          [
+            110.74,
+            "SCSI / seated peripheral lead 03"
+          ],
+          [
+            110.74,
+            "SCSI / seated peripheral lead 02"
+          ],
+          [
+            110.74,
+            "SCSI / seated peripheral lead 01"
+          ]
+        ]
+      }
+    },
+    {
+      "zone": "room",
+      "issue": "Service folio · bound signatures, individually formed printed sheets and eased cloth binding",
+      "before": {
+        "legacy_components": 16,
+        "sheet_thickness_mm": "only final leaf had thickness"
+      },
+      "after": {
+        "separate_leaves": 14,
+        "caliper_mm": 0.14,
+        "nominal_interleaf_relief_mm": 0.305,
+        "cover_profile_and_edges": true
+      }
+    },
+    {
+      "zone": "room",
+      "issue": "Floor tools and two 72-pin period memory cards · support and gull-wing leads",
+      "before": {
+        "lowest_source_mesh_z_mm": [
+          [
+            "Memory  /  SIMM",
+            1.6
+          ],
+          [
+            "Memory  /  SIMM.001",
+            1.6
+          ],
+          [
+            "Cedar  /  pencil",
+            0.16
+          ],
+          [
+            "Bench screwdriver",
+            0.4
+          ]
+        ]
+      },
+      "after": {
+        "lowest_source_mesh_z_mm": [
+          [
+            "Memory  /  SIMM",
+            0.23
+          ],
+          [
+            "Memory  /  SIMM.001",
+            0.23
+          ],
+          [
+            "Cedar  /  pencil",
+            0.23
+          ],
+          [
+            "Bench screwdriver",
+            0.23
+          ]
+        ]
+      }
+    },
+    {
+      "zone": "room",
+      "issue": "Spare reel · one wound cable with a terminated free end",
+      "before": {
+        "unconnected_ring_and_tail_meshes": 14
+      },
+      "after": {
+        "continuous_turns": 10.9,
+        "free_end": "strain relief into bayonet body",
+        "winding_phase_separation_mm": 8.67
+      }
+    },
+    {
+      "zone": "room",
+      "issue": "Final plane audit · separated wall butt, rack feet, and PC expansion escutcheons",
+      "before": {
+        "wall_same_facing_contacts": 2,
+        "rack_feet_contacts": 4,
+        "optional_modelled_expansion_faces": 3
+      },
+      "after": {
+        "north_wall_miter_relief_mm": 0.4,
+        "rack_foot_engagement_below_top_mm": 2,
+        "connector_front_offset_mm": 0.8,
+        "rebate_depth_relief_mm": 2
+      }
+    },
+    {
+      "zone": "room",
+      "issue": "Floor prop placement · spool and detached lid cleared from the two heavy hose jackets",
+      "before": {
+        "test_against_previous_position_triangle_overlaps": {
+          "one_long_hose_and_reel": 1193,
+          "armored_bypass_and_cover": 204
+        },
+        "cover_y_m": -0.808,
+        "chair_location_m": [
+          0.432,
+          0.879,
+          0.0
+        ]
+      },
+      "after": {
+        "targeted_cover_hose_triangle_overlaps": 0,
+        "targeted_spool_hose_triangle_overlaps": 0,
+        "cover_y_m": -0.893,
+        "chair_location_m": [
+          0.492,
+          0.934,
+          0.0
+        ]
+      }
+    },
+    {
+      "zone": "room",
+      "issue": "Late prop inspection · isolated stand and deliberate helical spacing",
+      "before": {
+        "cover_open_case_overlap_triangle_pairs": 211,
+        "old_pose": [
+          [
+            -1.180999994277954,
+            -0.8930000066757202,
+            0.210999995470047
+          ],
+          [
+            0.0,
+            -0.4480000138282776,
+            0.13199999928474426
+          ]
+        ],
+        "reel_nominal_turn_gap_mm": -0.43
+      },
+      "after": {
+        "cover_vs_case_cables_fans_overlap_triangle_pairs": 0,
+        "floor_supported_cradle": true,
+        "reel_nominal_turn_gap_mm": 0.41
+      }
+    }
+  ]
+}

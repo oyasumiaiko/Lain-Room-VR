@@ -1,0 +1,77 @@
+Code executed successfully: Verified isolated Blender 5.2.2 LTS 54212
+REFINING coolant
+NOTE coolant CH-04 sight glass wall / free liquid head space
+FILLET Exhaust  /  west riser [(0.1001, 8), (0.1076, 1), (0.1716, 2), (0.1716, 3), (0.1716, 4)]
+FILLET Exhaust  /  processor feed [(0.0827, 9), (0.1245, 1), (0.1306, 10), (0.1352, 2), (0.1352, 3)]
+FILLET Exhaust  /  window return [(0.0876, 1), (0.1051, 14), (0.1664, 2), (0.1664, 3), (0.1664, 4)]
+FILLET Air  /  compressor [(0.0746, 1), (0.1169, 2), (0.1378, 3), (0.1378, 4), (0.1378, 5)]
+FILLET Return  /  main condenser [(0.1222, 1), (0.1222, 2), (0.1222, 3), (0.1222, 4), (0.1222, 5)]
+FILLET Heated line [(0.0496, 1), (0.0521, 7), (0.0728, 2), (0.0728, 3), (0.0728, 4)]
+NOTE coolant Duct envelope pair: Exhaust  /  processor feed & Exhaust  /  west riser
+NOTE coolant Duct envelope pair: Exhaust  /  window return & Exhaust  /  processor feed
+NOTE coolant Duct envelope pair: Air  /  compressor & Exhaust  /  window return
+NOTE coolant All six main duct envelopes and inside bend radii
+NOTE coolant Hose terminations, measured from actual mesh end rings
+NOTE coolant Ceiling/hose support
+NOTE coolant Bridge ledge clamp vs bridge upright
+NOTE coolant 08 Service-side diagonal hot return
+FINISHED coolant 6.3 seconds 9 checks
+REFINING cabinet
+NOTE cabinet Four West intake doors and castings had overlapping/coplanar back faces. Stamped intake holes through fascia / gasket / cabinet; pierced castings and fitted removable 4-point guard posts over recessed rotors.
+NOTE cabinet Copper drains penetrated H-02 guide and ended without fittings. Replaced with permanently supported returns ending 6 mm inside seated compression fittings above/below rails.
+NOTE cabinet H-02 diagnostic leads were free ends; each now connects keyed bulkhead-to-board with flexible boots.
+NOTE cabinet H-02 board service work: true recess, card standoffs, non-layered joined copper, populated component variants, extraction pivots.
+NOTE cabinet Open PC tray: seated expansion PCBs, punched I/O openings, retaining rail, actual matched PSU cable sockets.
+NOTE cabinet Narrow west host tower now has two seated louver cartridges with genuinely recessed airflow paths.
+NOTE cabinet Eliminated five coplanar shelf-face/extrusion-lip overlaps by leaving real reveal at each end.
+FINISHED cabinet 79.37 seconds 7 checks
+REFINING desk
+NOTE desk Keyboard: integrated ink, no parallel floating layer
+NOTE desk Keyboard: separated neighboring switch caps
+NOTE desk NAVI  /  19-inch main glass/painted bezel overlap
+NOTE desk Sub monitor  /  terminal glass/painted bezel overlap
+NOTE desk Security CRT  /  waiting glass/painted bezel overlap
+NOTE desk Desk optical-mechanical mouse
+NOTE desk Tachibana tower fan recess through front fascia
+NOTE desk Desk cable tray outer side coplanarity
+NOTE desk Desktop through holes
+NOTE desk Keyboard tail clipped CRT foot
+NOTE desk CRT monitor leads
+NOTE desk Mouse input endpoint
+NOTE desk Patch bare wires crossed false jack faces
+NOTE desk Headphone cups visibly embedded in desktop
+NOTE desk Desk memos
+NOTE desk Dressed wire interference check
+FINISHED desk 16.29 seconds 16 checks
+REFINING softgoods
+NOTE softgoods 两扇窗框横轨与竖框的可见平面相叠
+NOTE softgoods 窗轨与滑道唇边共面的外露端面
+NOTE softgoods 窗框内滴水位置与玻璃表面的间隔
+NOTE softgoods 五只玩偶最低接触点相对窗台高度
+NOTE softgoods 不贴曲面的毛绒缝线、假高光球
+NOTE softgoods 五只玩偶压脚的支撑顶点
+SOFTGOODS mattress / before final surfaces: (50, -5.0688)
+NOTE softgoods 羽绒被衬里及被面穿过床垫
+NOTE softgoods 被面到床垫的最小带符号距离
+NOTE softgoods 被面布料二次细化
+NOTE softgoods 便携机日文键位印字
+NOTE softgoods 便携机各脚垫到羽绒被面的接触距
+FINISHED softgoods 14.87 seconds 11 checks
+REFINING props
+NOTE props Corrugated cartons / face overlap along separate bottom, front and ends
+NOTE props Satchel intersected lower carton lid; strap now has physical width, grounded loop and open buckle hardware
+NOTE props Wardrobe rail ends made as tenoned stile/rail butts with relieved surface edges
+NOTE props Floor prop separation / conservative bounds
+FINISHED props 1.49 seconds 4 checks
+REFINING room
+NOTE room Corner joinery · profiled mitered returns and separate doorway butt joints
+NOTE room Entry · toe-safe sloped threshold, real stops, lamp moved outside leaf
+NOTE room Windows across the street · continuous cloth replaces intersecting placeholder solids
+NOTE room Rooftop condenser units and support feet
+NOTE room Floor harness · curved and graded individual leads with seated terminals
+NOTE room Service folio · bound signatures, individually formed printed sheets and eased cloth binding
+NOTE room Floor tools and two 72-pin period memory cards · support and gull-wing leads
+NOTE room Spare reel · one wound cable with a terminated free end
+FINISHED room 10.75 seconds 8 checks
+Info: Saved as "candidate.blend"
+REFINEMENT COMPLETE candidate.blend 69620256 bytes 132.0 seconds

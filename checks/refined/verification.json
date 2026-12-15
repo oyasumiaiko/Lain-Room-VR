@@ -1,0 +1,256 @@
+{
+  "file": "Layer 09 - Lain - Refined.blend",
+  "sha256": "12BC9F8FB4A1C7F59B270FA24F958E55A8AB67BB216FC74317ADD8527BF10308",
+  "base_sha256": "BA052735332F2C9C319BBAA74F80A9486F8106D861E241BC463936943192BD23",
+  "bytes": 69610598,
+  "blender": "5.2.2 LTS",
+  "counts": {
+    "MESH": 12751,
+    "EMPTY": 358,
+    "LIGHT": 18,
+    "CAMERA": 13
+  },
+  "materials": 157,
+  "maps": {
+    "brown_leather_Diffuse.jpg": 503348,
+    "brown_leather_nor_gl.jpg": 863280,
+    "brown_leather_Rough.jpg": 686142,
+    "calendar.png": 45119,
+    "cotton_jersey_Diffuse.jpg": 581360,
+    "cotton_jersey_nor_gl.jpg": 678670,
+    "cotton_jersey_Rough.jpg": 865264,
+    "grey_oak_veneer_01_Diffuse.jpg": 2433467,
+    "grey_oak_veneer_01_nor_gl.jpg": 1383902,
+    "grey_oak_veneer_01_Rough.jpg": 3242528,
+    "grime.png": 644098,
+    "keys-v2.png": 81977,
+    "keys.png": 53603,
+    "labels.png": 148640,
+    "note.png": 14454,
+    "oak_veneer_01_Diffuse.jpg": 2831117,
+    "oak_veneer_01_nor_gl.jpg": 2429019,
+    "oak_veneer_01_Rough.jpg": 3968436,
+    "paper0.png": 20236,
+    "paper1.png": 20410,
+    "paper2.png": 26624,
+    "paper3.png": 27913,
+    "paper4.png": 25991,
+    "paper5.png": 25609,
+    "qwantani_dusk_2_puresky_2k.hdr": 4612798,
+    "rough_linen_Diffuse.jpg": 835801,
+    "rough_linen_nor_gl.jpg": 916843,
+    "rough_linen_Rough.jpg": 1083725,
+    "screen0.png": 1063170,
+    "screen1.png": 1131072,
+    "screen2.png": 1095530,
+    "screen3.png": 1277522,
+    "screen4.png": 1077109,
+    "terry_cloth_Diffuse.jpg": 933725,
+    "terry_cloth_nor_gl.jpg": 1094798,
+    "terry_cloth_Rough.jpg": 907821,
+    "transfers-v2.png": 7232,
+    "white_plaster_02_Diffuse.jpg": 2568315,
+    "white_plaster_02_nor_gl.jpg": 3379814,
+    "white_plaster_02_Rough.jpg": 1604444,
+    "wood_table_worn_Diffuse.jpg": 3108339,
+    "wood_table_worn_nor_gl.jpg": 3142587,
+    "wood_table_worn_Rough.jpg": 2890891
+  },
+  "dependent_libraries": [],
+  "mesh_errors": [],
+  "evaluated_triangles": 2824468,
+  "viewport": [
+    {
+      "mode": "PERSP",
+      "type": "SOLID",
+      "color_type": "TEXTURE",
+      "eye_m": [
+        -0.34200000762939453,
+        -2.1740000247955322,
+        1.5529999732971191
+      ]
+    }
+  ],
+  "views": {
+    "01  /  At the door": {
+      "height_m": 1.553,
+      "center_hit": [
+        3.7473755613480764,
+        "Keywell"
+      ],
+      "closest": [
+        3.063506943731718,
+        "Bezel  /  cast frame.004"
+      ],
+      "clip_start_m": 0.02500000037252903
+    },
+    "02  /  Between the wires": {
+      "height_m": 1.308,
+      "center_hit": [
+        3.791613267843058,
+        "North  /  recessed wall"
+      ],
+      "closest": [
+        1.538100813536382,
+        "Sewn  /  panel.001"
+      ],
+      "clip_start_m": 0.02500000037252903
+    },
+    "03  /  At the console": {
+      "height_m": 1.23,
+      "center_hit": [
+        1.0370493537431338,
+        "Convex phosphor glass"
+      ],
+      "closest": [
+        1.0370493537431338,
+        "Convex phosphor glass"
+      ],
+      "clip_start_m": 0.02500000037252903
+    },
+    "04  /  By the sill": {
+      "height_m": 1.458,
+      "center_hit": [
+        2.3602873438731087,
+        "Terry  /  head.002"
+      ],
+      "closest": [
+        2.2557739047325303,
+        "Terry  /  head"
+      ],
+      "clip_start_m": 0.02500000037252903
+    },
+    "05  /  The other room": {
+      "height_m": 1.518,
+      "center_hit": [
+        3.2686346823297887,
+        "West hall return.001"
+      ],
+      "closest": [
+        2.5081029705921445,
+        "Duvet  /  drape"
+      ],
+      "clip_start_m": 0.02500000037252903
+    },
+    "06  /  Boards and gaskets": {
+      "height_m": 1.022,
+      "center_hit": [
+        0.8310318169321299,
+        "Upper lip"
+      ],
+      "closest": [
+        0.8310318169321299,
+        "Upper lip"
+      ],
+      "clip_start_m": 0.02500000037252903
+    },
+    "07  /  After school": {
+      "height_m": 1.182,
+      "center_hit": [
+        2.2857612069935924,
+        "Oak • tongue and groove 13.002"
+      ],
+      "closest": [
+        1.6397556908286706,
+        "Limp laid leaf / recto 07"
+      ],
+      "clip_start_m": 0.02500000037252903
+    },
+    "08  /  Service side": {
+      "height_m": 1.389,
+      "center_hit": [
+        2.2694424465749883,
+        "CH-04 SUPPLY  /  borosilicate cylinder"
+      ],
+      "closest": [
+        1.7140540996474334,
+        "Convex phosphor glass.005"
+      ],
+      "clip_start_m": 0.02500000037252903
+    },
+    "09  /  Legends and bezel": {
+      "height_m": 1.155,
+      "center_hit": [
+        0.6741834139211185,
+        "Turntable  /  plinth"
+      ],
+      "closest": [
+        0.4975952138704936,
+        "Key  /  K"
+      ],
+      "clip_start_m": 0.014999999664723873
+    },
+    "10  /  Service folio": {
+      "height_m": 0.569,
+      "center_hit": [
+        1.0370900498940674,
+        "Oak • tongue and groove 14.001"
+      ],
+      "closest": [
+        0.7432912048577768,
+        "Limp laid leaf / recto 07"
+      ],
+      "clip_start_m": 0.014999999664723873
+    },
+    "11  /  Duvet and terminal": {
+      "height_m": 1.345,
+      "center_hit": [
+        1.4482684245597823,
+        "Duvet  /  drape"
+      ],
+      "closest": [
+        1.1454849891307637,
+        "Duvet  /  drape"
+      ],
+      "clip_start_m": 0.014999999664723873
+    },
+    "12  /  Union and reservoir": {
+      "height_m": 1.192,
+      "center_hit": [
+        0.9850293550437708,
+        "CH-04 RETURN  /  borosilicate cylinder"
+      ],
+      "closest": [
+        0.7508529138401183,
+        "Heated line"
+      ],
+      "clip_start_m": 0.014999999664723873
+    },
+    "13  /  Sash and shoulders": {
+      "height_m": 1.433,
+      "center_hit": [
+        1.0612666838155076,
+        "Ear  /  lining.006"
+      ],
+      "closest": [
+        0.8869651985505935,
+        "Felt  /  sole.005"
+      ],
+      "clip_start_m": 0.014999999664723873
+    }
+  },
+  "aisle": {
+    "width_m": 0.44,
+    "samples": 671,
+    "lowest_hit": [
+      -0.014500103890895844,
+      -0.36401944894651544,
+      -1.7913000000000001,
+      "Underlayment"
+    ],
+    "highest_hit": [
+      0.005443123169243336,
+      0.21499999999999997,
+      0.02729999999999988,
+      "DRAM.012"
+    ],
+    "min_headroom_m": 2.433,
+    "obstructions_over_90mm": []
+  },
+  "floor_mesh_audit": {
+    "signal_and_heavy_meshes": 11,
+    "overlapping_pairs": 0,
+    "triangle_overlap_hits": 0,
+    "worst": []
+  }
+}

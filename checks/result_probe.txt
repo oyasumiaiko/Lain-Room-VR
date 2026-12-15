@@ -1,0 +1,6 @@
+Code executed successfully: Verified isolated Blender 5.2.2 LTS 50448
+Camera <bpy_struct, Object("Camera") at 0x0000021E5B61EB20>
+xr True
+EEVEE ['fast_gi_ray_count', 'ray_tracing_method', 'ray_tracing_options', 'shadow_ray_count', 'use_raytracing', 'volumetric_ray_depth']
+['xr_session_settings', 'xr_session_state']
+addons ['C:\\Users\\wintermute\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons']

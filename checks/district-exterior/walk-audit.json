@@ -1,0 +1,104 @@
+{
+  "path_reports": {
+    "Gate": {
+      "length_m": 89.693,
+      "counts": 1217,
+      "fail": 0,
+      "min_headroom_m": 2.133,
+      "hits": []
+    },
+    "West sidewalk": {
+      "length_m": 104.35,
+      "counts": 1412,
+      "fail": 0,
+      "min_headroom_m": 3.973,
+      "hits": []
+    },
+    "East sidewalk": {
+      "length_m": 104.36,
+      "counts": 1412,
+      "fail": 0,
+      "min_headroom_m": 3.973,
+      "hits": []
+    },
+    "Wet centerline": {
+      "length_m": 110.1,
+      "counts": 1489,
+      "fail": 0,
+      "min_headroom_m": 4.033,
+      "hits": []
+    },
+    "Park": {
+      "length_m": 41.4,
+      "counts": 563,
+      "fail": 0,
+      "min_headroom_m": 3.578,
+      "hits": []
+    },
+    "West alley": {
+      "length_m": 97.28,
+      "counts": 1316,
+      "fail": 0,
+      "min_headroom_m": 4.725,
+      "hits": []
+    },
+    "East alley": {
+      "length_m": 97.28,
+      "counts": 1316,
+      "fail": 0,
+      "min_headroom_m": 4.836,
+      "hits": []
+    },
+    "Cross street A": {
+      "length_m": 75.166,
+      "counts": 1017,
+      "fail": 0,
+      "min_headroom_m": 5.013,
+      "hits": []
+    },
+    "Cross street B": {
+      "length_m": 75.175,
+      "counts": 1017,
+      "fail": 0,
+      "min_headroom_m": 4.423,
+      "hits": []
+    },
+    "North cut": {
+      "length_m": 74.96,
+      "counts": 1014,
+      "fail": 0,
+      "min_headroom_m": 4.473,
+      "hits": []
+    },
+    "South cut": {
+      "length_m": 74.93,
+      "counts": 1014,
+      "fail": 0,
+      "min_headroom_m": 4.327,
+      "hits": []
+    },
+    "Behind": {
+      "length_m": 19.55,
+      "counts": 266,
+      "fail": 0,
+      "min_headroom_m": 4.044,
+      "hits": []
+    },
+    "Counter": {
+      "length_m": 19.57,
+      "counts": 266,
+      "fail": 0,
+      "min_headroom_m": 5.058,
+      "hits": []
+    }
+  },
+  "flagged_paths": [],
+  "checkpoints": 13319,
+  "horizon_rays": 1024,
+  "no_horizon_hit": 0,
+  "horizon_holes": [],
+  "packed": true,
+  "objects": 820,
+  "expanded_base_faces": 1125986,
+  "collections": 22
+}

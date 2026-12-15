@@ -1,0 +1,8 @@
+Code executed successfully: Verified isolated Blender 5.2.2 LTS 86972
+ART Seven low-key ash shutters, two ceiling rectangles, unobstructed sash, low dark cloth, six hand-shaped plush silhouettes and individually seated window infrastructure.
+ART Modeled a full-height slab with a truly open circular inlet and projecting pressed crescent, separate dark baffles, and an offset oscilloscope. Rear stacks and desk are intentionally uneven, with a low sideways tube by the bed.
+ART Four patterned CRT faces and one hard icy highlight are placed as separated light sources. Large cream, slate, and deep-blue shape families replace realistic fine-grain machine detail. All drawn screen graphics are original mesh strips.
+ART 用四条不同轮廓的显眼弯管组织视线；分线盒落地，和墙及机壳上的可见接口对接。保留 44 厘米过道，地面由几笔断开的反射提示涂层，不铺满高光。
+Animation loom: 12 continuous routes, minimum head/side separation 0.3557
+Info: Saved as "value-sketch.blend"
+ANIMATION BUILD COMPLETE value-sketch.blend 2188177 {'01  /  PROTOCOL · phosphor and ink': {'MESH': 1419, 'EMPTY': 41, 'CAMERA': 4, 'LIGHT': 12}}

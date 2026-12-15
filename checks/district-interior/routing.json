@@ -1,0 +1,84 @@
+{
+  "sha": "60ACD8E28694F7DFE390B38B07CA43BB56DAA16D47D9DF7B2047BF732DA1B35B",
+  "route_tests": {
+    "From bedroom to upper corridor": {
+      "floor_probes": 96,
+      "minimum_headroom_m": 2.525,
+      "headroom_ray_depth_m": 3.12,
+      "blocking": []
+    },
+    "Upper landing lateral": {
+      "floor_probes": 96,
+      "minimum_headroom_m": 2.4705,
+      "headroom_ray_depth_m": 3.12,
+      "blocking": []
+    },
+    "Upper landing approach": {
+      "floor_probes": 96,
+      "minimum_headroom_m": 2.4705,
+      "headroom_ray_depth_m": 3.12,
+      "blocking": []
+    },
+    "Upper descending stairs": {
+      "floor_probes": 96,
+      "minimum_headroom_m": 2.7092,
+      "headroom_ray_depth_m": 3.12,
+      "blocking": []
+    },
+    "Switchback onto landing": {
+      "floor_probes": 96,
+      "minimum_headroom_m": null,
+      "headroom_ray_depth_m": 3.12,
+      "blocking": []
+    },
+    "Switchback to lower flight": {
+      "floor_probes": 96,
+      "minimum_headroom_m": null,
+      "headroom_ray_depth_m": 3.12,
+      "blocking": []
+    },
+    "Lower landing approach": {
+      "floor_probes": 96,
+      "minimum_headroom_m": null,
+      "headroom_ray_depth_m": 3.12,
+      "blocking": []
+    },
+    "Lower descending stairs": {
+      "floor_probes": 96,
+      "minimum_headroom_m": null,
+      "headroom_ray_depth_m": 3.12,
+      "blocking": []
+    },
+    "Ground vestibule approach": {
+      "floor_probes": 96,
+      "minimum_headroom_m": 2.852,
+      "headroom_ray_depth_m": 3.12,
+      "blocking": []
+    },
+    "Street entry threshold": {
+      "floor_probes": 96,
+      "minimum_headroom_m": 2.1065,
+      "headroom_ray_depth_m": 3.12,
+      "blocking": []
+    },
+    "Private kitchen entrance": {
+      "floor_probes": 96,
+      "minimum_headroom_m": 2.073,
+      "headroom_ray_depth_m": 3.12,
+      "blocking": []
+    },
+    "Private laundry entrance": {
+      "floor_probes": 96,
+      "minimum_headroom_m": 2.073,
+      "headroom_ray_depth_m": 3.12,
+      "blocking": []
+    },
+    "Shared service door": {
+      "floor_probes": 96,
+      "minimum_headroom_m": 2.1,
+      "headroom_ray_depth_m": 3.12,
+      "blocking": []
+    }
+  },
+  "errors": []
+}
