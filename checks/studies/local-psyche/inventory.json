@@ -1,0 +1,47 @@
+{
+  "title": "01B  /  Layer 03 · Open cases",
+  "objects": {
+    "MESH": 6431,
+    "EMPTY": 60,
+    "CAMERA": 2,
+    "LIGHT": 5
+  },
+  "views": [
+    {
+      "name": "01B / A work in progress",
+      "position_m": [
+        0.083,
+        -1.99,
+        1.553
+      ],
+      "lens": 25.399999618530273
+    },
+    {
+      "name": "01B / Down among the open cases",
+      "position_m": [
+        0.039,
+        -0.88,
+        1.06
+      ],
+      "lens": 29.0
+    }
+  ],
+  "notes": [
+    {
+      "scene": "01B",
+      "source": "https://lainarchive.com/books/inside-restore/pages/0223.jpg ; https://lainarchive.com/books/inside-restore/pages/0224.jpg",
+      "decision": "Published A8/A9 settei: paired shallow rectangular ceiling fittings, a floor-low mattress next to the window, and toys on the sill and along the mattress edge. The dimensions are interpreted, not traced."
+    },
+    {
+      "scene": "01B",
+      "source": "https://serial-experiments-lain.com/assets/images/layer/3/8.jpg ; official Visual Experiments Lain printed pp.16–17: https://www.fukkan.com/fk/CartSearchDetail?i_no=68321439",
+      "decision": "Layer 03: desk surface is left bare. Paired narrow silver drives sit on the low unit; the hollow long case, upright inserts, loose boards and three short cords occupy the wood floor to the left of a clear route. Low olive bed and sill figures survive.",
+      "inference": "Case dimensions, rear connections and unseen seams are plausible original reconstructions from the visible silhouettes; characters are not modeled."
+    },
+    {
+      "scene": "01B",
+      "source": "https://serial-experiments-lain.com/assets/images/layer/3/8.jpg ; visual experiments lain pp.16–17",
+      "decision": "修机的顶光和浅蜂蜜色地板是画面大面积亮面；窗外仍是夜色，主机拆开没有用蓝屏把整个房间染蓝。"
+    }
+  ]
+}

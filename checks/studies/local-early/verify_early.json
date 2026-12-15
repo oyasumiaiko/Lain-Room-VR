@@ -1,0 +1,32 @@
+{
+  "Glass -0.163, 0.142": "Slightly convex screen glass / made graphic",
+  "Glass -0.163, 0.244": "Slightly convex screen glass / made graphic",
+  "Glass -0.163, 0.394": "Slightly convex screen glass / made graphic",
+  "Glass 0, 0.142": "Slightly convex screen glass / made graphic",
+  "Glass 0, 0.244": "Slightly convex screen glass / made graphic",
+  "Glass 0, 0.394": "Slightly convex screen glass / made graphic",
+  "Glass 0.163, 0.142": "Slightly convex screen glass / made graphic",
+  "Glass 0.163, 0.244": "Slightly convex screen glass / made graphic",
+  "Glass 0.163, 0.394": "Slightly convex screen glass / made graphic",
+  "Unexpected cable geometry candidates": [],
+  "NAVI plinth clearance (mm)": 0.0,
+  "Views": [
+    [
+      "01 / 01 \u00b7 newly installed",
+      1.553
+    ],
+    [
+      "01 / 02 \u00b7 authorize user",
+      1.193
+    ]
+  ],
+  "Custom graphic packed": true,
+  "East wall center ray at Y=-0.6": "01 \u00b7 Quiet glass",
+  "East wall center ray at Y=1.218": "01 \u00b7 Window embrasure  /  1",
+  "Mattress shell minimum (m)": 0.0145,
+  "NAVI facings degrees / into room": [
+    -0.9998379945755005,
+    0.01799906976521015,
+    0.0
+  ]
+}

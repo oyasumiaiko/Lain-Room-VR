@@ -1,0 +1,93 @@
+{
+  "title": "01  /  Layer 02 · New NAVI",
+  "objects": {
+    "MESH": 4897,
+    "EMPTY": 55,
+    "CAMERA": 2,
+    "LIGHT": 6
+  },
+  "views": [
+    {
+      "name": "01 / 01 · newly installed",
+      "position_m": [
+        -1.197,
+        -2.092,
+        1.553
+      ],
+      "lens": 22.0
+    },
+    {
+      "name": "01 / 02 · authorize user",
+      "position_m": [
+        0.848,
+        1.096,
+        1.193
+      ],
+      "lens": 30.5
+    }
+  ],
+  "notes": [
+    {
+      "scene": "01",
+      "source": "https://lainru.org/storage/gallery/Screenshots/layer_02_00055.jpg",
+      "decision": "棕/绿开箱纸箱和红色退役终端留在靠左地面；地板不散布后期技术堆。"
+    },
+    {
+      "scene": "01",
+      "source": "https://lainru.org/storage/gallery/Screenshots/layer_01_00094.jpg",
+      "decision": "第一集中特有的红色旧机、下圆弧和两侧金属支条被复原，在这里作为刚卸下的旧设备。"
+    },
+    {
+      "scene": "01",
+      "source": "https://lainarchive.com/books/inside-restore/pages/0223.jpg",
+      "decision": "依据原版决定稿 A8 重排靠窗书桌、满墙百叶柜和方块状的天花。"
+    },
+    {
+      "scene": "01",
+      "source": "https://lainarchive.com/books/inside-restore/pages/0224.jpg",
+      "decision": "依据原版决定稿 A9，床垫平行窗墙且落地；把窗洞和窗台移到床侧，摆一排低位玩偶，早期桌面朝向室内。",
+      "inference": "原画没有标注米尺；尺寸与不可见端口的细节按常见尺度重建。"
+    },
+    {
+      "scene": "01",
+      "source": "https://serial-experiments-lain.com/layer/layer_2.php",
+      "decision": "选在新 NAVI 送达、安装时，而不是完整改造后的卧室。"
+    },
+    {
+      "scene": "01",
+      "source": "https://lainru.org/storage/gallery/Screenshots/layer_02_00055.jpg",
+      "decision": "保持大片可见的木地板，增加满墙米白百叶柜与方格天花、深棕抽屉桌和开箱配件。"
+    },
+    {
+      "scene": "01",
+      "source": "https://lainru.org/storage/gallery/Screenshots/layer_02_00059.jpg",
+      "decision": "薄方屏、左右斜边深色组件、后部散热罩与顶部绿色标记按所见轮廓分体建模。",
+      "inference": "内部结构与背面端口未在剧照中显示，均为合理推断。"
+    },
+    {
+      "scene": "01",
+      "source": "https://lainru.org/storage/gallery/Screenshots/layer_03_00041.jpg",
+      "decision": "第 3 集近景补充两侧深色斜罩形状，不引入第 3 集之后的大量设备。"
+    },
+    {
+      "scene": "01",
+      "source": "https://lainru.org/storage/gallery/Screenshots/layer_02_00060.jpg",
+      "decision": "画面以深靛蓝、青色登录字为参考，数学绘图加原创文字布局；没有从剧照采样。"
+    },
+    {
+      "scene": "01",
+      "source": "https://lainru.org/storage/gallery/Screenshots/layer_02_00051.jpg",
+      "decision": "贴近此前冷蓝窗的剪影，玩偶分组坐实窗台，保留白长耳、棕熊和小灰件。"
+    },
+    {
+      "scene": "01",
+      "source": "https://www.fukkan.com/fk/CartSearchDetail?i_no=68321439",
+      "decision": "参照官方图册第 3 集章节之前的分件插图了解颜色与材料；本场景不采用插画中的大批拆机零件。"
+    },
+    {
+      "scene": "01",
+      "source": "https://serial-experiments-lain.com/layer/layer_2.php ; Layer 02 setup image 00055 and sill 00051",
+      "decision": "暖中性家用顶光对深钴窗外；第一台设备只给桌面局部冷光。"
+    }
+  ]
+}

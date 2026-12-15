@@ -1,0 +1,20 @@
+[
+  {
+    "file": "D08 East lane.png",
+    "size": [
+      960,
+      720
+    ],
+    "camera": "D08 / Back lane and roof shadows",
+    "seconds": 11.8
+  },
+  {
+    "file": "D12 Looking back at the apartment.png",
+    "size": [
+      960,
+      720
+    ],
+    "camera": "D12 / The apartment from the street",
+    "seconds": 10.63
+  }
+]

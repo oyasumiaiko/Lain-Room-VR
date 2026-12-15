@@ -1,0 +1,62 @@
+{
+  "title": "03  /  Layer 12 · Landscape",
+  "objects": {
+    "MESH": 12549,
+    "EMPTY": 348,
+    "CAMERA": 3
+  },
+  "views": [
+    {
+      "name": "03 / Alice at the entry",
+      "position_m": [
+        -0.342,
+        -2.174,
+        1.553
+      ],
+      "lens": 20.899999618530273
+    },
+    {
+      "name": "03 / Looking across the low bed",
+      "position_m": [
+        0.068,
+        -1.067,
+        1.553
+      ],
+      "lens": 27.399999618530273
+    },
+    {
+      "name": "03 / The machine against the sash",
+      "position_m": [
+        0.54,
+        -0.272,
+        1.514
+      ],
+      "lens": 41.70000076293945
+    }
+  ],
+  "notes": [
+    {
+      "scene": "03",
+      "source": "https://cdn-ak.f.st-hatena.com/images/fotolife/y/yamaki_nyx/20180703/20180703145853.png",
+      "decision": "从整齐的窗台陈列改为缆线压过低床，移走便携机；一只小兔挪到毯上侧躺。",
+      "inference": "床沿和小兔支撑依据现有房间与同一帧构图推演，没有逐厘米的官方床位。"
+    },
+    {
+      "scene": "03",
+      "source": "https://lainarchive.com/books/visual-experiments-lain-600dpi/pages/0066.jpg",
+      "decision": "按 pp.59/61 的室内概念和机械设定，新增了三段铸壳鼓仓、收口法兰、成组线端插座、上翻的风管和压圈。",
+      "inference": "器械真实外形与拼装参考画面，工程截面与内部布置为原创设计。"
+    },
+    {
+      "scene": "03",
+      "source": "https://yamaki-nyx.hatenablog.com/entry/2018/07/04/004309",
+      "decision": "拆分前束、窗前下垂线和床边低位线组。窗前沿只加装夹持件和拉索，不贴绘动画参考。",
+      "inference": "动画线团更拥堵；模型将阻碍通行的悬垂移向床与窗，中央仍可步行。"
+    },
+    {
+      "scene": "03",
+      "source": "https://www.b-ch.com/titles/164/012",
+      "decision": "依据第12话，设备层伸到床边而非限制于原工作台。底层机器组仍是同一个房间。"
+    }
+  ]
+}

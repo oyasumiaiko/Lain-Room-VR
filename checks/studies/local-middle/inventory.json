@@ -1,0 +1,87 @@
+{
+  "title": "02  /  Layer 09 · Backlit window",
+  "objects": {
+    "MESH": 12233,
+    "EMPTY": 333,
+    "LIGHT": 5,
+    "CAMERA": 3
+  },
+  "views": [
+    {
+      "name": "02 / 09 | From the clear strip",
+      "position_m": [
+        -0.536,
+        0.702,
+        1.55
+      ],
+      "lens": 26.0
+    },
+    {
+      "name": "02 / 09 | Through the equipment",
+      "position_m": [
+        -0.455,
+        0.741,
+        0.691
+      ],
+      "lens": 28.5
+    },
+    {
+      "name": "02 / 09 | Toward the terminal bank",
+      "position_m": [
+        -0.239,
+        -1.923,
+        1.431
+      ],
+      "lens": 25.0
+    }
+  ],
+  "notes": [
+    {
+      "scene": "02",
+      "source": "https://lainarchive.com/books/inside-restore/pages/0165.jpg",
+      "decision": "Original approved sheet 28 is marked 増殖するNAVI #9; it provided the low branching floor distributor and layers of window-side hardware.",
+      "inference": "Exact shell gauges and duct attachment locations cannot be measured from the drawing."
+    },
+    {
+      "scene": "02",
+      "source": "https://lainarchive.com/books/inside-restore/pages/0223.jpg ; https://lainarchive.com/books/inside-restore/pages/0224.jpg",
+      "decision": "A8/A9 stamped 決定稿 support the long shallow mattress and two flush rectangular ceiling lights.",
+      "inference": "A8/A9 depict the earlier household layout; the #9 gear placement follows sheet 28 and released episode frames."
+    },
+    {
+      "scene": "02",
+      "source": "https://digitalart.anique.jp/works/42",
+      "decision": "Licensed C27 informs the saturated cyan screen practical against black.",
+      "inference": "Character close-up cannot establish room geometry; the layout uses the separately cited aired frames."
+    },
+    {
+      "scene": "02",
+      "source": "https://lainru.org/storage/gallery/Screenshots/layer_09_00004.jpg",
+      "decision": "Loaded foreground conduits and seven varying toy silhouettes across the bank of light.",
+      "inference": "Toy species and details in silhouette, exact materials and ceiling attachments are reconstruction."
+    },
+    {
+      "scene": "02",
+      "source": "https://lainru.org/storage/gallery/Screenshots/layer_09_00009.jpg",
+      "decision": "Left raised 4:3 CRT on four low drive decks versus right dark upright with long vertical radiator ribs, leaving a low reveal between.",
+      "inference": "Seat pad and unchanged apartment shell are inferred; no animation frame used as a texture."
+    },
+    {
+      "scene": "02",
+      "source": "https://lainru.org/storage/gallery/Screenshots/layer_09_00013.jpg",
+      "decision": "Spare aisle camera leaves the large hoses framing the viewer; isolated coloured status indicators remain visible.",
+      "inference": "Alternate night light does not make the separate Wired overlays into physical objects."
+    },
+    {
+      "scene": "02",
+      "source": "https://attachments.are.na/31875635/0117785d5e013e86a84ef7778002d3f6.pdf",
+      "decision": "Published visual guide, printed p.46, cross-reference for the expanding NAVI / storyboard material.",
+      "inference": "Source used as design context, not a metric floor plan."
+    },
+    {
+      "scene": "02",
+      "source": "Layer 09 frame shots 00004 / 00006 / 00009; Anique cut C27 (face-light cue only)",
+      "decision": "黄赭外窗让电线和玩偶成剪影，蓝色只由偏左的 CRT 补光；保留机器之间近黑的层次。"
+    }
+  ]
+}

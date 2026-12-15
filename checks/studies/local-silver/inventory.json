@@ -1,0 +1,27 @@
+{
+  "title": "05  /  Study · Silver morning",
+  "objects": {
+    "MESH": 12752,
+    "EMPTY": 358,
+    "CAMERA": 1,
+    "LIGHT": 4
+  },
+  "views": [
+    {
+      "name": "05 / Doorway",
+      "position_m": [
+        -0.342,
+        -2.174,
+        1.553
+      ],
+      "lens": 20.350000381469727
+    }
+  ],
+  "notes": [
+    {
+      "scene": "05",
+      "source": "Interpretive palette; matched refined geometry",
+      "decision": "银灰晨光与乳白天空把木纹、凸起窗轨和床布放在第一层；无虚构的动画出处。"
+    }
+  ]
+}

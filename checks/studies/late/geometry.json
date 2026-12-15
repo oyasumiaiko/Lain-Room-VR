@@ -1,0 +1,121 @@
+{
+  "suffix": "measured on standalone latest state",
+  "Glass hits": [],
+  "Bed vs new stacked unit": [],
+  "Route above 9cm": [],
+  "Min headroom": 2.4325835704803467,
+  "03 / Alice at the entry": [
+    [
+      3.021,
+      "Pressed blade.034"
+    ],
+    [
+      3.07,
+      "Convex phosphor glass.004"
+    ],
+    [
+      4.492,
+      "Folding wardrobe  /  stile"
+    ],
+    [
+      3.678,
+      "Base strut.002"
+    ],
+    [
+      4.025,
+      "Bezel  /  cast frame"
+    ],
+    [
+      4.068,
+      "Front molding.002"
+    ],
+    [
+      3.106,
+      "03 · Duvet  /  drape"
+    ],
+    [
+      4.471,
+      "Window decoder / elbow"
+    ],
+    [
+      4.884,
+      "Quiet glass.001"
+    ]
+  ],
+  "03 / Looking across the low bed": [
+    [
+      3.186,
+      "Face plate.008"
+    ],
+    [
+      3.02,
+      "Rear casing.003"
+    ],
+    [
+      3.379,
+      "Exhaust  /  window return"
+    ],
+    [
+      2.378,
+      "03 · Duvet  /  drape"
+    ],
+    [
+      2.797,
+      "Window embrasure  /  2"
+    ],
+    [
+      2.754,
+      "Quiet glass"
+    ],
+    [
+      2.406,
+      "Window embrasure  /  0"
+    ],
+    [
+      2.236,
+      "Window embrasure  /  0"
+    ],
+    [
+      2.182,
+      "Window embrasure  /  0"
+    ]
+  ],
+  "03 / The machine against the sash": [
+    [
+      2.287,
+      "Turntable  /  plinth.003"
+    ],
+    [
+      2.469,
+      "Exhaust  /  window return"
+    ],
+    [
+      3.067,
+      "Window embrasure  /  1"
+    ],
+    [
+      1.658,
+      "Machine drum 2 / rolled shell"
+    ],
+    [
+      1.591,
+      "Machine drum 3 / rolled shell"
+    ],
+    [
+      1.542,
+      "Machine drum 3 / rolled shell"
+    ],
+    [
+      1.792,
+      "Window embrasure  /  2"
+    ],
+    [
+      1.731,
+      "Quiet glass"
+    ],
+    [
+      1.706,
+      "Quiet glass"
+    ]
+  ]
+}

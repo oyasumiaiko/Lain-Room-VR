@@ -1,0 +1,658 @@
+{
+  "file": "Lain Room - Scene Studies.blend",
+  "sha256": "A5CE0C648874D6DB551E135634E8432B80721DE56589FB8663C69AB836273B8E",
+  "active": "02  /  Layer 09 · Backlit window",
+  "viewport": [
+    {
+      "mode": "PERSP",
+      "display": "SOLID",
+      "texture": "TEXTURE"
+    }
+  ],
+  "scenes": {
+    "00": {
+      "scene": "00  /  Refined · previous edition",
+      "objects": {
+        "MESH": 12751,
+        "EMPTY": 358,
+        "LIGHT": 18,
+        "CAMERA": 13
+      },
+      "views": {
+        "01  /  At the door": {
+          "center": [
+            3.7473755613480764,
+            "Keywell"
+          ],
+          "nearest": [
+            2.952102267061697,
+            "Compressor  /  adjustable baffle.005"
+          ],
+          "height_m": 1.553
+        },
+        "02  /  Between the wires": {
+          "center": [
+            3.791613267843058,
+            "North  /  recessed wall"
+          ],
+          "nearest": [
+            1.5710660564005847,
+            "Sewn  /  panel.001"
+          ],
+          "height_m": 1.308
+        },
+        "03  /  At the console": {
+          "center": [
+            1.0370493537431338,
+            "Convex phosphor glass"
+          ],
+          "nearest": [
+            1.0326285796992953,
+            "Bezel  /  cast frame.001"
+          ],
+          "height_m": 1.23
+        },
+        "04  /  By the sill": {
+          "center": [
+            2.3602873438731087,
+            "Terry  /  head.002"
+          ],
+          "nearest": [
+            2.262256039605874,
+            "Round ear"
+          ],
+          "height_m": 1.458
+        },
+        "05  /  The other room": {
+          "center": [
+            3.2686346823297887,
+            "West hall return.001"
+          ],
+          "nearest": [
+            2.5264000051849322,
+            "Blanket  /  rolled turnback"
+          ],
+          "height_m": 1.518
+        },
+        "06  /  Boards and gaskets": {
+          "center": [
+            0.8310318169321299,
+            "Upper lip"
+          ],
+          "nearest": [
+            0.7751893934253128,
+            "Upper lip"
+          ],
+          "height_m": 1.022
+        },
+        "07  /  After school": {
+          "center": [
+            2.2857612069935924,
+            "Oak • tongue and groove 13.002"
+          ],
+          "nearest": [
+            1.6790420045991556,
+            "Limp laid leaf / recto 07"
+          ],
+          "height_m": 1.182
+        },
+        "08  /  Service side": {
+          "center": [
+            2.2694424465749883,
+            "CH-04 SUPPLY  /  borosilicate cylinder"
+          ],
+          "nearest": [
+            1.7382259188643205,
+            "Convex phosphor glass.005"
+          ],
+          "height_m": 1.389
+        },
+        "09  /  Legends and bezel": {
+          "center": [
+            0.6741834139211185,
+            "Turntable  /  plinth"
+          ],
+          "nearest": [
+            0.5052280497708028,
+            "Key  /  O"
+          ],
+          "height_m": 1.155
+        },
+        "10  /  Service folio": {
+          "center": [
+            1.0370900498940674,
+            "Oak • tongue and groove 14.001"
+          ],
+          "nearest": [
+            0.7611210067181919,
+            "Limp laid leaf / recto 07"
+          ],
+          "height_m": 0.569
+        },
+        "11  /  Duvet and terminal": {
+          "center": [
+            1.4482684245597823,
+            "Duvet  /  drape"
+          ],
+          "nearest": [
+            1.159860451233872,
+            "Duvet  /  drape"
+          ],
+          "height_m": 1.345
+        },
+        "12  /  Union and reservoir": {
+          "center": [
+            0.9850293550437708,
+            "CH-04 RETURN  /  borosilicate cylinder"
+          ],
+          "nearest": [
+            0.9100015819910467,
+            "CH-04  /  angle section behind straps.001"
+          ],
+          "height_m": 1.192
+        },
+        "13  /  Sash and shoulders": {
+          "center": [
+            1.0612666838155076,
+            "Ear  /  lining.006"
+          ],
+          "nearest": [
+            0.890247118407998,
+            "Felt  /  sole.005"
+          ],
+          "height_m": 1.433
+        }
+      },
+      "active_camera": "01  /  At the door",
+      "compositor": [
+        "00  /  Refined · previous edition"
+      ],
+      "source_collections": 0,
+      "new_collections": {
+        "01  •  Apartment | joinery & boards": 365,
+        "02  •  Entrance | threshold & switches": 91,
+        "03  •  After the rain | beyond the window": 1032,
+        "04  •  Neighbourhood | sashes & rooflines": 2019,
+        "10  •  NAVI | desk, controls & chair": 1626,
+        "11  •  Peripheral | service cart & SCSI stack": 511,
+        "12  •  Backbone | full-height array": 1295,
+        "13  •  Mainframe | louvered compressor & open boards": 691,
+        "14  •  Side bank | CRT & tower cluster": 1132,
+        "20  •  Chiller | service tank & pump": 229,
+        "21  •  Air & water | suspended conduit": 127,
+        "22  •  Overhead circuits | cable ladders": 119,
+        "23  •  Floor | heavy and signal leads": 15,
+        "30  •  Bed | washed linen & mattress": 62,
+        "31  •  Bed | portable terminal": 196,
+        "32  •  Sill | the night shift": 202,
+        "40  •  Notes | the half-finished repair": 593,
+        "41  •  Bedside | clock, books & low practical": 111,
+        "43  •  Service | plugs & fasteners": 211,
+        "44  •  Domestic | low wall & doorway": 42,
+        "80  •  Light | blue hour": 5,
+        "90  •  Observation | standing & seated": 12,
+        "20R  •  Chiller refinement | pressure vessel & controls": 116,
+        "21R  •  Conduit refinement | capture rings, unions & supports": 371,
+        "43R  •  Mechanical service closers": 15,
+        "V2  •  14 | punched intakes and guard mounts": 120,
+        "V2  •  13 | H-02 exposed service bay": 309,
+        "V2  •  42 | service tray internals": 154,
+        "V2  •  14 | tower filter cartridges": 70,
+        "V2  •  12 | rack indexing and captive rails": 36,
+        "27  •  v2 desk | hand-fitted controls and terminals": 274,
+        "33  •  Window | sliding hardware & weather": 44,
+        "34  •  Sill | seated toys & mended seams": 36,
+        "35  •  Bed | mended ticking & portable support": 157,
+        "45  •  v2 Props | folded board, leather and door joinery": 141,
+        "45  •  Refined room | miters, jamb and threshold": 39,
+        "46  •  Refined exterior | softly folded curtains": 152,
+        "47  •  Refined wiring | grommets and supported terminations": 102,
+        "48  •  Refined floor | open folio and repair tools": 295,
+        "91  •  Detail | inspection points": 5,
+        "49  •  Refined service | removable cover cradle": 18
+      },
+      "walk": {
+        "width_m": 0.44,
+        "samples": 561,
+        "highest_m": 0.0024,
+        "lowest_headroom_m": 2.4327,
+        "issues": []
+      }
+    },
+    "01": {
+      "scene": "01  /  Layer 02 · New NAVI",
+      "objects": {
+        "MESH": 4985,
+        "EMPTY": 56,
+        "CAMERA": 2,
+        "LIGHT": 6
+      },
+      "views": {
+        "01 / 01 · newly installed": {
+          "center": [
+            5.086287379498963,
+            "Blind slat.591"
+          ],
+          "nearest": [
+            4.186023252490949,
+            "Carton  /  continuous liner, walls and folded base.002"
+          ],
+          "height_m": 1.553
+        },
+        "01 / 02 · authorize user": {
+          "center": [
+            0.9995574567995902,
+            "Logon subtitle / screen ink"
+          ],
+          "nearest": [
+            0.8763596824952063,
+            "Side wedge / separate dark textile inset.001"
+          ],
+          "height_m": 1.193
+        }
+      },
+      "active_camera": "01 / 01 · newly installed",
+      "compositor": [
+        "01  /  Layer 02 · New NAVI"
+      ],
+      "source_collections": 16,
+      "new_collections": {
+        "01  •  Layer 02 • positioned A9 window assembly": 101,
+        "01  •  Layer 02 • louvered wall and tiled ceiling": 365,
+        "01  •  Layer 02 • writing desk and first NAVI": 392,
+        "01  •  Layer 02 • unboxing and original bedroom": 765,
+        "01  •  viewpoints": 2,
+        "01  •  settei room fittings": 52,
+        "01  •  lighting": 6
+      },
+      "walk": {
+        "width_m": 0.44,
+        "samples": 561,
+        "highest_m": 0.0,
+        "lowest_headroom_m": 2.4927,
+        "issues": []
+      }
+    },
+    "01B": {
+      "scene": "01B  /  Layer 03 · Open cases",
+      "objects": {
+        "MESH": 4986,
+        "EMPTY": 54,
+        "CAMERA": 2,
+        "LIGHT": 5
+      },
+      "views": {
+        "01B / A work in progress": {
+          "center": [
+            4.501870854012864,
+            "Painted upright.007"
+          ],
+          "nearest": [
+            2.67700073965787,
+            "01B · Duvet  /  drape"
+          ],
+          "height_m": 1.553
+        },
+        "01B / Down among the open cases": {
+          "center": [
+            2.590879587012319,
+            "Oak • tongue and groove 09.002"
+          ],
+          "nearest": [
+            1.571229979813157,
+            "Recipient / folded lid track"
+          ],
+          "height_m": 1.06
+        }
+      },
+      "active_camera": "01B / A work in progress",
+      "compositor": [
+        "01B  /  Layer 03 · Open cases"
+      ],
+      "source_collections": 16,
+      "new_collections": {
+        "01B  •  Psyche · ash desk and low bedding": 454,
+        "01B  •  Psyche · cold gray drive pair and open frames": 397,
+        "01B  •  viewpoints": 2,
+        "01B  •  Layer 02 • positioned A9 window assembly": 101,
+        "01B  •  A8 / shared early louver and plush arrangement": 546,
+        "01B  •  settei room fittings": 52,
+        "01B  •  lighting": 5
+      },
+      "walk": {
+        "width_m": 0.44,
+        "samples": 561,
+        "highest_m": 0.0,
+        "lowest_headroom_m": 2.4927,
+        "issues": []
+      }
+    },
+    "02": {
+      "scene": "02  /  Layer 09 · Backlit window",
+      "objects": {
+        "MESH": 12275,
+        "EMPTY": 333,
+        "LIGHT": 5,
+        "CAMERA": 3
+      },
+      "views": {
+        "02 / 09 | From the clear strip": {
+          "center": [
+            2.428482489737949,
+            "02 · Glass bead  /  eye.005"
+          ],
+          "nearest": [
+            1.8785415075307415,
+            "Backsteel cabinet"
+          ],
+          "height_m": 1.55
+        },
+        "02 / 09 | Through the equipment": {
+          "center": [
+            2.45725084454575,
+            "02 · Terry  /  head.002"
+          ],
+          "nearest": [
+            1.0629482060221482,
+            "L09 · observer-side lean cable.002"
+          ],
+          "height_m": 0.691
+        },
+        "02 / 09 | Toward the terminal bank": {
+          "center": [
+            3.646056531704319,
+            "Mains  /  bezel.001"
+          ],
+          "nearest": [
+            2.5790104010351156,
+            "Cowl lip"
+          ],
+          "height_m": 1.431
+        }
+      },
+      "active_camera": "02 / 09 | From the clear strip",
+      "compositor": [
+        "02  /  Layer 09 · Backlit window"
+      ],
+      "source_collections": 41,
+      "new_collections": {
+        "02  •  Inferred furniture pocket": 278,
+        "02  •  Five seated toys + two silhouettes": 317,
+        "02  •  Study 09 | Reblocked equipment and low terminal": 250,
+        "02  •  Decided settei · low floor distributor": 32,
+        "02  •  viewpoints": 3,
+        "02  •  settei room fittings": 52,
+        "02  •  lighting": 4
+      },
+      "walk": {
+        "width_m": 0.44,
+        "samples": 561,
+        "highest_m": 0.0024,
+        "lowest_headroom_m": 2.4927,
+        "issues": []
+      }
+    },
+    "03": {
+      "scene": "03  /  Layer 12 · Landscape",
+      "objects": {
+        "MESH": 12243,
+        "EMPTY": 342,
+        "CAMERA": 3,
+        "LIGHT": 6
+      },
+      "views": {
+        "03 / Alice at the entry": {
+          "center": [
+            4.025314367350295,
+            "Bezel  /  cast frame"
+          ],
+          "nearest": [
+            3.061097210626134,
+            "Bezel  /  cast frame.004"
+          ],
+          "height_m": 1.553
+        },
+        "03 / Looking across the low bed": {
+          "center": [
+            2.7967623895745977,
+            "Window embrasure  /  2"
+          ],
+          "nearest": [
+            2.190523523768928,
+            "Window embrasure  /  0"
+          ],
+          "height_m": 1.553
+        },
+        "03 / The machine against the sash": {
+          "center": [
+            1.590635348644205,
+            "Machine drum 3 / rolled shell"
+          ],
+          "nearest": [
+            1.5345899878819595,
+            "Machine drum 3 / rolled shell"
+          ],
+          "height_m": 1.514
+        }
+      },
+      "active_camera": "03 / Alice at the entry",
+      "compositor": [
+        "03  /  Layer 12 · Landscape"
+      ],
+      "source_collections": 41,
+      "new_collections": {
+        "03  •  Landscape | altered bed and softgoods": 252,
+        "03  •  Landscape | stacked window-side machine": 98,
+        "03  •  Landscape | layered bundles across bedding": 13,
+        "03  •  Landscape | window wire silhouette & anchors": 98,
+        "03  •  Landscape | exterior edge feed-through": 20,
+        "03  •  Landscape | additional drift beside clear aisle": 31,
+        "03  •  viewpoints": 3,
+        "03  •  settei room fittings": 52,
+        "03  •  lighting": 12
+      },
+      "walk": {
+        "width_m": 0.44,
+        "samples": 561,
+        "highest_m": 0.0,
+        "lowest_headroom_m": 2.4927,
+        "issues": []
+      }
+    },
+    "04": {
+      "scene": "04  /  Layer 09 · Phosphor night",
+      "objects": {
+        "LIGHT": 7,
+        "MESH": 12275,
+        "EMPTY": 333,
+        "CAMERA": 2
+      },
+      "views": {
+        "04 / Room at the window": {
+          "center": [
+            2.42848231332803,
+            "02 · Glass bead  /  eye.005"
+          ],
+          "nearest": [
+            1.8785414291992437,
+            "Backsteel cabinet"
+          ],
+          "height_m": 1.55
+        },
+        "04 / Through the phosphors": {
+          "center": [
+            3.6582479031210795,
+            "Bezel  /  cast frame.001"
+          ],
+          "nearest": [
+            2.680670655178169,
+            "Semicircular intake hood"
+          ],
+          "height_m": 1.55
+        }
+      },
+      "active_camera": "04 / Through the phosphors",
+      "compositor": [
+        "04  /  Layer 09 · Phosphor night"
+      ],
+      "source_collections": 49,
+      "new_collections": {
+        "04  •  modeled detail": 2,
+        "04  •  viewpoints": 2,
+        "04  •  lighting": 6
+      },
+      "walk": {
+        "width_m": 0.44,
+        "samples": 561,
+        "highest_m": 0.0024,
+        "lowest_headroom_m": 2.4927,
+        "issues": []
+      }
+    },
+    "05": {
+      "scene": "05  /  Study · Silver morning",
+      "objects": {
+        "MESH": 12752,
+        "EMPTY": 358,
+        "CAMERA": 2,
+        "LIGHT": 4
+      },
+      "views": {
+        "05 / At the door": {
+          "center": [
+            3.747375442055298,
+            "Keywell"
+          ],
+          "nearest": [
+            2.952102332681068,
+            "Compressor  /  adjustable baffle.005"
+          ],
+          "height_m": 1.553
+        },
+        "05 / Silver at the sash": {
+          "center": [
+            2.3602873162524967,
+            "Terry  /  head.002"
+          ],
+          "nearest": [
+            2.26225597974522,
+            "Round ear"
+          ],
+          "height_m": 1.458
+        }
+      },
+      "active_camera": "05 / At the door",
+      "compositor": [
+        "05  /  Study · Silver morning"
+      ],
+      "source_collections": 41,
+      "new_collections": {
+        "05  •  viewpoints": 2,
+        "05  •  lighting": 5
+      },
+      "walk": {
+        "width_m": 0.44,
+        "samples": 561,
+        "highest_m": 0.0024,
+        "lowest_headroom_m": 2.4327,
+        "issues": []
+      }
+    },
+    "06": {
+      "scene": "06  /  Study · Last warm lamp",
+      "objects": {
+        "MESH": 12752,
+        "EMPTY": 358,
+        "CAMERA": 2,
+        "LIGHT": 7
+      },
+      "views": {
+        "06 / At the door": {
+          "center": [
+            3.747375442055298,
+            "Keywell"
+          ],
+          "nearest": [
+            2.952102332681068,
+            "Compressor  /  adjustable baffle.005"
+          ],
+          "height_m": 1.553
+        },
+        "06 / The warm lamp and hallway": {
+          "center": [
+            3.2686346595356213,
+            "West hall return.001"
+          ],
+          "nearest": [
+            2.5264000051849322,
+            "Blanket  /  rolled turnback"
+          ],
+          "height_m": 1.518
+        }
+      },
+      "active_camera": "06 / At the door",
+      "compositor": [
+        "06  /  Study · Last warm lamp"
+      ],
+      "source_collections": 41,
+      "new_collections": {
+        "06  •  viewpoints": 2,
+        "06  •  lighting": 8
+      },
+      "walk": {
+        "width_m": 0.44,
+        "samples": 561,
+        "highest_m": 0.0024,
+        "lowest_headroom_m": 2.4327,
+        "issues": []
+      }
+    }
+  },
+  "images": {
+    "02 / Original indigo login graphic": 5318047,
+    "brown_leather_Diffuse.jpg": 503348,
+    "brown_leather_nor_gl.jpg": 863280,
+    "brown_leather_Rough.jpg": 686142,
+    "calendar.png": 45119,
+    "cotton_jersey_Diffuse.jpg": 581360,
+    "cotton_jersey_nor_gl.jpg": 678670,
+    "cotton_jersey_Rough.jpg": 865264,
+    "grey_oak_veneer_01_Diffuse.jpg": 2433467,
+    "grey_oak_veneer_01_nor_gl.jpg": 1383902,
+    "grey_oak_veneer_01_Rough.jpg": 3242528,
+    "grime.png": 644098,
+    "keys-v2.png": 81977,
+    "keys.png": 53603,
+    "labels.png": 148640,
+    "note.png": 14454,
+    "oak_veneer_01_Diffuse.jpg": 2831117,
+    "oak_veneer_01_nor_gl.jpg": 2429019,
+    "oak_veneer_01_Rough.jpg": 3968436,
+    "paper0.png": 20236,
+    "paper1.png": 20410,
+    "paper2.png": 26624,
+    "paper3.png": 27913,
+    "paper4.png": 25991,
+    "paper5.png": 25609,
+    "qwantani_dusk_2_puresky_2k.hdr": 4612798,
+    "rough_linen_Diffuse.jpg": 835801,
+    "rough_linen_nor_gl.jpg": 916843,
+    "rough_linen_Rough.jpg": 1083725,
+    "screen0.png": 1063170,
+    "screen1.png": 1131072,
+    "screen2.png": 1095530,
+    "screen3.png": 1277522,
+    "screen4.png": 1077109,
+    "terry_cloth_Diffuse.jpg": 933725,
+    "terry_cloth_nor_gl.jpg": 1094798,
+    "terry_cloth_Rough.jpg": 907821,
+    "transfers-v2.png": 7232,
+    "white_plaster_02_Diffuse.jpg": 2568315,
+    "white_plaster_02_nor_gl.jpg": 3379814,
+    "white_plaster_02_Rough.jpg": 1604444,
+    "wood_table_worn_Diffuse.jpg": 3108339,
+    "wood_table_worn_nor_gl.jpg": 3142587,
+    "wood_table_worn_Rough.jpg": 2890891
+  },
+  "foreign_libraries": []
+}

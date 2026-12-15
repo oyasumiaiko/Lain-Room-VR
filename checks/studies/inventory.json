@@ -1,0 +1,507 @@
+{
+  "file": "Lain Room - Scene Studies.blend",
+  "bytes": 79426642,
+  "previous_files_sha256": [
+    "12BC9F8FB4A1C7F59B270FA24F958E55A8AB67BB216FC74317ADD8527BF10308",
+    "BA052735332F2C9C319BBAA74F80A9486F8106D861E241BC463936943192BD23"
+  ],
+  "file_images": [
+    "02 / Original indigo login graphic",
+    "brown_leather_Diffuse.jpg",
+    "brown_leather_nor_gl.jpg",
+    "brown_leather_Rough.jpg",
+    "calendar.png",
+    "cotton_jersey_Diffuse.jpg",
+    "cotton_jersey_nor_gl.jpg",
+    "cotton_jersey_Rough.jpg",
+    "grey_oak_veneer_01_Diffuse.jpg",
+    "grey_oak_veneer_01_nor_gl.jpg",
+    "grey_oak_veneer_01_Rough.jpg",
+    "grime.png",
+    "keys-v2.png",
+    "keys.png",
+    "labels.png",
+    "note.png",
+    "oak_veneer_01_Diffuse.jpg",
+    "oak_veneer_01_nor_gl.jpg",
+    "oak_veneer_01_Rough.jpg",
+    "paper0.png",
+    "paper1.png",
+    "paper2.png",
+    "paper3.png",
+    "paper4.png",
+    "paper5.png",
+    "qwantani_dusk_2_puresky_2k.hdr",
+    "rough_linen_Diffuse.jpg",
+    "rough_linen_nor_gl.jpg",
+    "rough_linen_Rough.jpg",
+    "screen0.png",
+    "screen1.png",
+    "screen2.png",
+    "screen3.png",
+    "screen4.png",
+    "terry_cloth_Diffuse.jpg",
+    "terry_cloth_nor_gl.jpg",
+    "terry_cloth_Rough.jpg",
+    "transfers-v2.png",
+    "white_plaster_02_Diffuse.jpg",
+    "white_plaster_02_nor_gl.jpg",
+    "white_plaster_02_Rough.jpg",
+    "wood_table_worn_Diffuse.jpg",
+    "wood_table_worn_nor_gl.jpg",
+    "wood_table_worn_Rough.jpg"
+  ],
+  "active_scene": "02  /  Layer 09 · Backlit window",
+  "original_scene": "00  /  Refined · previous edition",
+  "variants": {
+    "01": {
+      "title": "01  /  Layer 02 · New NAVI",
+      "objects": {
+        "MESH": 4985,
+        "EMPTY": 56,
+        "CAMERA": 2,
+        "LIGHT": 6
+      },
+      "views": [
+        {
+          "name": "01 / 01 · newly installed",
+          "position_m": [
+            -1.197,
+            -2.092,
+            1.553
+          ],
+          "lens": 22.0
+        },
+        {
+          "name": "01 / 02 · authorize user",
+          "position_m": [
+            0.848,
+            1.096,
+            1.193
+          ],
+          "lens": 30.5
+        }
+      ],
+      "notes": [
+        {
+          "scene": "01",
+          "source": "https://lainru.org/storage/gallery/Screenshots/layer_02_00055.jpg",
+          "decision": "棕/绿开箱纸箱和红色退役终端留在靠左地面；地板不散布后期技术堆。"
+        },
+        {
+          "scene": "01",
+          "source": "https://lainru.org/storage/gallery/Screenshots/layer_01_00094.jpg",
+          "decision": "第一集中特有的红色旧机、下圆弧和两侧金属支条被复原，在这里作为刚卸下的旧设备。"
+        },
+        {
+          "scene": "01",
+          "source": "https://lainarchive.com/books/inside-restore/pages/0223.jpg",
+          "decision": "依据原版决定稿 A8 重排靠窗书桌、满墙百叶柜和方块状的天花。"
+        },
+        {
+          "scene": "01",
+          "source": "https://lainarchive.com/books/inside-restore/pages/0224.jpg",
+          "decision": "依据原版决定稿 A9，床垫平行窗墙且落地；把窗洞和窗台移到床侧，摆一排低位玩偶，早期桌面朝向室内。",
+          "inference": "原画没有标注米尺；尺寸与不可见端口的细节按常见尺度重建。"
+        },
+        {
+          "scene": "01",
+          "source": "https://serial-experiments-lain.com/layer/layer_2.php",
+          "decision": "选在新 NAVI 送达、安装时，而不是完整改造后的卧室。"
+        },
+        {
+          "scene": "01",
+          "source": "https://lainru.org/storage/gallery/Screenshots/layer_02_00055.jpg",
+          "decision": "保持大片可见的木地板，增加满墙米白百叶柜与方格天花、深棕抽屉桌和开箱配件。"
+        },
+        {
+          "scene": "01",
+          "source": "https://lainru.org/storage/gallery/Screenshots/layer_02_00059.jpg",
+          "decision": "薄方屏、左右斜边深色组件、后部散热罩与顶部绿色标记按所见轮廓分体建模。",
+          "inference": "内部结构与背面端口未在剧照中显示，均为合理推断。"
+        },
+        {
+          "scene": "01",
+          "source": "https://lainru.org/storage/gallery/Screenshots/layer_03_00041.jpg",
+          "decision": "第 3 集近景补充两侧深色斜罩形状，不引入第 3 集之后的大量设备。"
+        },
+        {
+          "scene": "01",
+          "source": "https://lainru.org/storage/gallery/Screenshots/layer_02_00060.jpg",
+          "decision": "画面以深靛蓝、青色登录字为参考，数学绘图加原创文字布局；没有从剧照采样。"
+        },
+        {
+          "scene": "01",
+          "source": "https://lainru.org/storage/gallery/Screenshots/layer_02_00051.jpg",
+          "decision": "贴近此前冷蓝窗的剪影，玩偶分组坐实窗台，保留白长耳、棕熊和小灰件。"
+        },
+        {
+          "scene": "01",
+          "source": "https://www.fukkan.com/fk/CartSearchDetail?i_no=68321439",
+          "decision": "参照官方图册第 3 集章节之前的分件插图了解颜色与材料；本场景不采用插画中的大批拆机零件。"
+        },
+        {
+          "scene": "01",
+          "source": "Inside | RESTORE A8/A9 bedroom final model sheets, https://lainarchive.com/books/inside-restore/pages/0223.jpg and /0224.jpg",
+          "decision": "参考场景用两块浅矩形吸顶灯、靠窗的低床和百叶柜；没有照搬旧版的圆灯。",
+          "inference": "相对关系取自决定稿；灯具精确尺寸、内部构造与坐标为合理补形。"
+        },
+        {
+          "scene": "01",
+          "source": "https://serial-experiments-lain.com/layer/layer_2.php ; Layer 02 setup image 00055 and sill 00051",
+          "decision": "暖中性家用顶光对深钴窗外；第一台设备只给桌面局部冷光。"
+        }
+      ]
+    },
+    "01B": {
+      "title": "01B  /  Layer 03 · Open cases",
+      "objects": {
+        "MESH": 4986,
+        "EMPTY": 54,
+        "CAMERA": 2,
+        "LIGHT": 5
+      },
+      "views": [
+        {
+          "name": "01B / A work in progress",
+          "position_m": [
+            0.083,
+            -1.99,
+            1.553
+          ],
+          "lens": 25.399999618530273
+        },
+        {
+          "name": "01B / Down among the open cases",
+          "position_m": [
+            0.039,
+            -0.88,
+            1.06
+          ],
+          "lens": 29.0
+        }
+      ],
+      "notes": [
+        {
+          "scene": "01B",
+          "source": "https://serial-experiments-lain.com/assets/images/layer/3/8.jpg",
+          "decision": "No post-upgrade hose, heatsink shell or stray service patch remains in the early room."
+        },
+        {
+          "scene": "01B",
+          "source": "https://lainarchive.com/books/inside-restore/pages/0223.jpg ; https://lainarchive.com/books/inside-restore/pages/0224.jpg",
+          "decision": "Published A8/A9 settei: paired shallow rectangular ceiling fittings, a floor-low mattress next to the window, and toys on the sill and along the mattress edge. The dimensions are interpreted, not traced."
+        },
+        {
+          "scene": "01B",
+          "source": "https://serial-experiments-lain.com/assets/images/layer/3/8.jpg ; official Visual Experiments Lain printed pp.16–17: https://www.fukkan.com/fk/CartSearchDetail?i_no=68321439",
+          "decision": "Layer 03: desk surface is left bare. Paired narrow silver drives sit on the low unit; the hollow long case, upright inserts, loose boards and three short cords occupy the wood floor to the left of a clear route. Low olive bed and sill figures survive.",
+          "inference": "Case dimensions, rear connections and unseen seams are plausible original reconstructions from the visible silhouettes; characters are not modeled."
+        },
+        {
+          "scene": "01B",
+          "source": "A8/A9 settei ; Shared geometry with Layer 02",
+          "decision": "用同一早期窗洞、扶窗和百叶柜墙连接两个时段；只改变室内拆件摆放。"
+        },
+        {
+          "scene": "01B",
+          "source": "Inside | RESTORE A8/A9 bedroom final model sheets, https://lainarchive.com/books/inside-restore/pages/0223.jpg and /0224.jpg",
+          "decision": "参考场景用两块浅矩形吸顶灯、靠窗的低床和百叶柜；没有照搬旧版的圆灯。",
+          "inference": "相对关系取自决定稿；灯具精确尺寸、内部构造与坐标为合理补形。"
+        },
+        {
+          "scene": "01B",
+          "source": "https://serial-experiments-lain.com/assets/images/layer/3/8.jpg ; visual experiments lain pp.16–17",
+          "decision": "修机的顶光和浅蜂蜜色地板是画面大面积亮面；窗外仍是夜色，主机拆开没有用蓝屏把整个房间染蓝。"
+        }
+      ]
+    },
+    "02": {
+      "title": "02  /  Layer 09 · Backlit window",
+      "objects": {
+        "MESH": 12275,
+        "EMPTY": 333,
+        "LIGHT": 5,
+        "CAMERA": 3
+      },
+      "views": [
+        {
+          "name": "02 / 09 | From the clear strip",
+          "position_m": [
+            -0.536,
+            0.702,
+            1.55
+          ],
+          "lens": 26.0
+        },
+        {
+          "name": "02 / 09 | Through the equipment",
+          "position_m": [
+            -0.455,
+            0.741,
+            0.691
+          ],
+          "lens": 28.5
+        },
+        {
+          "name": "02 / 09 | Toward the terminal bank",
+          "position_m": [
+            -0.239,
+            -1.923,
+            1.431
+          ],
+          "lens": 25.0
+        }
+      ],
+      "notes": [
+        {
+          "scene": "02",
+          "source": "https://lainarchive.com/books/inside-restore/pages/0165.jpg",
+          "decision": "Original approved sheet 28 is marked 増殖するNAVI #9; it provided the low branching floor distributor and layers of window-side hardware.",
+          "inference": "Exact shell gauges and duct attachment locations cannot be measured from the drawing."
+        },
+        {
+          "scene": "02",
+          "source": "https://lainarchive.com/books/inside-restore/pages/0223.jpg ; https://lainarchive.com/books/inside-restore/pages/0224.jpg",
+          "decision": "A8/A9 stamped 決定稿 support the long shallow mattress and two flush rectangular ceiling lights.",
+          "inference": "A8/A9 depict the earlier household layout; the #9 gear placement follows sheet 28 and released episode frames."
+        },
+        {
+          "scene": "02",
+          "source": "https://digitalart.anique.jp/works/42",
+          "decision": "Licensed C27 informs the saturated cyan screen practical against black.",
+          "inference": "Character close-up cannot establish room geometry; the layout uses the separately cited aired frames."
+        },
+        {
+          "scene": "02",
+          "source": "https://lainru.org/storage/gallery/Screenshots/layer_09_00004.jpg",
+          "decision": "Loaded foreground conduits and seven varying toy silhouettes across the bank of light.",
+          "inference": "Toy species and details in silhouette, exact materials and ceiling attachments are reconstruction."
+        },
+        {
+          "scene": "02",
+          "source": "https://lainru.org/storage/gallery/Screenshots/layer_09_00009.jpg",
+          "decision": "Left raised 4:3 CRT on four low drive decks versus right dark upright with long vertical radiator ribs, leaving a low reveal between.",
+          "inference": "Seat pad and unchanged apartment shell are inferred; no animation frame used as a texture."
+        },
+        {
+          "scene": "02",
+          "source": "https://lainru.org/storage/gallery/Screenshots/layer_09_00013.jpg",
+          "decision": "Spare aisle camera leaves the large hoses framing the viewer; isolated coloured status indicators remain visible.",
+          "inference": "Alternate night light does not make the separate Wired overlays into physical objects."
+        },
+        {
+          "scene": "02",
+          "source": "https://attachments.are.na/31875635/0117785d5e013e86a84ef7778002d3f6.pdf",
+          "decision": "Published visual guide, printed p.46, cross-reference for the expanding NAVI / storyboard material.",
+          "inference": "Source used as design context, not a metric floor plan."
+        },
+        {
+          "scene": "02",
+          "source": "Inside | RESTORE A8/A9 bedroom final model sheets, https://lainarchive.com/books/inside-restore/pages/0223.jpg and /0224.jpg",
+          "decision": "参考场景用两块浅矩形吸顶灯、靠窗的低床和百叶柜；没有照搬旧版的圆灯。",
+          "inference": "相对关系取自决定稿；灯具精确尺寸、内部构造与坐标为合理补形。"
+        },
+        {
+          "scene": "02",
+          "source": "Layer 09 frame shots 00004 / 00006 / 00009; Anique cut C27 (face-light cue only)",
+          "decision": "黄赭外窗让电线和玩偶成剪影，蓝色只由偏左的 CRT 补光；保留机器之间近黑的层次。"
+        }
+      ]
+    },
+    "03": {
+      "title": "03  /  Layer 12 · Landscape",
+      "objects": {
+        "MESH": 12243,
+        "EMPTY": 342,
+        "CAMERA": 3,
+        "LIGHT": 6
+      },
+      "views": [
+        {
+          "name": "03 / Alice at the entry",
+          "position_m": [
+            -0.342,
+            -2.174,
+            1.553
+          ],
+          "lens": 20.899999618530273
+        },
+        {
+          "name": "03 / Looking across the low bed",
+          "position_m": [
+            0.068,
+            -1.067,
+            1.553
+          ],
+          "lens": 27.399999618530273
+        },
+        {
+          "name": "03 / The machine against the sash",
+          "position_m": [
+            0.54,
+            -0.272,
+            1.514
+          ],
+          "lens": 41.70000076293945
+        }
+      ],
+      "notes": [
+        {
+          "scene": "03",
+          "source": "https://cdn-ak.f.st-hatena.com/images/fotolife/y/yamaki_nyx/20180703/20180703145853.png",
+          "decision": "从整齐的窗台陈列改为缆线压过低床，移走便携机；一只小兔挪到毯上侧躺。",
+          "inference": "床沿和小兔支撑依据现有房间与同一帧构图推演，没有逐厘米的官方床位。"
+        },
+        {
+          "scene": "03",
+          "source": "https://lainarchive.com/books/visual-experiments-lain-600dpi/pages/0066.jpg",
+          "decision": "按 pp.59/61 的室内概念和机械设定，新增了三段铸壳鼓仓、收口法兰、成组线端插座、上翻的风管和压圈。",
+          "inference": "器械真实外形与拼装参考画面，工程截面与内部布置为原创设计。"
+        },
+        {
+          "scene": "03",
+          "source": "https://yamaki-nyx.hatenablog.com/entry/2018/07/03/225753",
+          "decision": "室外往屋里看到窗边成束引出线，增加边缘压盖和窗外喂线。",
+          "inference": "出线形式依据取景推断；可动窗扇与玻璃保留，不把线穿过可见玻璃。"
+        },
+        {
+          "scene": "03",
+          "source": "https://cdn-ak.f.st-hatena.com/images/fotolife/y/yamaki_nyx/20180703/20180703145853.png",
+          "decision": "把中央摊开的本子和维修手工具收掉；五股短线连接床边的低位分线盒，靠右而不占通行带。",
+          "inference": "画面线团形态为参考；这段可走、可检查的走线是重建时做的替代。"
+        },
+        {
+          "scene": "03",
+          "source": "https://yamaki-nyx.hatenablog.com/entry/2018/07/04/004309",
+          "decision": "拆分前束、窗前下垂线和床边低位线组。窗前沿只加装夹持件和拉索，不贴绘动画参考。",
+          "inference": "动画线团更拥堵；模型将阻碍通行的悬垂移向床与窗，中央仍可步行。"
+        },
+        {
+          "scene": "03",
+          "source": "https://www.b-ch.com/titles/164/012",
+          "decision": "依据第12话，设备层伸到床边而非限制于原工作台。底层机器组仍是同一个房间。"
+        },
+        {
+          "scene": "03",
+          "source": "Inside | RESTORE A8/A9 bedroom final model sheets, https://lainarchive.com/books/inside-restore/pages/0223.jpg and /0224.jpg",
+          "decision": "参考场景用两块浅矩形吸顶灯、靠窗的低床和百叶柜；没有照搬旧版的圆灯。",
+          "inference": "相对关系取自决定稿；灯具精确尺寸、内部构造与坐标为合理补形。"
+        },
+        {
+          "scene": "03",
+          "source": "Japanese episode gallery frame 7 and Konaka 2018-07-04 original sequence",
+          "decision": "苍金窗上看得见线束的剪影，寝具近黑，只有门口有非常少的绿偏光。没有把整个房间染橙。"
+        }
+      ]
+    },
+    "04": {
+      "title": "04  /  Layer 09 · Phosphor night",
+      "objects": {
+        "LIGHT": 7,
+        "MESH": 12275,
+        "EMPTY": 333,
+        "CAMERA": 2
+      },
+      "views": [
+        {
+          "name": "04 / Through the phosphors",
+          "position_m": [
+            -0.239,
+            -1.923,
+            1.55
+          ],
+          "lens": 25.0
+        },
+        {
+          "name": "04 / Room at the window",
+          "position_m": [
+            -0.536,
+            0.702,
+            1.55
+          ],
+          "lens": 26.0
+        }
+      ],
+      "notes": [
+        {
+          "scene": "04",
+          "source": "Official layer_9.php image 8 and fan-hosted episode frame 00013",
+          "decision": "共用 L09 的黑色器材；独立夜景用多块小蓝屏、离散的绿灯和暗底。不是青绿色全景滤镜。"
+        }
+      ]
+    },
+    "05": {
+      "title": "05  /  Study · Silver morning",
+      "objects": {
+        "MESH": 12752,
+        "EMPTY": 358,
+        "CAMERA": 2,
+        "LIGHT": 4
+      },
+      "views": [
+        {
+          "name": "05 / At the door",
+          "position_m": [
+            -0.342,
+            -2.174,
+            1.553
+          ],
+          "lens": 20.350000381469727
+        },
+        {
+          "name": "05 / Silver at the sash",
+          "position_m": [
+            -0.35,
+            0.177,
+            1.458
+          ],
+          "lens": 37.5
+        }
+      ],
+      "notes": [
+        {
+          "scene": "05",
+          "source": "Interpretive palette; matched refined geometry",
+          "decision": "银灰晨光与乳白天空把木纹、凸起窗轨和床布放在第一层；无虚构的动画出处。"
+        }
+      ]
+    },
+    "06": {
+      "title": "06  /  Study · Last warm lamp",
+      "objects": {
+        "MESH": 12752,
+        "EMPTY": 358,
+        "CAMERA": 2,
+        "LIGHT": 7
+      },
+      "views": [
+        {
+          "name": "06 / At the door",
+          "position_m": [
+            -0.342,
+            -2.174,
+            1.553
+          ],
+          "lens": 20.350000381469727
+        },
+        {
+          "name": "06 / The warm lamp and hallway",
+          "position_m": [
+            0.112,
+            0.672,
+            1.518
+          ],
+          "lens": 20.700000762939453
+        }
+      ],
+      "notes": [
+        {
+          "scene": "06",
+          "source": "Interpretive palette; matched refined geometry",
+          "decision": "墙和木板上来自和纸灯的橙金回光，CRT 和窗外仍偏蓝；光源位置真实分开。"
+        }
+      ]
+    }
+  }
+}

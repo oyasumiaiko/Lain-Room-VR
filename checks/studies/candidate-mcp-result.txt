@@ -1,0 +1,39 @@
+Code executed successfully: Verified isolated Blender 5.2.2 LTS 2780
+STUDY 01 棕/绿开箱纸箱和红色退役终端留在靠左地面；地板不散布后期技术堆。
+STUDY 01 第一集中特有的红色旧机、下圆弧和两侧金属支条被复原，在这里作为刚卸下的旧设备。
+STUDY 01 依据原版决定稿 A8 重排靠窗书桌、满墙百叶柜和方块状的天花。
+STUDY 01 依据原版决定稿 A9，床垫平行窗墙且落地；把窗洞和窗台移到床侧，摆一排低位玩偶，早期桌面朝向室内。
+STUDY 01 选在新 NAVI 送达、安装时，而不是完整改造后的卧室。
+STUDY 01 保持大片可见的木地板，增加满墙米白百叶柜与方格天花、深棕抽屉桌和开箱配件。
+STUDY 01 薄方屏、左右斜边深色组件、后部散热罩与顶部绿色标记按所见轮廓分体建模。
+STUDY 01 第 3 集近景补充两侧深色斜罩形状，不引入第 3 集之后的大量设备。
+STUDY 01 画面以深靛蓝、青色登录字为参考，数学绘图加原创文字布局；没有从剧照采样。
+STUDY 01 贴近此前冷蓝窗的剪影，玩偶分组坐实窗台，保留白长耳、棕熊和小灰件。
+STUDY 01 参照官方图册第 3 集章节之前的分件插图了解颜色与材料；本场景不采用插画中的大批拆机零件。
+STUDY 01 参考场景用两块浅矩形吸顶灯、靠窗的低床和百叶柜；没有照搬旧版的圆灯。
+STUDY 01 暖中性家用顶光对深钴窗外；第一台设备只给桌面局部冷光。
+STUDY 01B Published A8/A9 settei: paired shallow rectangular ceiling fittings, a floor-low mattress next to the window, and toys on the sill and along the mattress edge. The dimensions are interpreted, not traced.
+STUDY 01B Layer 03: desk surface is left bare. Paired narrow silver drives sit on the low unit; the hollow long case, upright inserts, loose boards and three short cords occupy the wood floor to the left of a clear route. Low olive bed and sill figures survive.
+STUDY 01B 参考场景用两块浅矩形吸顶灯、靠窗的低床和百叶柜；没有照搬旧版的圆灯。
+STUDY 01B 修机的顶光和浅蜂蜜色地板是画面大面积亮面；窗外仍是夜色，主机拆开没有用蓝屏把整个房间染蓝。
+STUDY 02 Original approved sheet 28 is marked 増殖するNAVI #9; it provided the low branching floor distributor and layers of window-side hardware.
+STUDY 02 A8/A9 stamped 決定稿 support the long shallow mattress and two flush rectangular ceiling lights.
+STUDY 02 Licensed C27 informs the saturated cyan screen practical against black.
+STUDY 02 Loaded foreground conduits and seven varying toy silhouettes across the bank of light.
+STUDY 02 Left raised 4:3 CRT on four low drive decks versus right dark upright with long vertical radiator ribs, leaving a low reveal between.
+STUDY 02 Spare aisle camera leaves the large hoses framing the viewer; isolated coloured status indicators remain visible.
+STUDY 02 Published visual guide, printed p.46, cross-reference for the expanding NAVI / storyboard material.
+STUDY 02 参考场景用两块浅矩形吸顶灯、靠窗的低床和百叶柜；没有照搬旧版的圆灯。
+STUDY 02 黄赭外窗让电线和玩偶成剪影，蓝色只由偏左的 CRT 补光；保留机器之间近黑的层次。
+STUDY 03 从整齐的窗台陈列改为缆线压过低床，移走便携机；一只小兔挪到毯上侧躺。
+STUDY 03 按 pp.59/61 的室内概念和机械设定，新增了三段铸壳鼓仓、收口法兰、成组线端插座、上翻的风管和压圈。
+STUDY 03 室外往屋里看到窗边成束引出线，增加边缘压盖和窗外喂线。
+STUDY 03 拆分前束、窗前下垂线和床边低位线组。窗前沿只加装夹持件和拉索，不贴绘动画参考。
+STUDY 03 依据第12话，设备层伸到床边而非限制于原工作台。底层机器组仍是同一个房间。
+STUDY 03 参考场景用两块浅矩形吸顶灯、靠窗的低床和百叶柜；没有照搬旧版的圆灯。
+STUDY 03 苍金窗上看得见线束的剪影，寝具近黑，只有门口有非常少的绿偏光。没有把整个房间染橙。
+STUDY 04 共用 L09 的黑色器材；独立夜景用多块小蓝屏、离散的绿灯和暗底。不是青绿色全景滤镜。
+STUDY 05 银灰晨光与乳白天空把木纹、凸起窗轨和床布放在第一层；无虚构的动画出处。
+STUDY 06 墙和木板上来自和纸灯的橙金回光，CRT 和窗外仍偏蓝；光源位置真实分开。
+Info: Saved as "candidate.blend"
+SCENE STUDIES COMPLETE candidate.blend 79001017 bytes 7 44

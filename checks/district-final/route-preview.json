@@ -1,0 +1,1034 @@
+{
+  "path": "C:\\Users\\wintermute\\Documents\\Codex\\Lain-Room-VR\\checks\\district-final\\join-preview.blend",
+  "scales": [
+    "METRIC",
+    1.0
+  ],
+  "route": {
+    "01 doorway → upper hall → two stair flights → ground entrance": {
+      "samples": 224,
+      "radius": 0.225,
+      "min_headroom_where_covered": 2.034,
+      "max_nominal_floor_error": 0.183,
+      "issue_counts": {},
+      "examples": [],
+      "samples_at_segments": [
+        [
+          [
+            -0.29,
+            -2.04,
+            -0.0
+          ],
+          "Oak • tongue and groove 14"
+        ],
+        [
+          [
+            -0.29,
+            -2.426,
+            0.006
+          ],
+          "Threshold / extruded ramp"
+        ],
+        [
+          [
+            -0.29,
+            -2.49,
+            0.005
+          ],
+          "Threshold / extruded ramp"
+        ],
+        [
+          [
+            -0.425,
+            -4.137,
+            0.018
+          ],
+          "Flat corridor rug / textured coir field"
+        ],
+        [
+          [
+            -0.43,
+            -4.2,
+            0.018
+          ],
+          "Flat corridor rug / textured coir field"
+        ],
+        [
+          [
+            -0.43,
+            -6.655,
+            0.0
+          ],
+          "Upper corridor flooring"
+        ],
+        [
+          [
+            -0.43,
+            -6.72,
+            -0.0
+          ],
+          "Upper corridor flooring"
+        ],
+        [
+          [
+            0.355,
+            -6.674,
+            0.0
+          ],
+          "Upper landing flooring"
+        ],
+        [
+          [
+            0.415,
+            -6.67,
+            0.0
+          ],
+          "Upper landing flooring"
+        ],
+        [
+          [
+            0.415,
+            -6.233,
+            0.0
+          ],
+          "Upper landing flooring"
+        ],
+        [
+          [
+            0.415,
+            -6.17,
+            -0.025
+          ],
+          "Watch the step / upper protection plate"
+        ],
+        [
+          [
+            0.415,
+            -5.142,
+            -0.683
+          ],
+          "Upper stair flight / stone finish 05"
+        ],
+        [
+          [
+            0.415,
+            -5.06,
+            -0.855
+          ],
+          "Upper stair flight / stone finish 04"
+        ],
+        [
+          [
+            0.415,
+            -4.058,
+            -1.372
+          ],
+          "Upper stair flight / stone finish 01"
+        ],
+        [
+          [
+            0.415,
+            -3.994,
+            -1.367
+          ],
+          "Upper stair flight / profile nosing 01"
+        ],
+        [
+          [
+            0.415,
+            -3.605,
+            -1.55
+          ],
+          "Landing | textured cement finish"
+        ],
+        [
+          [
+            0.415,
+            -3.54,
+            -1.55
+          ],
+          "Landing | textured cement finish"
+        ],
+        [
+          [
+            1.501,
+            -3.54,
+            -1.55
+          ],
+          "Landing | textured cement finish"
+        ],
+        [
+          [
+            1.565,
+            -3.54,
+            -1.55
+          ],
+          "Landing | textured cement finish"
+        ],
+        [
+          [
+            1.565,
+            -3.929,
+            -1.55
+          ],
+          "Landing | textured cement finish"
+        ],
+        [
+          [
+            1.565,
+            -3.976,
+            -1.55
+          ],
+          "Landing | textured cement finish"
+        ],
+        [
+          [
+            1.565,
+            -5.014,
+            -2.233
+          ],
+          "Lower stair flight / stone finish 05"
+        ],
+        [
+          [
+            1.565,
+            -5.078,
+            -2.228
+          ],
+          "Lower stair flight / profile nosing 05"
+        ],
+        [
+          [
+            1.565,
+            -6.277,
+            -3.1
+          ],
+          "Ground finish"
+        ],
+        [
+          [
+            1.565,
+            -6.34,
+            -3.1
+          ],
+          "Ground finish"
+        ],
+        [
+          [
+            1.565,
+            -7.088,
+            -3.093
+          ],
+          "Entrance / dirt trap recess"
+        ],
+        [
+          [
+            1.565,
+            -7.15,
+            -3.093
+          ],
+          "Entrance / dirt trap recess"
+        ],
+        [
+          [
+            2.239,
+            -7.15,
+            -3.11
+          ],
+          "EXT  Driveways and back lanes"
+        ]
+      ]
+    },
+    "02 west sidewalk → curb ramps → crossing → east side street": {
+      "samples": 596,
+      "radius": 0.225,
+      "min_headroom_where_covered": 2.382,
+      "max_nominal_floor_error": 0.088,
+      "issue_counts": {},
+      "examples": [],
+      "samples_at_segments": [
+        [
+          [
+            2.3,
+            -7.15,
+            -3.11
+          ],
+          "EXT  Driveways and back lanes"
+        ],
+        [
+          [
+            4.586,
+            -7.15,
+            -3.11
+          ],
+          "EXT  Sunset side / hand-set paving · 1"
+        ],
+        [
+          [
+            4.65,
+            -7.15,
+            -3.11
+          ],
+          "EXT  Sunset side / hand-set paving · 1"
+        ],
+        [
+          [
+            4.65,
+            -1.864,
+            -3.11
+          ],
+          "EXT  Sunset side / hand-set paving · 1"
+        ],
+        [
+          [
+            4.65,
+            -1.8,
+            -3.11
+          ],
+          "EXT  Sunset side / hand-set paving · 1"
+        ],
+        [
+          [
+            4.65,
+            3.536,
+            -3.11
+          ],
+          "EXT  Sunset side / hand-set paving · 1"
+        ],
+        [
+          [
+            4.65,
+            3.6,
+            -3.11
+          ],
+          "EXT  Sunset side / hand-set paving · 1"
+        ],
+        [
+          [
+            5.088,
+            3.6,
+            -3.11
+          ],
+          "EXT  Sunset side / hand-set paving · 1"
+        ],
+        [
+          [
+            5.15,
+            3.6,
+            -3.198
+          ],
+          "EXT  Continental sub-base / footprint rebate"
+        ],
+        [
+          [
+            5.657,
+            3.618,
+            -3.163
+          ],
+          "EXT  Western ramps · 1"
+        ],
+        [
+          [
+            5.72,
+            3.6,
+            -3.198
+          ],
+          "EXT  Continental sub-base / footprint rebate"
+        ],
+        [
+          [
+            11.015,
+            3.618,
+            -3.17
+          ],
+          "EXT  Eastern ramps · 1"
+        ],
+        [
+          [
+            11.08,
+            3.6,
+            -3.198
+          ],
+          "EXT  Continental sub-base / footprint rebate"
+        ],
+        [
+          [
+            11.587,
+            3.618,
+            -3.117
+          ],
+          "EXT  Eastern ramps · 1"
+        ],
+        [
+          [
+            11.668,
+            3.6,
+            -3.11
+          ],
+          "EXT  Shop side / hand-set paving · 1"
+        ],
+        [
+          [
+            12.036,
+            3.6,
+            -3.11
+          ],
+          "EXT  Shop side / hand-set paving · 1"
+        ],
+        [
+          [
+            12.1,
+            3.6,
+            -3.11
+          ],
+          "EXT  Shop side / hand-set paving · 1"
+        ],
+        [
+          [
+            14.09,
+            4.376,
+            -3.11
+          ],
+          "EXT  Driveways and back lanes"
+        ],
+        [
+          [
+            14.15,
+            4.4,
+            -3.11
+          ],
+          "EXT  Driveways and back lanes"
+        ],
+        [
+          [
+            23.935,
+            4.4,
+            -3.11
+          ],
+          "EXT  Driveways and back lanes"
+        ],
+        [
+          [
+            24.0,
+            4.4,
+            -3.11
+          ],
+          "EXT  Driveways and back lanes"
+        ],
+        [
+          [
+            29.685,
+            4.4,
+            -3.11
+          ],
+          "EXT  Driveways and back lanes"
+        ]
+      ]
+    },
+    "03 eastern block loop → side lanes → south crossing": {
+      "samples": 1068,
+      "radius": 0.225,
+      "min_headroom_where_covered": null,
+      "max_nominal_floor_error": 0.088,
+      "issue_counts": {},
+      "examples": [],
+      "samples_at_segments": [
+        [
+          [
+            12.1,
+            3.6,
+            -3.11
+          ],
+          "EXT  Shop side / hand-set paving · 1"
+        ],
+        [
+          [
+            14.09,
+            4.376,
+            -3.11
+          ],
+          "EXT  Driveways and back lanes"
+        ],
+        [
+          [
+            14.15,
+            4.4,
+            -3.11
+          ],
+          "EXT  Driveways and back lanes"
+        ],
+        [
+          [
+            31.185,
+            4.4,
+            -3.11
+          ],
+          "EXT  Driveways and back lanes"
+        ],
+        [
+          [
+            31.25,
+            4.4,
+            -3.11
+          ],
+          "EXT  Driveways and back lanes"
+        ],
+        [
+          [
+            31.25,
+            -12.895,
+            -3.11
+          ],
+          "EXT  Driveways and back lanes"
+        ],
+        [
+          [
+            31.25,
+            -12.96,
+            -3.11
+          ],
+          "EXT  Driveways and back lanes"
+        ],
+        [
+          [
+            12.165,
+            -12.96,
+            -3.11
+          ],
+          "EXT  Shop side / hand-set paving · 1"
+        ],
+        [
+          [
+            12.1,
+            -12.96,
+            -3.11
+          ],
+          "EXT  Shop side / hand-set paving · 1"
+        ],
+        [
+          [
+            12.1,
+            -12.143,
+            -3.11
+          ],
+          "EXT  Shop side / hand-set paving · 1"
+        ],
+        [
+          [
+            12.1,
+            -12.08,
+            -3.11
+          ],
+          "EXT  Shop side / hand-set paving · 1"
+        ],
+        [
+          [
+            11.714,
+            -12.08,
+            -3.11
+          ],
+          "EXT  Shop side / hand-set paving · 1"
+        ],
+        [
+          [
+            11.668,
+            -12.08,
+            -3.11
+          ],
+          "EXT  Shop side / hand-set paving · 1"
+        ],
+        [
+          [
+            11.143,
+            -12.098,
+            -3.163
+          ],
+          "EXT  Eastern ramps · 1"
+        ],
+        [
+          [
+            11.08,
+            -12.08,
+            -3.198
+          ],
+          "EXT  Continental sub-base / footprint rebate"
+        ],
+        [
+          [
+            5.785,
+            -12.098,
+            -3.17
+          ],
+          "EXT  Western ramps · 1"
+        ],
+        [
+          [
+            5.72,
+            -12.08,
+            -3.198
+          ],
+          "EXT  Continental sub-base / footprint rebate"
+        ],
+        [
+          [
+            5.213,
+            -12.098,
+            -3.117
+          ],
+          "EXT  Western ramps · 1"
+        ],
+        [
+          [
+            5.15,
+            -12.08,
+            -3.198
+          ],
+          "EXT  Continental sub-base / footprint rebate"
+        ],
+        [
+          [
+            4.713,
+            -12.08,
+            -3.11
+          ],
+          "EXT  Sunset side / hand-set paving · 1"
+        ],
+        [
+          [
+            4.65,
+            -12.08,
+            -3.11
+          ],
+          "EXT  Sunset side / hand-set paving · 1"
+        ],
+        [
+          [
+            4.65,
+            -7.215,
+            -3.11
+          ],
+          "EXT  Sunset side / hand-set paving · 1"
+        ]
+      ]
+    },
+    "04 north residential frontage → across the branch street": {
+      "samples": 364,
+      "radius": 0.225,
+      "min_headroom_where_covered": null,
+      "max_nominal_floor_error": 0.011,
+      "issue_counts": {},
+      "examples": [],
+      "samples_at_segments": [
+        [
+          [
+            4.65,
+            3.6,
+            -3.11
+          ],
+          "EXT  Sunset side / hand-set paving · 1"
+        ],
+        [
+          [
+            4.65,
+            5.037,
+            -3.11
+          ],
+          "EXT  Sunset side / hand-set paving · 1"
+        ],
+        [
+          [
+            4.65,
+            5.1,
+            -3.11
+          ],
+          "EXT  Main street / puddled travel surface"
+        ],
+        [
+          [
+            4.65,
+            5.46,
+            -3.161
+          ],
+          "EXT  Main street / puddled travel surface"
+        ],
+        [
+          [
+            4.65,
+            5.52,
+            -3.17
+          ],
+          "EXT  Main street / puddled travel surface"
+        ],
+        [
+          [
+            4.65,
+            10.016,
+            -3.17
+          ],
+          "EXT  Main street / puddled travel surface"
+        ],
+        [
+          [
+            4.65,
+            10.08,
+            -3.169
+          ],
+          "EXT  Main street / puddled travel surface"
+        ],
+        [
+          [
+            4.65,
+            10.44,
+            -3.118
+          ],
+          "EXT  Main street / puddled travel surface"
+        ],
+        [
+          [
+            4.65,
+            10.482,
+            -3.113
+          ],
+          "EXT  Main street / puddled travel surface"
+        ],
+        [
+          [
+            4.65,
+            26.935,
+            -3.11
+          ],
+          "EXT  Sunset side / hand-set paving · 2"
+        ]
+      ]
+    }
+  },
+  "cameras": {
+    "D-I01 / The hall beyond Lain": {
+      "pos": [
+        -0.326,
+        -2.515,
+        1.553
+      ],
+      "ground": [
+        [
+          -0.326,
+          -2.515,
+          0.002
+        ],
+        "Threshold / extruded ramp",
+        1.551
+      ],
+      "immediate_blocker": null
+    },
+    "D-I02 / Looking down at the switchback": {
+      "pos": [
+        0.418,
+        -6.627,
+        1.554
+      ],
+      "ground": [
+        [
+          0.418,
+          -6.627,
+          -0.0
+        ],
+        "Upper landing flooring",
+        1.554
+      ],
+      "immediate_blocker": null
+    },
+    "D-I03 / Mid landing and lower exit": {
+      "pos": [
+        1.466,
+        -3.344,
+        0.018
+      ],
+      "ground": [
+        [
+          1.466,
+          -3.344,
+          -1.55
+        ],
+        "Landing | textured cement finish",
+        1.568
+      ],
+      "immediate_blocker": null
+    },
+    "D-I04 / The shared entrance at night": {
+      "pos": [
+        1.69,
+        -6.55,
+        -1.547
+      ],
+      "ground": [
+        [
+          1.69,
+          -6.55,
+          -3.1
+        ],
+        "Ground finish",
+        1.553
+      ],
+      "immediate_blocker": null
+    },
+    "D-I05 / At the private kitchen doorway": {
+      "pos": [
+        -0.69,
+        -4.23,
+        1.553
+      ],
+      "ground": [
+        [
+          -0.69,
+          -4.23,
+          0.018
+        ],
+        "Flat corridor rug / textured coir field",
+        1.535
+      ],
+      "immediate_blocker": null
+    },
+    "D-I06 / Grounds at the entrance": {
+      "pos": [
+        2.68,
+        -7.14,
+        -1.547
+      ],
+      "ground": [
+        [
+          2.68,
+          -7.14,
+          -3.109
+        ],
+        "EXT  Gate threshold · stone flags and shallow gutter",
+        1.562
+      ],
+      "immediate_blocker": null
+    },
+    "D-I07 / Service room transition": {
+      "pos": [
+        -0.34,
+        -8.03,
+        -1.547
+      ],
+      "ground": [
+        [
+          -0.34,
+          -8.03,
+          -3.1
+        ],
+        "Ground finish",
+        1.553
+      ],
+      "immediate_blocker": null
+    },
+    "D01 / From the room to the hall": {
+      "pos": [
+        -0.29,
+        -2.04,
+        1.553
+      ],
+      "ground": [
+        [
+          -0.29,
+          -2.04,
+          0.0
+        ],
+        "Oak • tongue and groove 14",
+        1.553
+      ],
+      "immediate_blocker": null
+    },
+    "D02 / Upper hall toward the stair": {
+      "pos": [
+        -0.43,
+        -4.15,
+        1.553
+      ],
+      "ground": [
+        [
+          -0.43,
+          -4.15,
+          0.018
+        ],
+        "Flat corridor rug / textured coir field",
+        1.535
+      ],
+      "immediate_blocker": null
+    },
+    "D03 / Looking down the upper run": {
+      "pos": [
+        0.415,
+        -6.4,
+        1.553
+      ],
+      "ground": [
+        [
+          0.415,
+          -6.4,
+          0.0
+        ],
+        "Upper landing flooring",
+        1.553
+      ],
+      "immediate_blocker": null
+    },
+    "D04 / Shared lobby and mailboxes": {
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ground": [
+        [
+          0.0,
+          0.0,
+          -0.015
+        ],
+        "Underlayment",
+        0.015
+      ],
+      "immediate_blocker": "Underlayment"
+    },
+    "D05 / Entry across the neighborhood": {
+      "pos": [
+        3.31,
+        -7.15,
+        -1.557
+      ],
+      "ground": [
+        [
+          3.31,
+          -7.15,
+          -3.11
+        ],
+        "EXT  Driveways and back lanes",
+        1.553
+      ],
+      "immediate_blocker": null
+    },
+    "D06 / Night walk under the lines": {
+      "pos": [
+        4.65,
+        -1.8,
+        -1.557
+      ],
+      "ground": [
+        [
+          4.65,
+          -1.8,
+          -3.11
+        ],
+        "EXT  Sunset side / hand-set paving · 1",
+        1.553
+      ],
+      "immediate_blocker": null
+    },
+    "D07 / Looking across the branch street": {
+      "pos": [
+        12.1,
+        3.6,
+        -1.557
+      ],
+      "ground": [
+        [
+          12.1,
+          3.6,
+          -3.11
+        ],
+        "EXT  Shop side / hand-set paving · 1",
+        1.553
+      ],
+      "immediate_blocker": null
+    },
+    "D08 / Back lane and roof shadows": {
+      "pos": [
+        24.0,
+        4.4,
+        -1.557
+      ],
+      "ground": [
+        [
+          24.0,
+          4.4,
+          -3.11
+        ],
+        "EXT  Driveways and back lanes",
+        1.553
+      ],
+      "immediate_blocker": null
+    },
+    "D09 / Into the kitchen": {
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ground": [
+        [
+          0.0,
+          0.0,
+          -0.015
+        ],
+        "Underlayment",
+        0.015
+      ],
+      "immediate_blocker": "Underlayment"
+    },
+    "D10 / Shared service room": {
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ground": [
+        [
+          0.0,
+          0.0,
+          -0.015
+        ],
+        "Underlayment",
+        0.015
+      ],
+      "immediate_blocker": "Underlayment"
+    },
+    "D11 / The Shizukawa bookseller": {
+      "pos": [
+        11.92,
+        -5.76,
+        -1.51
+      ],
+      "ground": [
+        [
+          11.92,
+          -5.76,
+          -3.11
+        ],
+        "EXT  Shop side / hand-set paving · 1",
+        1.6
+      ],
+      "immediate_blocker": null
+    },
+    "D12 / The apartment from the street": {
+      "pos": [
+        12.02,
+        -8.32,
+        -1.557
+      ],
+      "ground": [
+        [
+          12.02,
+          -8.32,
+          -3.11
+        ],
+        "EXT  Shop side / hand-set paving · 1",
+        1.553
+      ],
+      "immediate_blocker": null
+    }
+  },
+  "mesh_objects": 12708,
+  "lights": 107,
+  "packed_images": 44,
+  "libraries": 0
+}

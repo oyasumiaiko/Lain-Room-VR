@@ -1,0 +1,2 @@
+Code executed successfully: Verified isolated Blender 5.2.2 LTS 91672
+Two prior scenes match verified snapshots
