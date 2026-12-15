@@ -1,0 +1,89 @@
+LAYER 09 | 场景研究 · 取证和重建范围
+==================================
+
+制作底稿
+《inside | RESTORE》资料小册公开档案中的原制作决定稿 A8 / A9：
+https://lainarchive.com/books/inside-restore/pages/0223.jpg
+https://lainarchive.com/books/inside-restore/pages/0224.jpg
+A8 是从入口侧看，七列百叶、窗边家具及两块吸顶矩形灯；A9 从上方明确了低床、
+桌、两层玩偶及门的位置关系。Layer 09 增殖版决定稿（图 28，另有手写 #9）：
+https://lainarchive.com/books/inside-restore/pages/0165.jpg
+下一张图 29 是更拥挤的扩张状态，没标明确话数，只作形体对照：
+https://lainarchive.com/books/inside-restore/pages/0166.jpg
+
+1998 原版 scenario experiments lain the series / Column 04「home」
+小中千昭的资料页：https://www.konaka.com/alice6/lain/books.html
+原版扫描（影像来源为站外存档，查看器第 265 页，纸书无对应页码）：
+https://lainru.org/storage/sel/pdf/sel_1998_jp.pdf#page=265
+所核对的内容是独栋住宅外立面、上下两格窗孔与向屋外延伸的线缆；
+还包括室内前方设备、抬高管线。没有按图推断精确尺寸，也没有重建整栋房子。
+
+visual experiments lain，1999 Sony Magazines，2013 年官方复刊：
+https://www.fukkan.com/fk/CartSearchDetail?i_no=68321439
+原书出版社提供的是动画场面、设定画、原画的官方指南；本工程阅读了
+纸书 16–17 页的 Layer 03 室内示意和 60–61 页的 Layer 12 布局与扩张装置。
+页面档案为第三方扫描，参考时没有把原稿作为场景贴图：
+https://lainarchive.com/archive/books/
+https://lainru.org/vel.php
+https://lainarchive.com/books/visual-experiments-lain-600dpi/pages/0066.jpg
+
+01 / Layer 02 · New NAVI
+日文分集资料记载收到新的全套 NAVI 并由父亲设置：
+https://serial-experiments-lain.com/layer/layer_2.php
+本集截图（第三方保存的原动画，不是同人三维图）：
+https://lainru.org/storage/gallery/Screenshots/layer_02_00055.jpg
+https://lainru.org/storage/gallery/Screenshots/layer_02_00051.jpg
+https://lainru.org/storage/gallery/Screenshots/layer_02_00059.jpg
+https://lainru.org/storage/gallery/Screenshots/layer_02_00060.jpg
+依据卸货前后段落，保留浅色推拉门、深木桌和靠窗的低床，
+重建浅色厚壳端末、双楔形组件、纸箱及红色旧机。顶光柔和，室外深钴蓝；
+蓝色视频界面是新绘的示意，不是直接复刻原画帧。
+
+01B / Layer 03 · Open cases
+原动画剧照（日本分集图集）：https://serial-experiments-lain.com/assets/images/layer/3/8.jpg
+同集相同暖光与设备摆位的实际画面（第三方帧存档）：
+https://lainru.org/storage/gallery/Screenshots/layer_03_00058.jpg
+同集对照，夜里的电脑与窗台位置：
+https://serial-experiments-lain.com/assets/images/layer/3/5.jpg
+书中 16–17 页的构图与剧照互相印证：主机、独立盘组件、拆开的箱体、
+接头和板件在桌前的地上，矮床、深窗和浅百叶门仍在。
+这格重建选择的是拆机的暖白室内光，而非该集另一格夜蓝光。
+
+02 / Layer 09 · Backlit window
+分集资料：https://serial-experiments-lain.com/layer/layer_9.php
+原动画帧，第三方剧照存档：
+https://lainru.org/storage/gallery/Screenshots/layer_09_00004.jpg
+https://lainru.org/storage/gallery/Screenshots/layer_09_00006.jpg
+https://lainru.org/storage/gallery/Screenshots/layer_09_00009.jpg
+浅黄赭窗、窗台玩偶剪影、偏左矮栈和蓝白显像管、右侧深色肋板机器、
+低角度近镜线束来自这组分镜。Anique 正版 C27 见
+https://digitalart.anique.jp/works/42 ，它只支持冷屏反光，不用它推断整间布局。
+C101 https://digitalart.anique.jp/works/43 是界面/人物特写，也不是房间平面图。
+
+03 / Layer 12 · Landscape
+授权分集说明：https://www.b-ch.com/titles/164/012
+https://tv.apple.com/jp/episode/landscape/umc.cmc.5c7lcz2phhpa9yw2eft9p6oml?showId=umc.cmc.nonr8nhvj1rkn70y68ew0co4
+日本分集剧照的苍金窗、环状机器和近镜缆线：
+https://serial-experiments-lain.com/assets/images/layer/12/7.jpg
+编剧小中千昭重访第 12 集时公开的原动画画面：
+https://yamaki-nyx.hatenablog.com/entry/2018/07/04/004309
+画面分别见 https://cdn-ak.f.st-hatena.com/images/fotolife/y/yamaki_nyx/20180703/20180703145751.png
+和 https://cdn-ak.f.st-hatena.com/images/fotolife/y/yamaki_nyx/20180703/20180703145853.png 。
+门口微绿、床窗一侧高光接近白黄，装置、床面线束带很深的蓝紫暗影。
+本场景用分级圆筒、座接和床面线群表现，保留可走的局部边线。
+未出现或在剪影中看不清的地方，为第一人称观看补出合理的连接和尺度。
+
+04 / Layer 09 · Phosphor night
+另一段原动画有近黑设备和小面积冷蓝屏幕：
+https://serial-experiments-lain.com/assets/images/layer/9/8.jpg
+同集夜房间的实际截图（第三方保存）：
+https://lainru.org/storage/gallery/Screenshots/layer_09_00013.jpg
+共用 02 的主要设备排布，单独布置夜间屏幕和分局部低照度，非另一精确平面图。
+
+05 / Study · Silver morning 与 06 / Study · Last warm lamp
+两种原创备选灯光，共用精修版的几何；没有对应的剧中镜头。
+05 由淡银灰天空、横进的软窗光和米白反光决定。06 以和纸灯染暖木板，
+留蓝色窗外和磷光，不把房间的所有材质一起染色。
+
+本项目没有将以上图片、截图、书页或后来的 3D 展览放进 Blender 或渲染图。
+派生版本是以动画分镜及原画为证据的 PBR 实景重建，不是官方扫描、逐帧复刻或精确测绘。

@@ -1,0 +1,137 @@
+[
+  {
+    "file": "01 Lain bedroom.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "01  /  At the door",
+    "seconds": 22.38
+  },
+  {
+    "file": "04 View from the sill.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "04  /  By the sill",
+    "seconds": 20.35
+  },
+  {
+    "file": "D01 Bedroom threshold.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "D01 / From the room to the hall",
+    "seconds": 18.82
+  },
+  {
+    "file": "D02 Upper gallery.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "D02 / Upper hall toward the stair",
+    "seconds": 18.7
+  },
+  {
+    "file": "D03 Stairwell.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "D03 / Looking down the upper run",
+    "seconds": 19.2
+  },
+  {
+    "file": "D04 Ground lobby.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "D04 / Shared lobby and mailboxes",
+    "seconds": 18.71
+  },
+  {
+    "file": "D05 Building entry.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "D05 / Entry across the neighborhood",
+    "seconds": 18.35
+  },
+  {
+    "file": "D06 Night walk.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "D06 / Night walk under the lines",
+    "seconds": 17.68
+  },
+  {
+    "file": "D07 Across the junction.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "D07 / Looking across the branch street",
+    "seconds": 17.57
+  },
+  {
+    "file": "D08 East lane.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "D08 / Back lane and roof shadows",
+    "seconds": 17.55
+  },
+  {
+    "file": "D09 Kitchen detail.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "D09 / Into the kitchen",
+    "seconds": 19.47
+  },
+  {
+    "file": "D10 Shared service room.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "D10 / Shared service room",
+    "seconds": 18.74
+  },
+  {
+    "file": "D11 Bookseller detail.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "D11 / The Shizukawa bookseller",
+    "seconds": 19.73
+  },
+  {
+    "file": "D12 Looking back at the apartment.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "D12 / The apartment from the street",
+    "seconds": 17.9
+  },
+  {
+    "file": "D13 Pocket park.png",
+    "size": [
+      1600,
+      1200
+    ],
+    "camera": "D13 / A quiet park in the block",
+    "seconds": 18.88
+  }
+]

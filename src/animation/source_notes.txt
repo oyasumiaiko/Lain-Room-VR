@@ -1,0 +1,28 @@
+LAYER 09 / PROTOCOL
+Ink, Phosphor, and a Room That Keeps Growing
+
+SOURCE STUDIES
+The 1998 television frame (Layer 09, archival frame 00013) provided the night balance:
+large near-black blue duct forms, a few cyan-white phosphor displays,
+a restricted green service bay, scattered LEDs, and uneven dark floor reflections.
+https://lainru.org/storage/gallery/Screenshots/layer_09_00013.jpg
+
+The companion ochre backlight is based on the actual Layer 09 color cut, not on the first room model:
+https://lainru.org/storage/gallery/Screenshots/layer_09_00004.jpg
+https://lainru.org/storage/gallery/Screenshots/layer_09_00009.jpg
+https://serial-experiments-lain.com/layer/layer_9.php
+
+Original approved room drawings, A8 and A9 (inside | RESTORE, archival scan):
+https://lainarchive.com/books/inside-restore/pages/0223.jpg
+https://lainarchive.com/books/inside-restore/pages/0224.jpg
+The approved expanding-room drawing, numbered 28 and marked 増殖するNAVI #9:
+https://lainarchive.com/books/inside-restore/pages/0165.jpg
+
+Officially licensed original anime cuts:
+https://digitalart.anique.jp/works/42 (C27, square cyan practical on the face)
+https://digitalart.anique.jp/works/43 (C101, layered visual field)
+C27 and C101 are used for light and graphic cues, not to claim a floor plan.
+
+This is a walkable 3D art-direction reconstruction, not a trace or a canon survey.
+No frame, scan or television image is used in any material, any display or any deliverable render.
+The original CRT traces are geometry and the projection artwork is constructed procedurally.
